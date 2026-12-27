@@ -91,7 +91,7 @@ Typing 1,086 bills would take days. So I gave RefinePoint the full list and thre
 
 ![Setting up a new reconciliation](images/03a_new_reconciliation.png)
 
-*I started a new check called "P8 Supplier bill checks". The currency starts as US dollars, so I changed it to INR. I needed only one list here, because the bills are tested against rules and not against another file.*
+*I started a new check called "P8 Supplier bill checks" (I numbered this project 8 at first, so the names in the tool start with P8). The currency starts as US dollars, so I changed it to INR. I needed only one list here, because the bills are tested against rules and not against another file.*
 
 ![The supplier bills file loaded with 1,086 rows](images/03b_supplier_bills_loaded.png)
 
