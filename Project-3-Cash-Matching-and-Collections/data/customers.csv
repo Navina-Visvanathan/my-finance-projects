@@ -1,0 +1,41 @@
+customer_id,customer_name,terms_days,deducts_tds,credit_limit
+C001,Aruvi Bank Ltd,30,N,8000000
+C002,Banyan Finance Ltd,30,N,15000000
+C003,Cedar Credit Ltd,45,N,15000000
+C004,Deccan Star Savings Bank Ltd,45,N,3000000
+C005,Emerald Payments Ltd,45,Y,3000000
+C006,Fernhill Bank Ltd,60,N,8000000
+C007,Golden Bay Finance Ltd,30,Y,3000000
+C008,Harbour Credit Ltd,45,N,3000000
+C009,Indigo Savings Bank Ltd,30,Y,5000000
+C010,Jasmine Payments Ltd,45,Y,15000000
+C011,Kestrel Bank Ltd,60,Y,3000000
+C012,Lotus Finance Ltd,45,N,15000000
+C013,Maple Credit Ltd,30,Y,3000000
+C014,Nilgiri Savings Bank Ltd,30,Y,8000000
+C015,Orchid Payments Ltd,30,Y,10000000
+C016,Palmgrove Bank Ltd,60,N,15000000
+C017,Quartz Finance Ltd,45,Y,3000000
+C018,Riverbend Credit Ltd,60,N,8000000
+C019,Sandalwood Savings Bank Ltd,30,Y,15000000
+C020,Tidewater Payments Ltd,45,N,5000000
+C021,Umberfield Bank Ltd,60,Y,3000000
+C022,Violet Finance Ltd,45,Y,10000000
+C023,Willow Credit Ltd,60,Y,15000000
+C024,Yarrow Savings Bank Ltd,60,Y,10000000
+C025,Zenith Hill Payments Ltd,45,Y,5000000
+C026,Amberline Bank Ltd,45,Y,8000000
+C027,Birchwood Finance Ltd,30,N,8000000
+C028,Coral Credit Ltd,60,N,8000000
+C029,Dunefield Savings Bank Ltd,45,N,15000000
+C030,Elmwood Payments Ltd,30,N,3000000
+C031,Flintrock Bank Ltd,30,N,15000000
+C032,Garnet Finance Ltd,30,Y,5000000
+C033,Hazelnut Credit Ltd,30,Y,3000000
+C034,Ivory Savings Bank Ltd,45,Y,5000000
+C035,Juniper Payments Ltd,30,N,5000000
+C036,Kitefield Bank Ltd,30,Y,5000000
+C037,Lakeshore Finance Ltd,30,Y,8000000
+C038,Mistral Credit Ltd,60,N,3000000
+C039,Northwind Savings Bank Ltd,30,N,10000000
+C040,Oakridge Payments Ltd,45,Y,5000000

@@ -1,0 +1,121 @@
+customer_id,customer_name,city,pay_within_days,credit_limit
+C001,Sri Lakshmi Stores,Salem,45,305000.00
+C002,Sri Lakshmi Traders,Salem,45,65000.00
+C003,Sri Lakshmi Home Mart,Chennai,30,85000.00
+C004,Sri Lakshmi Electricals,Salem,30,195000.00
+C005,Sri Lakshmi Appliances,Madurai,15,50000.00
+C006,Sri Lakshmi Household,Chennai,15,50000.00
+C007,Coastal Stores,Madurai,30,140000.00
+C008,Coastal Traders,Madurai,30,50000.00
+C009,Coastal Home Mart,Coimbatore,45,75000.00
+C010,Coastal Electricals,Chennai,30,95000.00
+C011,Coastal Appliances,Coimbatore,45,80000.00
+C012,Coastal Household,Chennai,45,60000.00
+C013,Vivid Stores,Madurai,30,50000.00
+C014,Vivid Traders,Salem,15,265000.00
+C015,Vivid Home Mart,Salem,30,80000.00
+C016,Vivid Electricals,Salem,45,165000.00
+C017,Vivid Appliances,Salem,45,205000.00
+C018,Vivid Household,Coimbatore,45,110000.00
+C019,Metro Stores,Madurai,45,110000.00
+C020,Metro Traders,Trichy,30,135000.00
+C021,Metro Home Mart,Chennai,30,50000.00
+C022,Metro Electricals,Coimbatore,15,50000.00
+C023,Metro Appliances,Trichy,15,50000.00
+C024,Metro Household,Salem,15,50000.00
+C025,Anbu Stores,Coimbatore,30,50000.00
+C026,Anbu Traders,Coimbatore,45,130000.00
+C027,Anbu Home Mart,Chennai,30,65000.00
+C028,Anbu Electricals,Chennai,30,65000.00
+C029,Anbu Appliances,Coimbatore,15,335000.00
+C030,Anbu Household,Coimbatore,15,85000.00
+C031,Nilgiri Stores,Salem,15,50000.00
+C032,Nilgiri Traders,Salem,45,65000.00
+C033,Nilgiri Home Mart,Chennai,45,270000.00
+C034,Nilgiri Electricals,Salem,15,55000.00
+C035,Nilgiri Appliances,Chennai,15,100000.00
+C036,Nilgiri Household,Salem,15,50000.00
+C037,Royal Stores,Trichy,30,165000.00
+C038,Royal Traders,Salem,30,50000.00
+C039,Royal Home Mart,Chennai,45,310000.00
+C040,Royal Electricals,Chennai,15,50000.00
+C041,Royal Appliances,Salem,30,305000.00
+C042,Royal Household,Trichy,15,50000.00
+C043,Pearl City Stores,Trichy,30,75000.00
+C044,Pearl City Traders,Salem,30,125000.00
+C045,Pearl City Home Mart,Chennai,45,50000.00
+C046,Pearl City Electricals,Salem,15,120000.00
+C047,Pearl City Appliances,Chennai,15,50000.00
+C048,Pearl City Household,Madurai,15,50000.00
+C049,Garden City Stores,Chennai,15,115000.00
+C050,Garden City Traders,Madurai,45,80000.00
+C051,Garden City Home Mart,Salem,15,60000.00
+C052,Garden City Electricals,Coimbatore,15,95000.00
+C053,Garden City Appliances,Trichy,45,65000.00
+C054,Garden City Household,Trichy,45,150000.00
+C055,Temple Town Stores,Salem,30,135000.00
+C056,Temple Town Traders,Madurai,30,150000.00
+C057,Temple Town Home Mart,Trichy,30,170000.00
+C058,Temple Town Electricals,Salem,30,270000.00
+C059,Temple Town Appliances,Salem,30,50000.00
+C060,Temple Town Household,Salem,45,115000.00
+C061,Harbour Stores,Trichy,45,50000.00
+C062,Harbour Traders,Salem,15,75000.00
+C063,Harbour Home Mart,Salem,45,100000.00
+C064,Harbour Electricals,Madurai,45,90000.00
+C065,Harbour Appliances,Salem,30,110000.00
+C066,Harbour Household,Coimbatore,45,50000.00
+C067,Greenfield Stores,Chennai,45,75000.00
+C068,Greenfield Traders,Trichy,30,50000.00
+C069,Greenfield Home Mart,Madurai,45,55000.00
+C070,Greenfield Electricals,Madurai,30,50000.00
+C071,Greenfield Appliances,Salem,15,50000.00
+C072,Greenfield Household,Coimbatore,45,50000.00
+C073,Lakeview Stores,Salem,30,280000.00
+C074,Lakeview Traders,Coimbatore,30,50000.00
+C075,Lakeview Home Mart,Coimbatore,30,95000.00
+C076,Lakeview Electricals,Trichy,45,150000.00
+C077,Lakeview Appliances,Chennai,45,330000.00
+C078,Lakeview Household,Trichy,45,295000.00
+C079,Star Stores,Trichy,45,120000.00
+C080,Star Traders,Madurai,45,115000.00
+C081,Star Home Mart,Chennai,30,325000.00
+C082,Star Electricals,Trichy,30,50000.00
+C083,Star Appliances,Madurai,45,105000.00
+C084,Star Household,Chennai,45,50000.00
+C085,Bharani Stores,Trichy,45,80000.00
+C086,Bharani Traders,Coimbatore,15,50000.00
+C087,Bharani Home Mart,Madurai,45,255000.00
+C088,Bharani Electricals,Salem,15,50000.00
+C089,Bharani Appliances,Coimbatore,30,140000.00
+C090,Bharani Household,Chennai,45,105000.00
+C091,Orchid Stores,Chennai,30,50000.00
+C092,Orchid Traders,Madurai,30,50000.00
+C093,Orchid Home Mart,Chennai,30,50000.00
+C094,Orchid Electricals,Chennai,15,50000.00
+C095,Orchid Appliances,Chennai,30,155000.00
+C096,Orchid Household,Trichy,15,50000.00
+C097,Hilltop Stores,Coimbatore,45,50000.00
+C098,Hilltop Traders,Chennai,15,50000.00
+C099,Hilltop Home Mart,Trichy,30,50000.00
+C100,Hilltop Electricals,Chennai,30,50000.00
+C101,Hilltop Appliances,Coimbatore,30,175000.00
+C102,Hilltop Household,Salem,15,95000.00
+C103,Sunrise Stores,Chennai,15,50000.00
+C104,Sunrise Traders,Salem,30,50000.00
+C105,Sunrise Home Mart,Madurai,30,125000.00
+C106,Sunrise Electricals,Madurai,45,285000.00
+C107,Sunrise Appliances,Trichy,45,110000.00
+C108,Sunrise Household,Chennai,45,255000.00
+C109,Blue Moon Stores,Coimbatore,45,185000.00
+C110,Blue Moon Traders,Madurai,30,70000.00
+C111,Blue Moon Home Mart,Salem,45,185000.00
+C112,Blue Moon Electricals,Madurai,30,145000.00
+C113,Blue Moon Appliances,Chennai,45,275000.00
+C114,Blue Moon Household,Coimbatore,30,60000.00
+C115,Palani Stores,Madurai,30,75000.00
+C116,Palani Traders,Salem,30,70000.00
+C117,Palani Home Mart,Salem,30,320000.00
+C118,Palani Electricals,Madurai,30,95000.00
+C119,Palani Appliances,Chennai,30,50000.00
+C120,Palani Household,Madurai,30,95000.00

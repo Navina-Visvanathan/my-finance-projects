@@ -1,0 +1,545 @@
+Claim_No,Staff,Type,Spent_On,Paid_To,Bill_Key,Amount,Above_Limit,Spent_Without_Bill,Days_To_Send
+EX-0001,Farah Pillai,Hotel,2026-04-01,Green Park Inn,Green Park Inn H20003,2400.0,0.0,0.0,1
+EX-0002,Kiran Menon,Meals,2026-04-04,Annapurna Bhavan,Annapurna Bhavan M20012,840.0,0.0,0.0,2
+EX-0003,Latha Nair,Local travel,2026-04-04,City cabs,City cabs T20010,140.0,0.0,0.0,2
+EX-0004,Nila Pillai,Meals,2026-04-05,Temple Tiffin,Temple Tiffin M20014,610.0,0.0,0.0,2
+EX-0005,Sneha Sheikh,Meals,2026-04-02,Temple Tiffin,Temple Tiffin M20005,880.0,0.0,0.0,5
+EX-0006,Mohan Menon,Meals,2026-04-07,Temple Tiffin,Temple Tiffin M20020,960.0,0.0,0.0,2
+EX-0007,Helen Khan,Local travel,2026-04-03,City cabs,City cabs T20008,350.0,0.0,0.0,7
+EX-0008,Varun Mathew,Local travel,2026-04-08,Metro taxi,Metro taxi T20021,770.0,0.0,0.0,2
+EX-0009,Kiran Sheikh,Meals,2026-04-07,Cafe Madras,Cafe Madras M20019,240.0,0.0,0.0,3
+EX-0010,Ravi Khan,Local travel,2026-04-01,Metro taxi,Metro taxi T20001,220.0,0.0,0.0,10
+EX-0011,Dev Bose,Meals,2026-04-01,Temple Tiffin,Temple Tiffin M20002,290.0,0.0,0.0,10
+EX-0012,Nila Mathew,Meals,2026-04-02,Temple Tiffin,Temple Tiffin M20006,450.0,0.0,0.0,9
+EX-0013,Ravi Krishnan,Train or bus,2026-04-03,Railways,Railways R20009,370.0,0.0,0.0,8
+EX-0014,Qadir Das,Meals,2026-04-06,Cafe Madras,Cafe Madras M20017,800.0,0.0,0.0,7
+EX-0015,Ravi Khan,Own car,2026-04-02,Own car,,666.0,0.0,0.0,11
+EX-0016,Varun Mathew,Train or bus,2026-04-08,State bus,State bus R20023,510.0,0.0,0.0,5
+EX-0017,Farah Pillai,Meals,2026-04-04,Cafe Madras,Cafe Madras M20011,380.0,0.0,0.0,9
+EX-0018,Latha Nair,Train or bus,2026-04-11,Railways,Railways R20031,540.0,0.0,0.0,2
+EX-0019,Omar Bose,Own car,2026-04-11,Own car,,360.0,0.0,0.0,2
+EX-0020,Tarun Khan,Meals,2026-04-08,Cafe Madras,Cafe Madras M20022,350.0,0.0,0.0,5
+EX-0021,Kiran Menon,Local travel,2026-04-06,Metro taxi,Metro taxi T20018,670.0,0.0,0.0,8
+EX-0022,Tarun Nair,Train or bus,2026-04-05,Railways,Railways R20015,1010.0,0.0,0.0,9
+EX-0023,Gautam Rao,Own car,2026-04-05,Own car,,1035.0,0.0,0.0,9
+EX-0024,Kiran Sheikh,Own car,2026-04-03,Own car,,1170.0,0.0,0.0,12
+EX-0025,Omar Rao,Meals,2026-04-09,Cafe Madras,Cafe Madras M20025,240.0,0.0,0.0,7
+EX-0026,Qadir Rao,Hotel,2026-04-12,Lotus Residency,Lotus Residency H20033,7200.0,0.0,0.0,4
+EX-0027,Ravi Khan,Local travel,2026-04-10,City cabs,City cabs T20029,410.0,0.0,0.0,7
+EX-0028,Varun Mathew,Train or bus,2026-04-06,Railways,Railways R20016,600.0,0.0,0.0,12
+EX-0029,Imran Das,Hotel,2026-04-13,Hotel Sangam View,Hotel Sangam View H20036,10200.0,0.0,0.0,5
+EX-0030,Nila Mathew,Own car,2026-04-17,Own car,,1107.0,0.0,0.0,1
+EX-0031,Helen Khan,Train or bus,2026-04-09,Railways,Railways R20024,970.0,0.0,0.0,11
+EX-0032,Helen Khan,Meals,2026-04-18,Temple Tiffin,Temple Tiffin M20052,660.0,0.0,0.0,2
+EX-0033,Ravi Khan,Meals,2026-04-17,Annapurna Bhavan,Annapurna Bhavan M20047,340.0,0.0,0.0,3
+EX-0034,Tarun Nair,Local travel,2026-04-11,City cabs,City cabs T20030,830.0,0.0,0.0,9
+EX-0035,Varun Mathew,Meals,2026-04-14,Spice Route,Spice Route M20039,870.0,0.0,0.0,6
+EX-0036,Gautam Rao,Hotel,2026-04-15,Hotel Sangam View,Hotel Sangam View H20042,11700.0,0.0,0.0,5
+EX-0037,Jaya Khan,Meals,2026-04-09,Temple Tiffin,Temple Tiffin M20026,820.0,0.0,0.0,11
+EX-0038,Dev Bose,Local travel,2026-04-10,Metro taxi,Metro taxi T20027,470.0,0.0,0.0,11
+EX-0039,Sneha Das,Local travel,2026-04-20,City cabs,City cabs T20056,640.0,0.0,0.0,1
+EX-0040,Mohan Bose,Meals,2026-04-10,Temple Tiffin,Temple Tiffin M20028,600.0,0.0,0.0,12
+EX-0041,Gautam Rao,Hotel,2026-04-12,Grand Orchid,Grand Orchid H20034,4300.0,0.0,0.0,10
+EX-0042,Varun Nair,Train or bus,2026-04-12,State bus,State bus R20035,1630.0,0.0,0.0,10
+EX-0043,Farah Krishnan,Own car,2026-04-21,Own car,,1107.0,0.0,0.0,2
+EX-0044,Qadir Das,Train or bus,2026-04-22,Railways,Railways R20061,580.0,0.0,0.0,1
+EX-0045,Tarun Khan,Meals,2026-04-14,Cafe Madras,Cafe Madras M20038,150.0,0.0,0.0,9
+EX-0046,Uma Sheikh,Meals,2026-04-16,Temple Tiffin,Temple Tiffin M20044,370.0,0.0,0.0,7
+EX-0047,Dev Rao,Local travel,2026-04-23,Metro taxi,Metro taxi T20064,770.0,0.0,0.0,1
+EX-0048,Kiran Menon,Own car,2026-04-17,Own car,,378.0,0.0,0.0,7
+EX-0049,Yamini Bose,Local travel,2026-04-20,Metro taxi,Metro taxi T20055,430.0,0.0,0.0,4
+EX-0050,Helen Krishnan,Local travel,2026-04-15,City cabs,City cabs T20043,420.0,0.0,0.0,9
+EX-0051,Nila Mathew,Local travel,2026-04-15,Metro taxi,Metro taxi T20041,120.0,0.0,0.0,9
+EX-0052,Dev Rao,Hotel,2026-04-20,Grand Orchid,Grand Orchid H20507,5200.0,700.0,0.0,5
+EX-0053,Jaya Nair,Meals,2026-04-16,Spice Route,Spice Route M20046,740.0,0.0,0.0,9
+EX-0054,Asha Mathew,Train or bus,2026-04-13,Railways,Railways R20037,680.0,0.0,0.0,12
+EX-0055,Priya Pillai,Local travel,2026-04-16,City cabs,City cabs T20045,830.0,0.0,0.0,9
+EX-0056,Imran Sheikh,Own car,2026-04-19,Own car,,810.0,0.0,0.0,8
+EX-0057,Helen Krishnan,Meals,2026-04-23,Annapurna Bhavan,Annapurna Bhavan M20065,930.0,0.0,0.0,4
+EX-0058,Kiran Sheikh,Train or bus,2026-04-18,Railways,Railways R20051,1040.0,0.0,0.0,9
+EX-0059,Kiran Sheikh,Local travel,2026-04-23,City cabs,City cabs T20066,270.0,0.0,0.0,4
+EX-0060,Nila Mathew,Meals,2026-04-26,Annapurna Bhavan,Annapurna Bhavan M20073,720.0,0.0,0.0,1
+EX-0061,Qadir Rao,Own car,2026-04-14,Own car,,1251.0,0.0,0.0,13
+EX-0062,Priya Pillai,Local travel,2026-04-19,City cabs,City cabs T20054,480.0,0.0,0.0,9
+EX-0063,Tarun Khan,Local travel,2026-04-18,City cabs,City cabs T20050,210.0,0.0,0.0,10
+EX-0064,Nila Mathew,Train or bus,2026-04-24,Railways,Railways R20067,750.0,0.0,0.0,5
+EX-0065,Mohan Menon,Local travel,2026-04-25,City cabs,City cabs T20072,400.0,0.0,0.0,5
+EX-0066,Nila Mathew,Meals,2026-04-21,Temple Tiffin,Temple Tiffin M20058,460.0,0.0,0.0,9
+EX-0067,Priya Pillai,Own car,2026-04-25,Own car,,918.0,0.0,0.0,5
+EX-0068,Yamini Menon,Hotel,2026-04-22,Lotus Residency,Lotus Residency H20063,13500.0,0.0,0.0,8
+EX-0069,Kiran Menon,Local travel,2026-04-21,Metro taxi,Metro taxi T20060,530.0,0.0,0.0,10
+EX-0070,Yamini Bose,Meals,2026-04-24,Annapurna Bhavan,Annapurna Bhavan M20069,890.0,0.0,0.0,7
+EX-0071,Imran Das,Hotel,2026-04-22,Green Park Inn,Green Park Inn H20062,4500.0,0.0,0.0,9
+EX-0072,Qadir Rao,Meals,2026-04-16,Spice Route,Spice Route M20046,740.0,0.0,0.0,15
+EX-0073,Ravi Krishnan,Meals,2026-04-26,Spice Route,Spice Route M20074,880.0,0.0,0.0,5
+EX-0074,Dev Rao,Own car,2026-04-25,Own car,,1062.0,0.0,0.0,7
+EX-0075,Imran Sheikh,Own car,2026-05-01,Own car,,603.0,0.0,0.0,1
+EX-0076,Jaya Nair,Hotel,2026-04-29,Grand Orchid,Grand Orchid H20082,2900.0,0.0,0.0,3
+EX-0077,Priya Pillai,Local travel,2026-04-20,City cabs,City cabs T20057,680.0,0.0,0.0,12
+EX-0078,Mohan Menon,Train or bus,2026-04-24,State bus,State bus R20068,1060.0,0.0,0.0,10
+EX-0079,Tarun Khan,Own car,2026-04-30,Own car,,315.0,0.0,0.0,4
+EX-0080,Yamini Menon,Train or bus,2026-05-02,Railways,Railways R20091,1580.0,0.0,0.0,2
+EX-0081,Jaya Nair,Meals,2026-04-28,Spice Route,Spice Route M20078,450.0,0.0,0.0,7
+EX-0082,Jaya Khan,Meals,2026-05-04,Temple Tiffin,Temple Tiffin M20097,200.0,0.0,0.0,1
+EX-0083,Uma Sheikh,Own car,2026-04-30,Own car,,999.0,0.0,0.0,5
+EX-0084,Mohan Bose,Train or bus,2026-05-01,Railways,Railways R20087,1890.0,0.0,0.0,6
+EX-0085,Ravi Krishnan,Meals,2026-04-27,Spice Route,Spice Route M20077,210.0,0.0,0.0,10
+EX-0086,Farah Krishnan,Hotel,2026-05-04,Hotel Sangam View,Hotel Sangam View H20095,4500.0,0.0,0.0,4
+EX-0087,Nila Pillai,Meals,2026-04-27,Annapurna Bhavan,Annapurna Bhavan M20076,600.0,0.0,0.0,11
+EX-0088,Helen Krishnan,Own car,2026-05-05,Own car,,603.0,0.0,0.0,3
+EX-0089,Omar Bose,Local travel,2026-04-27,Metro taxi,Metro taxi T20075,280.0,0.0,0.0,11
+EX-0090,Tarun Khan,Meals,2026-04-30,Cafe Madras,Cafe Madras M20086,950.0,0.0,0.0,8
+EX-0091,Helen Khan,Own car,2026-04-28,Own car,,666.0,0.0,0.0,11
+EX-0092,Imran Sheikh,Hotel,2026-05-03,Grand Orchid,Grand Orchid H20092,8600.0,0.0,0.0,6
+EX-0093,Farah Pillai,Own car,2026-04-29,Own car,,954.0,0.0,0.0,10
+EX-0094,Priya Krishnan,Train or bus,2026-04-29,Railways,Railways R20083,810.0,0.0,0.0,12
+EX-0095,Priya Krishnan,Hotel,2026-05-05,Lotus Residency,Lotus Residency H20098,3400.0,0.0,0.0,6
+EX-0096,Uma Menon,Hotel,2026-05-07,Lotus Residency,Lotus Residency H20105,9000.0,0.0,0.0,4
+EX-0097,Imran Das,Meals,2026-05-03,Spice Route,Spice Route M20093,870.0,0.0,0.0,8
+EX-0098,Varun Nair,Local travel,2026-04-28,City cabs,City cabs T20080,410.0,0.0,0.0,13
+EX-0099,Omar Rao,Local travel,2026-05-11,Metro taxi,Metro taxi T20115,280.0,0.0,0.0,1
+EX-0100,Latha Mathew,Hotel,2026-05-01,Lotus Residency,Lotus Residency H20088,4800.0,0.0,0.0,12
+EX-0101,Ravi Khan,Local travel,2026-05-10,Metro taxi,Metro taxi T20114,550.0,0.0,0.0,3
+EX-0102,Farah Pillai,Local travel,2026-05-04,City cabs,City cabs T20096,780.0,0.0,0.0,9
+EX-0103,Imran Das,Meals,2026-05-09,Cafe Madras,Cafe Madras M20109,280.0,0.0,0.0,4
+EX-0104,Mohan Menon,Local travel,2026-05-05,Metro taxi,Metro taxi T20099,590.0,0.0,0.0,8
+EX-0105,Uma Sheikh,Meals,2026-05-03,Annapurna Bhavan,Annapurna Bhavan M20094,500.0,0.0,0.0,10
+EX-0106,Varun Nair,Hotel,2026-05-06,Green Park Inn,Green Park Inn H20103,12900.0,0.0,0.0,7
+EX-0107,Helen Krishnan,Local travel,2026-05-12,Metro taxi,Metro taxi T20120,320.0,0.0,0.0,2
+EX-0108,Ravi Krishnan,Meals,2026-05-02,Temple Tiffin,Temple Tiffin M20090,820.0,0.0,0.0,12
+EX-0109,Yamini Menon,Local travel,2026-05-07,City cabs,City cabs T20106,340.0,0.0,0.0,7
+EX-0110,Nila Pillai,Own car,2026-05-06,Own car,,702.0,0.0,0.0,9
+EX-0111,Nila Mathew,Own car,2026-05-14,Own car,,252.0,0.0,0.0,1
+EX-0112,Qadir Das,Local travel,2026-05-11,City cabs,City cabs T20116,580.0,0.0,0.0,5
+EX-0113,Farah Pillai,Own car,2026-05-08,Own car,,657.0,0.0,0.0,8
+EX-0114,Gautam Rao,Meals,2026-05-13,Cafe Madras,Cafe Madras M20121,790.0,0.0,0.0,3
+EX-0115,Latha Nair,Meals,2026-05-12,Spice Route,Spice Route M20119,640.0,0.0,0.0,4
+EX-0116,Dev Rao,Hotel,2026-05-09,Lotus Residency,Lotus Residency H20110,7800.0,0.0,0.0,9
+EX-0117,Latha Mathew,Meals,2026-05-09,Temple Tiffin,Temple Tiffin M20111,510.0,0.0,0.0,9
+EX-0118,Jaya Khan,Hotel,2026-05-07,Lotus Residency,Lotus Residency H20104,8700.0,0.0,0.0,11
+EX-0119,Jaya Khan,Meals,2026-05-12,Temple Tiffin,Temple Tiffin M20118,410.0,0.0,0.0,6
+EX-0120,Omar Bose,Hotel,2026-05-06,Hotel Sangam View,Hotel Sangam View H20102,3900.0,0.0,0.0,12
+EX-0121,Varun Nair,Hotel,2026-05-14,Grand Orchid,Grand Orchid H20503,5800.0,1300.0,0.0,4
+EX-0122,Gautam Rao,Local travel,2026-05-17,Metro taxi,Metro taxi T20134,240.0,0.0,0.0,2
+EX-0123,Mohan Menon,Train or bus,2026-05-11,Railways,Railways R20117,1750.0,0.0,0.0,8
+EX-0124,Uma Menon,Local travel,2026-05-08,City cabs,City cabs T20107,130.0,0.0,0.0,12
+EX-0125,Sneha Das,Meals,2026-05-18,Cafe Madras,Cafe Madras M20135,490.0,0.0,0.0,2
+EX-0126,Jaya Nair,Meals,2026-05-16,Annapurna Bhavan,Annapurna Bhavan M20130,400.0,0.0,0.0,5
+EX-0127,Mohan Bose,Local travel,2026-05-15,Metro taxi,Metro taxi T20127,490.0,0.0,0.0,6
+EX-0128,Mohan Menon,Meals,2026-05-13,Cafe Madras,Cafe Madras M20122,640.0,0.0,0.0,8
+EX-0129,Dev Rao,Hotel,2026-05-19,Grand Orchid,Grand Orchid H20502,12800.0,3800.0,0.0,3
+EX-0130,Dev Rao,Meals,2026-05-20,Spice Route,Spice Route M20142,270.0,0.0,0.0,2
+EX-0131,Jaya Nair,Local travel,2026-05-10,City cabs,City cabs T20113,220.0,0.0,0.0,12
+EX-0132,Dev Bose,Client gifts,2026-05-21,Regal Gifts,Regal Gifts G20514,4900.0,0.0,0.0,1
+EX-0133,Dev Bose,Client gifts,2026-05-21,Regal Gifts,Regal Gifts G20515,4700.0,0.0,0.0,1
+EX-0134,Imran Das,Meals,2026-05-10,Temple Tiffin,Temple Tiffin M20112,790.0,0.0,0.0,12
+EX-0135,Farah Krishnan,Meals,2026-05-15,Spice Route,Spice Route M20126,680.0,0.0,0.0,8
+EX-0136,Mohan Bose,Own car,2026-05-24,Own car,,999.0,0.0,0.0,1
+EX-0137,Jaya Khan,Own car,2026-05-15,Own car,,1080.0,0.0,0.0,10
+EX-0138,Priya Pillai,Local travel,2026-05-13,City cabs,City cabs T20123,870.0,0.0,0.0,12
+EX-0139,Latha Nair,Local travel,2026-05-19,Metro taxi,Metro taxi T20138,220.0,0.0,0.0,7
+EX-0140,Nila Mathew,Meals,2026-05-14,Cafe Madras,Cafe Madras M20125,310.0,0.0,0.0,12
+EX-0141,Mohan Bose,Hotel,2026-05-18,Grand Orchid,Grand Orchid H20137,8600.0,0.0,0.0,9
+EX-0142,Priya Krishnan,Meals,2026-05-17,Spice Route,Spice Route M20132,600.0,0.0,0.0,10
+EX-0143,Sneha Sheikh,Local travel,2026-05-16,City cabs,City cabs T20129,810.0,0.0,0.0,11
+EX-0144,Gautam Rao,Meals,2026-05-21,Cafe Madras,Cafe Madras M20144,320.0,0.0,0.0,6
+EX-0145,Nila Mathew,Local travel,2026-05-19,Metro taxi,Metro taxi T20140,600.0,0.0,0.0,8
+EX-0146,Helen Khan,Meals,2026-05-23,Spice Route,Spice Route M20150,150.0,0.0,0.0,5
+EX-0147,Helen Krishnan,Local travel,2026-05-17,Metro taxi,Metro taxi T20133,220.0,0.0,0.0,11
+EX-0148,Qadir Rao,Meals,2026-05-16,Cafe Madras,Cafe Madras M20131,660.0,0.0,0.0,12
+EX-0149,Uma Sheikh,Local travel,2026-05-26,Metro taxi,Metro taxi T20158,130.0,0.0,0.0,2
+EX-0150,Yamini Menon,Meals,2026-05-21,Annapurna Bhavan,Annapurna Bhavan M20145,610.0,0.0,0.0,7
+EX-0151,Kiran Menon,Hotel,2026-05-20,Green Park Inn,Green Park Inn H20141,8600.0,0.0,0.0,9
+EX-0152,Kiran Menon,Own car,2026-05-21,Own car,,1111.0,202.0,0.0,8
+EX-0153,Varun Mathew,Local travel,2026-05-22,City cabs,City cabs T20146,490.0,0.0,0.0,7
+EX-0154,Jaya Khan,Local travel,2026-05-23,City cabs,City cabs T20149,170.0,0.0,0.0,6
+EX-0155,Priya Pillai,Meals,2026-05-25,Annapurna Bhavan,Annapurna Bhavan M20155,420.0,0.0,0.0,4
+EX-0156,Imran Sheikh,Own car,2026-05-18,Own car,,1080.0,0.0,0.0,12
+EX-0157,Uma Menon,Meals,2026-05-25,Cafe Madras,Cafe Madras M20157,410.0,0.0,0.0,5
+EX-0158,Dev Bose,Hotel,2026-05-19,Lotus Residency,Lotus Residency H20139,7800.0,0.0,0.0,11
+EX-0159,Nila Mathew,Train or bus,2026-05-28,State bus,State bus R20164,1530.0,0.0,0.0,2
+EX-0160,Helen Khan,Meals,2026-05-25,Temple Tiffin,Temple Tiffin M20156,760.0,0.0,0.0,7
+EX-0161,Kiran Menon,Meals,2026-05-20,Cafe Madras,Cafe Madras M20143,300.0,0.0,0.0,12
+EX-0162,Kiran Menon,Local travel,2026-05-26,Metro taxi,Metro taxi T20159,330.0,0.0,0.0,6
+EX-0163,Kiran Menon,Local travel,2026-05-29,Metro taxi,Metro taxi T20166,490.0,0.0,0.0,3
+EX-0164,Imran Das,Local travel,2026-05-28,Metro taxi,Metro taxi T20165,660.0,0.0,0.0,4
+EX-0165,Uma Menon,Local travel,2026-05-26,City cabs,City cabs T20160,690.0,0.0,0.0,7
+EX-0166,Dev Bose,Train or bus,2026-05-24,Railways,Railways R20154,1610.0,0.0,0.0,9
+EX-0167,Varun Nair,Local travel,2026-05-22,Metro taxi,Metro taxi T20148,390.0,0.0,0.0,11
+EX-0168,Farah Krishnan,Hotel,2026-05-22,Lotus Residency,Lotus Residency H20147,13500.0,0.0,0.0,12
+EX-0169,Mohan Bose,Own car,2026-05-27,Own car,,936.0,0.0,0.0,7
+EX-0170,Yamini Menon,Train or bus,2026-05-27,State bus,State bus R20161,1670.0,0.0,0.0,7
+EX-0171,Kiran Menon,Hotel,2026-05-24,Lotus Residency,Lotus Residency H20153,2400.0,0.0,0.0,11
+EX-0172,Kiran Menon,Hotel,2026-06-03,Hotel Sangam View,Hotel Sangam View H20181,3400.0,0.0,0.0,1
+EX-0173,Qadir Das,Train or bus,2026-05-28,Railways,Railways R20163,1400.0,0.0,0.0,7
+EX-0174,Sneha Sheikh,Own car,2026-05-23,Own car,,369.0,0.0,0.0,12
+EX-0175,Jaya Nair,Local travel,2026-05-30,City cabs,City cabs T20171,340.0,0.0,0.0,6
+EX-0176,Nila Pillai,Meals,2026-06-02,Temple Tiffin,Temple Tiffin M20179,790.0,0.0,0.0,3
+EX-0177,Jaya Nair,Hotel,2026-06-04,Grand Orchid,Grand Orchid H20508,5800.0,1300.0,0.0,2
+EX-0178,Dev Bose,Local travel,2026-06-05,Metro taxi,Metro taxi T20187,260.0,0.0,0.0,1
+EX-0179,Imran Das,Local travel,2026-05-29,City cabs,,680.0,0.0,680.0,8
+EX-0180,Jaya Khan,Meals,2026-06-04,Spice Route,Spice Route M20185,400.0,0.0,0.0,2
+EX-0181,Uma Sheikh,Meals,2026-05-30,Annapurna Bhavan,Annapurna Bhavan M20170,960.0,0.0,0.0,7
+EX-0182,Varun Nair,Own car,2026-06-04,Own car,,693.0,0.0,0.0,2
+EX-0183,Latha Mathew,Local travel,2026-05-29,Metro taxi,Metro taxi T20168,330.0,0.0,0.0,10
+EX-0184,Mohan Bose,Local travel,2026-06-03,Metro taxi,Metro taxi T20182,410.0,0.0,0.0,5
+EX-0185,Asha Mathew,Train or bus,2026-06-01,Railways,Railways R20177,1140.0,0.0,0.0,7
+EX-0186,Farah Pillai,Meals,2026-06-04,Annapurna Bhavan,Annapurna Bhavan M20184,410.0,0.0,0.0,4
+EX-0187,Priya Pillai,Own car,2026-06-02,Own car,,540.0,0.0,0.0,6
+EX-0188,Qadir Rao,Meals,2026-06-06,Spice Route,Spice Route M20190,550.0,0.0,0.0,2
+EX-0189,Tarun Khan,Local travel,2026-06-03,City cabs,City cabs T20180,150.0,0.0,0.0,5
+EX-0190,Tarun Nair,Own car,2026-05-31,Own car,,558.0,0.0,0.0,9
+EX-0191,Tarun Nair,Meals,2026-06-06,Temple Tiffin,Temple Tiffin M20191,960.0,0.0,0.0,3
+EX-0192,Tarun Khan,Local travel,2026-06-07,City cabs,City cabs T20194,630.0,0.0,0.0,2
+EX-0193,Yamini Menon,Local travel,2026-06-01,Metro taxi,Metro taxi T20175,520.0,0.0,0.0,8
+EX-0194,Yamini Menon,Hotel,2026-06-07,Green Park Inn,Green Park Inn H20192,3900.0,0.0,0.0,2
+EX-0195,Kiran Sheikh,Own car,2026-05-30,Own car,,630.0,0.0,0.0,11
+EX-0196,Ravi Krishnan,Own car,2026-05-29,Own car,,702.0,0.0,0.0,12
+EX-0197,Yamini Menon,Local travel,2026-06-05,City cabs,City cabs T20188,620.0,0.0,0.0,5
+EX-0198,Latha Nair,Meals,2026-06-01,Cafe Madras,Cafe Madras M20176,930.0,0.0,0.0,10
+EX-0199,Latha Nair,Local travel,2026-06-05,Metro taxi,Metro taxi T20186,260.0,0.0,0.0,6
+EX-0200,Tarun Khan,Hotel,2026-06-06,Lotus Residency,Lotus Residency H20189,2900.0,0.0,0.0,5
+EX-0201,Varun Mathew,Own car,2026-06-10,Own car,,891.0,0.0,0.0,2
+EX-0202,Yamini Bose,Meals,2026-05-31,Temple Tiffin,Temple Tiffin M20173,670.0,0.0,0.0,12
+EX-0203,Helen Krishnan,Local travel,2026-06-10,Metro taxi,Metro taxi T20200,590.0,0.0,0.0,2
+EX-0204,Imran Das,Train or bus,2026-06-09,Railways,Railways R20199,800.0,0.0,0.0,3
+EX-0205,Uma Sheikh,Own car,2026-05-31,Own car,,612.0,0.0,0.0,12
+EX-0206,Mohan Bose,Train or bus,2026-06-12,State bus,State bus R20206,1030.0,0.0,0.0,1
+EX-0207,Imran Sheikh,Meals,2026-06-11,Cafe Madras,Cafe Madras M20205,960.0,0.0,0.0,4
+EX-0208,Kiran Menon,Hotel,2026-06-08,Grand Orchid,Grand Orchid H20195,2900.0,0.0,0.0,7
+EX-0209,Omar Rao,Meals,2026-06-14,Temple Tiffin,Temple Tiffin M20214,230.0,0.0,0.0,1
+EX-0210,Mohan Menon,Own car,2026-06-09,Own car,,1089.0,0.0,0.0,6
+EX-0211,Jaya Nair,Meals,2026-06-10,Spice Route,Spice Route M20202,650.0,0.0,0.0,6
+EX-0212,Yamini Bose,Meals,2026-06-14,Temple Tiffin,Temple Tiffin M20212,650.0,0.0,0.0,2
+EX-0213,Farah Pillai,Meals,2026-06-15,Temple Tiffin,Temple Tiffin M20216,220.0,0.0,0.0,1
+EX-0214,Mohan Menon,Local travel,2026-06-07,Metro taxi,Metro taxi T20193,460.0,0.0,0.0,10
+EX-0215,Ravi Krishnan,Own car,2026-06-16,Own car,,864.0,0.0,0.0,1
+EX-0216,Mohan Menon,Meals,2026-06-17,Annapurna Bhavan,Annapurna Bhavan M20222,870.0,0.0,0.0,1
+EX-0217,Dev Bose,Hotel,2026-06-14,Hotel Sangam View,Hotel Sangam View H20213,4300.0,0.0,0.0,5
+EX-0218,Qadir Rao,Meals,2026-06-11,Temple Tiffin,Temple Tiffin M20204,310.0,0.0,0.0,8
+EX-0219,Asha Pillai,Meals,2026-06-18,Cafe Madras,Cafe Madras M20524,860.0,0.0,0.0,2
+EX-0220,Jaya Nair,Train or bus,2026-06-08,Railways,Railways R20196,850.0,0.0,0.0,12
+EX-0221,Kiran Menon,Meals,2026-06-08,Temple Tiffin,Temple Tiffin M20197,730.0,0.0,0.0,12
+EX-0222,Omar Rao,Local travel,2026-06-15,City cabs,City cabs T20215,580.0,0.0,0.0,5
+EX-0223,Jaya Khan,Meals,2026-06-13,Spice Route,Spice Route M20211,500.0,0.0,0.0,7
+EX-0224,Latha Nair,Local travel,2026-06-12,Metro taxi,Metro taxi T20207,480.0,0.0,0.0,8
+EX-0225,Varun Nair,Own car,2026-06-12,Own car,,1044.0,0.0,0.0,8
+EX-0226,Imran Sheikh,Local travel,2026-06-11,Metro taxi,Metro taxi T20203,820.0,0.0,0.0,11
+EX-0227,Imran Das,Train or bus,2026-04-10,Railways,Railways R20512,1880.0,0.0,0.0,73
+EX-0228,Qadir Das,Own car,2026-06-13,Own car,,1242.0,0.0,0.0,10
+EX-0229,Kiran Sheikh,Hotel,2026-06-13,Hotel Sangam View,Hotel Sangam View H20209,4300.0,0.0,0.0,10
+EX-0230,Tarun Nair,Local travel,2026-06-19,Metro taxi,Metro taxi T20226,420.0,0.0,0.0,5
+EX-0231,Ravi Krishnan,Meals,2026-06-20,Cafe Madras,Cafe Madras M20230,510.0,0.0,0.0,4
+EX-0232,Yamini Bose,Own car,2026-06-16,Own car,,756.0,0.0,0.0,9
+EX-0233,Yamini Bose,Local travel,2026-06-24,City cabs,City cabs T20240,400.0,0.0,0.0,1
+EX-0234,Tarun Khan,Meals,2026-06-22,Cafe Madras,Cafe Madras M20236,620.0,0.0,0.0,3
+EX-0235,Jaya Nair,Own car,2026-06-17,Own car,,630.0,0.0,0.0,9
+EX-0236,Nila Pillai,Hotel,2026-06-18,Grand Orchid,Grand Orchid H20223,2400.0,0.0,0.0,8
+EX-0237,Dev Bose,Hotel,2026-06-23,Grand Orchid,Grand Orchid H20501,12800.0,3800.0,0.0,3
+EX-0238,Helen Krishnan,Meals,2026-06-19,Annapurna Bhavan,Annapurna Bhavan M20227,410.0,0.0,0.0,7
+EX-0239,Imran Das,Local travel,2026-06-17,City cabs,City cabs T20221,660.0,0.0,0.0,9
+EX-0240,Latha Nair,Own car,2026-06-23,Own car,,1548.0,387.0,0.0,3
+EX-0241,Latha Nair,Meals,2026-06-24,Spice Route,Spice Route M20241,970.0,0.0,0.0,2
+EX-0242,Uma Sheikh,Hotel,2026-06-18,Grand Orchid,Grand Orchid H20225,7200.0,0.0,0.0,8
+EX-0243,Varun Nair,Own car,2026-06-16,Own car,,936.0,0.0,0.0,10
+EX-0244,Imran Sheikh,Meals,2026-06-22,Temple Tiffin,Temple Tiffin M20234,450.0,0.0,0.0,5
+EX-0245,Latha Mathew,Meals,2026-06-23,Cafe Madras,Cafe Madras M20237,270.0,0.0,0.0,4
+EX-0246,Priya Krishnan,Own car,2026-06-21,Own car,,630.0,0.0,0.0,6
+EX-0247,Uma Menon,Meals,2026-06-18,Cafe Madras,Cafe Madras M20224,440.0,0.0,0.0,9
+EX-0248,Farah Pillai,Meals,2026-06-20,Cafe Madras,Cafe Madras M20229,370.0,0.0,0.0,7
+EX-0249,Latha Nair,Local travel,2026-06-25,City cabs,City cabs T20245,200.0,0.0,0.0,2
+EX-0250,Nila Pillai,Hotel,2026-06-23,Hotel Sangam View,Hotel Sangam View H20238,3400.0,0.0,0.0,6
+EX-0251,Gautam Rao,Meals,2026-06-25,Temple Tiffin,Temple Tiffin M20243,360.0,0.0,0.0,4
+EX-0252,Jaya Nair,Train or bus,2026-06-26,State bus,State bus R20246,1500.0,0.0,0.0,4
+EX-0253,Priya Krishnan,Meals,2026-06-19,Temple Tiffin,Temple Tiffin M20228,430.0,0.0,0.0,12
+EX-0254,Kiran Sheikh,Local travel,2026-06-29,Metro taxi,Metro taxi T20254,460.0,0.0,0.0,2
+EX-0255,Kiran Menon,Local travel,2026-06-25,City cabs,City cabs T20244,820.0,0.0,0.0,7
+EX-0256,Gautam Rao,Local travel,2026-06-30,City cabs,City cabs T20259,700.0,0.0,0.0,2
+EX-0257,Mohan Menon,Local travel,2026-06-20,Metro taxi,Metro taxi T20231,370.0,0.0,0.0,12
+EX-0258,Helen Krishnan,Hotel,2026-06-21,Lotus Residency,Lotus Residency H20233,2400.0,0.0,0.0,12
+EX-0259,Nila Mathew,Local travel,2026-06-30,Metro taxi,Metro taxi T20257,310.0,0.0,0.0,3
+EX-0260,Omar Rao,Meals,2026-06-22,Spice Route,Spice Route M20235,150.0,0.0,0.0,12
+EX-0261,Farah Pillai,Local travel,2026-06-26,City cabs,City cabs T20248,300.0,0.0,0.0,8
+EX-0262,Farah Pillai,Own car,2026-07-02,Own car,,1107.0,0.0,0.0,2
+EX-0263,Jaya Khan,Meals,2026-06-23,Spice Route,Spice Route M20239,270.0,0.0,0.0,11
+EX-0264,Latha Nair,Local travel,2026-06-27,City cabs,City cabs T20250,340.0,0.0,0.0,7
+EX-0265,Jaya Nair,Meals,2026-06-28,Cafe Madras,Cafe Madras M20251,230.0,0.0,0.0,8
+EX-0266,Mohan Bose,Meals,2026-06-26,Spice Route,Spice Route M20247,800.0,0.0,0.0,10
+EX-0267,Gautam Rao,Train or bus,2026-07-05,State bus,State bus R20271,1300.0,0.0,0.0,1
+EX-0268,Helen Krishnan,Local travel,2026-06-27,Metro taxi,Metro taxi T20249,260.0,0.0,0.0,9
+EX-0269,Nila Mathew,Local travel,2026-06-24,City cabs,City cabs T20242,760.0,0.0,0.0,12
+EX-0270,Qadir Rao,Local travel,2026-06-30,City cabs,,840.0,0.0,840.0,6
+EX-0271,Ravi Khan,Meals,2026-06-30,Annapurna Bhavan,Annapurna Bhavan M20258,880.0,0.0,0.0,7
+EX-0272,Asha Mathew,Hotel,2026-06-29,Green Park Inn,Green Park Inn H20256,3400.0,0.0,0.0,8
+EX-0273,Asha Mathew,Own car,2026-07-06,Own car,,594.0,0.0,0.0,1
+EX-0274,Sneha Sheikh,Hotel,2026-07-04,Hotel Sangam View,Hotel Sangam View H20269,4300.0,0.0,0.0,4
+EX-0275,Omar Bose,Hotel,2026-07-06,Lotus Residency,Lotus Residency H20274,9000.0,0.0,0.0,2
+EX-0276,Latha Mathew,Train or bus,2026-07-01,Railways,Railways R20261,300.0,0.0,0.0,8
+EX-0277,Yamini Bose,Local travel,2026-06-28,City cabs,City cabs T20252,400.0,0.0,0.0,11
+EX-0278,Kiran Sheikh,Local travel,2026-07-03,Metro taxi,Metro taxi T20268,580.0,0.0,0.0,6
+EX-0279,Priya Pillai,Meals,2026-07-05,Annapurna Bhavan,Annapurna Bhavan M20273,650.0,0.0,0.0,4
+EX-0280,Ravi Krishnan,Local travel,2026-07-04,Metro taxi,Metro taxi T20270,540.0,0.0,0.0,5
+EX-0281,Ravi Khan,Meals,2026-07-09,Cafe Madras,Cafe Madras M20285,450.0,0.0,0.0,1
+EX-0282,Imran Das,Train or bus,2026-07-02,State bus,State bus R20265,1310.0,0.0,0.0,8
+EX-0283,Mohan Menon,Train or bus,2026-07-05,Railways,Railways R20272,1040.0,0.0,0.0,5
+EX-0284,Mohan Menon,Train or bus,2026-07-08,Railways,Railways R20282,1240.0,0.0,0.0,2
+EX-0285,Varun Nair,Meals,2026-06-28,Annapurna Bhavan,Annapurna Bhavan M20253,930.0,0.0,0.0,12
+EX-0286,Qadir Das,Local travel,2026-07-07,Metro taxi,Metro taxi T20277,370.0,0.0,0.0,4
+EX-0287,Tarun Nair,Meals,2026-07-10,Spice Route,Spice Route M20287,360.0,0.0,0.0,1
+EX-0288,Yamini Bose,Train or bus,2026-04-24,Railways,Railways R20511,700.0,0.0,0.0,78
+EX-0289,Dev Bose,Hotel,2026-07-01,Hotel Sangam View,Hotel Sangam View H20260,5800.0,0.0,0.0,10
+EX-0290,Gautam Rao,Train or bus,2026-06-29,Railways,Railways R20255,1390.0,0.0,0.0,12
+EX-0291,Imran Das,Hotel,2026-07-07,Grand Orchid,Grand Orchid H20279,3900.0,0.0,0.0,4
+EX-0292,Mohan Bose,Meals,2026-07-11,Temple Tiffin,Temple Tiffin M20288,610.0,0.0,0.0,2
+EX-0293,Asha Mathew,Own car,2026-07-02,Own car,,270.0,0.0,0.0,11
+EX-0294,Asha Mathew,Local travel,2026-07-05,City cabs,,640.0,0.0,640.0,8
+EX-0295,Imran Das,Hotel,2026-07-10,Green Park Inn,Green Park Inn H20286,2400.0,0.0,0.0,3
+EX-0296,Sneha Das,Train or bus,2026-07-01,State bus,State bus R20262,1610.0,0.0,0.0,12
+EX-0297,Dev Rao,Hotel,2026-07-03,Green Park Inn,Green Park Inn H20267,2900.0,0.0,0.0,11
+EX-0298,Farah Pillai,Local travel,2026-07-03,City cabs,City cabs T20266,630.0,0.0,0.0,11
+EX-0299,Tarun Khan,Meals,2026-07-12,Temple Tiffin,Temple Tiffin M20291,660.0,0.0,0.0,3
+EX-0300,Omar Bose,Train or bus,2026-07-08,Railways,Railways R20281,1190.0,0.0,0.0,8
+EX-0301,Nila Pillai,Meals,2026-07-14,Cafe Madras,Cafe Madras M20298,310.0,0.0,0.0,3
+EX-0302,Priya Krishnan,Meals,2026-07-07,Annapurna Bhavan,Annapurna Bhavan M20278,960.0,0.0,0.0,10
+EX-0303,Tarun Nair,Local travel,2026-07-14,Metro taxi,Metro taxi T20299,470.0,0.0,0.0,3
+EX-0304,Dev Bose,Client gifts,2026-07-16,Regal Gifts,Regal Gifts G20516,4900.0,0.0,0.0,1
+EX-0305,Dev Bose,Client gifts,2026-07-16,Regal Gifts,Regal Gifts G20517,4900.0,0.0,0.0,1
+EX-0306,Dev Bose,Client gifts,2026-07-16,Regal Gifts,Regal Gifts G20518,4800.0,0.0,0.0,1
+EX-0307,Kiran Sheikh,Meals,2026-07-09,Annapurna Bhavan,Annapurna Bhavan M20283,350.0,0.0,0.0,8
+EX-0308,Sneha Das,Train or bus,2026-07-13,Railways,Railways R20295,1090.0,0.0,0.0,4
+EX-0309,Yamini Menon,Hotel,2026-07-11,Hotel Sangam View,Hotel Sangam View H20290,5800.0,0.0,0.0,6
+EX-0310,Dev Bose,Meals,2026-07-06,Temple Tiffin,Temple Tiffin M20276,630.0,0.0,0.0,12
+EX-0311,Jaya Khan,Hotel,2026-07-17,Lotus Residency,Lotus Residency H20305,3400.0,0.0,0.0,1
+EX-0312,Yamini Menon,Own car,2026-07-13,Own car,,225.0,0.0,0.0,5
+EX-0313,Helen Khan,Local travel,2026-07-11,Metro taxi,Metro taxi T20289,640.0,0.0,0.0,9
+EX-0314,Imran Sheikh,Local travel,2026-07-18,Metro taxi,Metro taxi T20308,710.0,0.0,0.0,2
+EX-0315,Latha Mathew,Meals,2026-07-14,Spice Route,Spice Route M20297,650.0,0.0,0.0,6
+EX-0316,Priya Krishnan,Train or bus,2026-07-12,State bus,State bus R20292,1770.0,0.0,0.0,8
+EX-0317,Qadir Das,Own car,2026-07-09,Own car,,252.0,0.0,0.0,11
+EX-0318,Asha Mathew,Local travel,2026-07-12,City cabs,,1460.0,0.0,1460.0,8
+EX-0319,Gautam Rao,Local travel,2026-07-17,City cabs,City cabs T20306,860.0,0.0,0.0,3
+EX-0320,Sneha Das,Local travel,2026-07-08,City cabs,City cabs T20280,120.0,0.0,0.0,12
+EX-0321,Sneha Das,Train or bus,2026-07-15,Railways,Railways R20301,1330.0,0.0,0.0,5
+EX-0322,Uma Sheikh,Train or bus,2026-07-18,State bus,State bus R20310,1650.0,0.0,0.0,2
+EX-0323,Mohan Bose,Meals,2026-07-18,Temple Tiffin,Temple Tiffin M20309,610.0,0.0,0.0,3
+EX-0324,Imran Das,Meals,2026-07-13,Annapurna Bhavan,Annapurna Bhavan M20294,790.0,0.0,0.0,8
+EX-0325,Farah Pillai,Local travel,2026-07-16,Metro taxi,Metro taxi T20304,610.0,0.0,0.0,6
+EX-0326,Yamini Bose,Local travel,2026-07-22,Metro taxi,Metro taxi T20321,190.0,0.0,0.0,1
+EX-0327,Dev Bose,Local travel,2026-07-19,Metro taxi,Metro taxi T20311,470.0,0.0,0.0,4
+EX-0328,Imran Das,Local travel,2026-07-17,City cabs,City cabs T20307,760.0,0.0,0.0,6
+EX-0329,Dev Rao,Local travel,2026-07-22,City cabs,City cabs T20320,350.0,0.0,0.0,2
+EX-0330,Farah Krishnan,Train or bus,2026-05-06,Railways,Railways R20510,730.0,0.0,0.0,79
+EX-0331,Sneha Sheikh,Own car,2026-07-19,Own car,,441.0,0.0,0.0,5
+EX-0332,Gautam Rao,Own car,2026-07-12,Own car,,261.0,0.0,0.0,12
+EX-0333,Omar Bose,Meals,2026-07-20,Annapurna Bhavan,Annapurna Bhavan M20315,400.0,0.0,0.0,4
+EX-0334,Omar Bose,Own car,2026-07-21,Own car,,414.0,0.0,0.0,3
+EX-0335,Mohan Bose,Meals,2026-07-19,Spice Route,Spice Route M20313,480.0,0.0,0.0,6
+EX-0336,Latha Nair,Own car,2026-07-22,Own car,,1500.0,375.0,0.0,3
+EX-0337,Priya Pillai,Meals,2026-07-09,Cafe Madras,Cafe Madras M20285,450.0,0.0,0.0,16
+EX-0338,Kiran Menon,Meals,2026-07-21,Cafe Madras,Cafe Madras M20318,880.0,0.0,0.0,6
+EX-0339,Gautam Rao,Meals,2026-07-24,Annapurna Bhavan,Annapurna Bhavan M20325,440.0,0.0,0.0,3
+EX-0340,Nila Mathew,Hotel,2026-07-15,Grand Orchid,Grand Orchid H20300,3900.0,0.0,0.0,12
+EX-0341,Omar Bose,Train or bus,2026-07-15,Railways,Railways R20302,350.0,0.0,0.0,12
+EX-0342,Tarun Khan,Local travel,2026-07-23,Metro taxi,Metro taxi T20324,300.0,0.0,0.0,4
+EX-0343,Farah Krishnan,Own car,2026-07-25,Own car,,810.0,0.0,0.0,3
+EX-0344,Mohan Bose,Local travel,2026-07-20,Metro taxi,Metro taxi T20314,450.0,0.0,0.0,8
+EX-0345,Ravi Khan,Train or bus,2026-05-15,Railways,Railways R20513,1820.0,0.0,0.0,74
+EX-0346,Uma Menon,Meals,2026-07-16,Spice Route,Spice Route M20303,580.0,0.0,0.0,12
+EX-0347,Yamini Bose,Local travel,2026-07-24,Metro taxi,Metro taxi T20326,400.0,0.0,0.0,4
+EX-0348,Yamini Menon,Local travel,2026-07-23,City cabs,City cabs T20323,140.0,0.0,0.0,5
+EX-0349,Qadir Das,Train or bus,2026-07-25,State bus,State bus R20330,470.0,0.0,0.0,4
+EX-0350,Jaya Khan,Train or bus,2026-07-27,Railways,Railways R20334,1420.0,0.0,0.0,2
+EX-0351,Nila Mathew,Train or bus,2026-07-28,State bus,State bus R20339,680.0,0.0,0.0,1
+EX-0352,Qadir Rao,Local travel,2026-07-26,City cabs,City cabs T20331,630.0,0.0,0.0,3
+EX-0353,Imran Sheikh,Hotel,2026-07-24,Grand Orchid,Grand Orchid H20327,4500.0,0.0,0.0,6
+EX-0354,Latha Mathew,Own car,2026-07-22,Own car,,1356.0,339.0,0.0,8
+EX-0355,Varun Mathew,Own car,2026-07-20,Own car,,1242.0,0.0,0.0,10
+EX-0356,Farah Pillai,Own car,2026-07-21,Own car,,414.0,0.0,0.0,9
+EX-0357,Tarun Khan,Own car,2026-07-26,Own car,,1224.0,0.0,0.0,4
+EX-0358,Yamini Bose,Local travel,2026-07-25,Metro taxi,Metro taxi T20329,390.0,0.0,0.0,6
+EX-0359,Yamini Bose,Local travel,2026-07-28,Metro taxi,Metro taxi T20337,260.0,0.0,0.0,3
+EX-0360,Kiran Sheikh,Hotel,2026-07-28,Grand Orchid,Grand Orchid H20338,12900.0,0.0,0.0,3
+EX-0361,Imran Sheikh,Train or bus,2026-07-29,Railways,Railways R20340,1040.0,0.0,0.0,5
+EX-0362,Farah Pillai,Meals,2026-07-30,Annapurna Bhavan,Annapurna Bhavan M20342,600.0,0.0,0.0,4
+EX-0363,Gautam Rao,Local travel,2026-07-31,City cabs,City cabs T20345,260.0,0.0,0.0,3
+EX-0364,Omar Bose,Local travel,2026-07-22,City cabs,City cabs T20322,370.0,0.0,0.0,12
+EX-0365,Sneha Das,Local travel,2026-07-30,City cabs,City cabs T20344,380.0,0.0,0.0,4
+EX-0366,Asha Mathew,Hotel,2026-07-26,Grand Orchid,Grand Orchid H20333,3900.0,0.0,0.0,9
+EX-0367,Gautam Rao,Meals,2026-08-03,Temple Tiffin,Temple Tiffin M20355,910.0,0.0,0.0,1
+EX-0368,Helen Krishnan,Own car,2026-07-28,Own car,,1500.0,375.0,0.0,7
+EX-0369,Priya Pillai,Local travel,2026-07-31,Metro taxi,Metro taxi T20347,140.0,0.0,0.0,4
+EX-0370,Farah Krishnan,Meals,2026-07-21,Cafe Madras,Cafe Madras M20318,880.0,0.0,0.0,15
+EX-0371,Jaya Khan,Local travel,2026-08-02,City cabs,City cabs T20351,740.0,0.0,0.0,3
+EX-0372,Dev Rao,Hotel,2026-08-02,Green Park Inn,Green Park Inn H20352,11700.0,0.0,0.0,4
+EX-0373,Kiran Menon,Own car,2026-08-01,Own car,,1062.0,0.0,0.0,5
+EX-0374,Imran Sheikh,Local travel,2026-08-02,Metro taxi,Metro taxi T20353,540.0,0.0,0.0,5
+EX-0375,Jaya Nair,Local travel,2026-08-04,Metro taxi,Metro taxi T20357,420.0,0.0,0.0,3
+EX-0376,Ravi Khan,Local travel,2026-07-31,Metro taxi,Metro taxi T20346,300.0,0.0,0.0,7
+EX-0377,Helen Krishnan,Local travel,2026-08-06,City cabs,City cabs T20362,520.0,0.0,0.0,1
+EX-0378,Nila Mathew,Client gifts,2026-08-06,Regal Gifts,Regal Gifts G20522,4800.0,0.0,0.0,1
+EX-0379,Nila Mathew,Client gifts,2026-08-06,Regal Gifts,Regal Gifts G20523,4950.0,0.0,0.0,1
+EX-0380,Latha Mathew,Meals,2026-07-27,Temple Tiffin,Temple Tiffin M20335,700.0,0.0,0.0,12
+EX-0381,Jaya Khan,Meals,2026-08-05,Annapurna Bhavan,Annapurna Bhavan M20361,160.0,0.0,0.0,3
+EX-0382,Mohan Menon,Local travel,2026-07-27,Metro taxi,Metro taxi T20336,510.0,0.0,0.0,12
+EX-0383,Omar Bose,Train or bus,2026-08-01,State bus,State bus R20348,530.0,0.0,0.0,7
+EX-0384,Omar Rao,Meals,2026-07-30,Spice Route,Spice Route M20343,350.0,0.0,0.0,11
+EX-0385,Priya Krishnan,Train or bus,2026-07-29,State bus,State bus R20341,400.0,0.0,0.0,12
+EX-0386,Dev Bose,Local travel,2026-08-07,City cabs,City cabs T20365,860.0,0.0,0.0,3
+EX-0387,Jaya Khan,Local travel,2026-08-07,City cabs,,1000.0,0.0,1000.0,3
+EX-0388,Mohan Menon,Own car,2026-08-09,Own car,,630.0,0.0,0.0,1
+EX-0389,Nila Mathew,Hotel,2026-08-05,Grand Orchid,Grand Orchid H20504,5800.0,1300.0,0.0,5
+EX-0390,Omar Bose,Train or bus,2026-08-03,State bus,State bus R20354,660.0,0.0,0.0,7
+EX-0391,Imran Sheikh,Local travel,2026-08-04,City cabs,City cabs T20358,670.0,0.0,0.0,7
+EX-0392,Helen Khan,Train or bus,2026-08-07,State bus,State bus R20366,1370.0,0.0,0.0,5
+EX-0393,Helen Krishnan,Train or bus,2026-08-06,State bus,State bus R20363,490.0,0.0,0.0,6
+EX-0394,Kiran Sheikh,Meals,2026-08-08,Cafe Madras,Cafe Madras M20368,600.0,0.0,0.0,4
+EX-0395,Varun Nair,Train or bus,2026-08-01,Railways,Railways R20349,1030.0,0.0,0.0,11
+EX-0396,Sneha Sheikh,Local travel,2026-08-05,City cabs,City cabs T20359,530.0,0.0,0.0,8
+EX-0397,Dev Bose,Meals,2026-08-07,Annapurna Bhavan,Annapurna Bhavan M20367,660.0,0.0,0.0,6
+EX-0398,Tarun Khan,Meals,2026-07-30,Annapurna Bhavan,Annapurna Bhavan M20342,600.0,0.0,0.0,14
+EX-0399,Farah Krishnan,Local travel,2026-08-13,Metro taxi,Metro taxi T20382,150.0,0.0,0.0,1
+EX-0400,Priya Krishnan,Train or bus,2026-08-13,Railways,Railways R20384,1280.0,0.0,0.0,1
+EX-0401,Asha Mathew,Local travel,2026-08-05,Metro taxi,Metro taxi T20360,140.0,0.0,0.0,9
+EX-0402,Helen Krishnan,Train or bus,2026-08-06,Railways,Railways R20364,500.0,0.0,0.0,8
+EX-0403,Latha Nair,Hotel,2026-08-13,Lotus Residency,Lotus Residency H20383,10200.0,0.0,0.0,1
+EX-0404,Uma Menon,Meals,2026-08-11,Temple Tiffin,Temple Tiffin M20376,400.0,0.0,0.0,4
+EX-0405,Mohan Menon,Train or bus,2026-08-08,Railways,Railways R20370,450.0,0.0,0.0,7
+EX-0406,Qadir Rao,Meals,2026-08-14,Spice Route,Spice Route M20385,770.0,0.0,0.0,1
+EX-0407,Varun Nair,Meals,2026-08-03,Temple Tiffin,Temple Tiffin M20356,950.0,0.0,0.0,12
+EX-0408,Kiran Menon,Meals,2026-08-08,Cafe Madras,Cafe Madras M20369,700.0,0.0,0.0,9
+EX-0409,Kiran Menon,Hotel,2026-08-15,Lotus Residency,Lotus Residency H20388,2900.0,0.0,0.0,2
+EX-0410,Yamini Bose,Own car,2026-08-09,Own car,,846.0,0.0,0.0,8
+EX-0411,Latha Nair,Train or bus,2026-08-12,Railways,Railways R20379,830.0,0.0,0.0,5
+EX-0412,Mohan Menon,Train or bus,2026-08-10,State bus,State bus R20375,700.0,0.0,0.0,7
+EX-0413,Tarun Khan,Local travel,2026-08-12,City cabs,City cabs T20381,240.0,0.0,0.0,5
+EX-0414,Asha Mathew,Train or bus,2026-08-14,State bus,State bus R20387,760.0,0.0,0.0,4
+EX-0415,Ravi Krishnan,Own car,2026-08-11,Own car,,666.0,0.0,0.0,7
+EX-0416,Sneha Das,Own car,2026-08-11,Own car,,837.0,0.0,0.0,7
+EX-0417,Mohan Bose,Local travel,2026-08-19,Metro taxi,Metro taxi T20401,180.0,0.0,0.0,1
+EX-0418,Farah Pillai,Local travel,2026-08-12,Metro taxi,Metro taxi T20380,430.0,0.0,0.0,8
+EX-0419,Omar Bose,Hotel,2026-08-14,Grand Orchid,Grand Orchid H20506,5800.0,1300.0,0.0,6
+EX-0420,Qadir Rao,Meals,2026-08-17,Temple Tiffin,Temple Tiffin M20395,570.0,0.0,0.0,3
+EX-0421,Jaya Nair,Hotel,2026-08-13,Grand Orchid,Grand Orchid H20505,12800.0,3800.0,0.0,8
+EX-0422,Latha Mathew,Own car,2026-08-14,Own car,,913.0,166.0,0.0,7
+EX-0423,Varun Mathew,Meals,2026-08-14,Spice Route,Spice Route M20386,640.0,0.0,0.0,7
+EX-0424,Imran Das,Meals,2026-08-09,Spice Route,Spice Route M20373,880.0,0.0,0.0,12
+EX-0425,Nila Pillai,Meals,2026-08-10,Spice Route,Spice Route M20374,730.0,0.0,0.0,12
+EX-0426,Nila Mathew,Train or bus,2026-08-16,Railways,Railways R20393,570.0,0.0,0.0,6
+EX-0427,Varun Nair,Train or bus,2026-08-19,Railways,Railways R20400,1730.0,0.0,0.0,3
+EX-0428,Yamini Bose,Hotel,2026-08-17,Grand Orchid,Grand Orchid H20394,6800.0,0.0,0.0,7
+EX-0429,Farah Pillai,Meals,2026-08-20,Spice Route,Spice Route M20403,340.0,0.0,0.0,4
+EX-0430,Latha Nair,Hotel,2026-08-16,Hotel Sangam View,Hotel Sangam View H20392,4300.0,0.0,0.0,8
+EX-0431,Mohan Menon,Train or bus,2026-08-15,State bus,State bus R20389,680.0,0.0,0.0,9
+EX-0432,Uma Sheikh,Local travel,2026-08-16,Metro taxi,Metro taxi T20391,790.0,0.0,0.0,9
+EX-0433,Mohan Bose,Hotel,2026-08-20,Hotel Sangam View,Hotel Sangam View H20402,7200.0,0.0,0.0,7
+EX-0434,Asha Mathew,Meals,2026-08-26,Spice Route,Spice Route M20419,940.0,0.0,0.0,1
+EX-0435,Farah Pillai,Own car,2026-08-18,Own car,,333.0,0.0,0.0,9
+EX-0436,Imran Das,Local travel,2026-08-15,City cabs,City cabs T20390,320.0,0.0,0.0,12
+EX-0437,Ravi Krishnan,Meals,2026-08-21,Cafe Madras,Cafe Madras M20405,780.0,0.0,0.0,6
+EX-0438,Asha Pillai,Meals,2026-08-26,Cafe Madras,Cafe Madras M20525,860.0,0.0,0.0,2
+EX-0439,Latha Mathew,Meals,2026-08-19,Cafe Madras,Cafe Madras M20399,460.0,0.0,0.0,9
+EX-0440,Latha Mathew,Hotel,2026-08-21,Lotus Residency,Lotus Residency H20407,8600.0,0.0,0.0,7
+EX-0441,Omar Rao,Meals,2026-08-20,Annapurna Bhavan,Annapurna Bhavan M20404,270.0,0.0,0.0,8
+EX-0442,Qadir Rao,Meals,2026-08-24,Temple Tiffin,Temple Tiffin M20413,200.0,0.0,0.0,4
+EX-0443,Sneha Das,Local travel,2026-08-18,City cabs,City cabs T20397,890.0,0.0,0.0,10
+EX-0444,Farah Pillai,Meals,2026-08-22,Cafe Madras,Cafe Madras M20410,640.0,0.0,0.0,7
+EX-0445,Nila Mathew,Own car,2026-08-23,Own car,,819.0,0.0,0.0,6
+EX-0446,Omar Bose,Own car,2026-08-21,Own car,,720.0,0.0,0.0,8
+EX-0447,Dev Bose,Local travel,2026-08-18,Metro taxi,Metro taxi T20398,450.0,0.0,0.0,13
+EX-0448,Kiran Sheikh,Local travel,2026-08-22,City cabs,City cabs T20408,340.0,0.0,0.0,9
+EX-0449,Sneha Das,Hotel,2026-08-30,Green Park Inn,Green Park Inn H20430,4500.0,0.0,0.0,1
+EX-0450,Latha Mathew,Meals,2026-08-27,Temple Tiffin,Temple Tiffin M20424,580.0,0.0,0.0,5
+EX-0451,Omar Bose,Own car,2026-08-25,Own car,,693.0,0.0,0.0,7
+EX-0452,Omar Bose,Hotel,2026-08-26,Hotel Sangam View,Hotel Sangam View H20421,4500.0,0.0,0.0,6
+EX-0453,Dev Rao,Meals,2026-08-30,Cafe Madras,Cafe Madras M20431,200.0,0.0,0.0,3
+EX-0454,Kiran Menon,Train or bus,2026-09-01,State bus,State bus R20438,530.0,0.0,0.0,1
+EX-0455,Latha Mathew,Meals,2026-08-24,Annapurna Bhavan,Annapurna Bhavan M20415,720.0,0.0,0.0,9
+EX-0456,Nila Pillai,Meals,2026-08-23,Annapurna Bhavan,Annapurna Bhavan M20411,240.0,0.0,0.0,10
+EX-0457,Mohan Menon,Train or bus,2026-08-25,Railways,Railways R20417,1350.0,0.0,0.0,8
+EX-0458,Nila Mathew,Meals,2026-08-22,Annapurna Bhavan,Annapurna Bhavan M20409,700.0,0.0,0.0,11
+EX-0459,Sneha Sheikh,Meals,2026-08-31,Cafe Madras,Cafe Madras M20434,550.0,0.0,0.0,3
+EX-0460,Helen Khan,Hotel,2026-08-30,Grand Orchid,Grand Orchid H20432,3400.0,0.0,0.0,5
+EX-0461,Kiran Menon,Own car,2026-08-29,Own car,,288.0,0.0,0.0,6
+EX-0462,Mohan Bose,Own car,2026-08-25,Own car,,495.0,0.0,0.0,10
+EX-0463,Omar Rao,Own car,2026-08-27,Own car,,702.0,0.0,0.0,8
+EX-0464,Priya Pillai,Train or bus,2026-08-24,State bus,State bus R20414,1730.0,0.0,0.0,11
+EX-0465,Farah Krishnan,Meals,2026-08-28,Temple Tiffin,Temple Tiffin M20427,600.0,0.0,0.0,10
+EX-0466,Farah Krishnan,Hotel,2026-09-01,Grand Orchid,Grand Orchid H20509,10400.0,1400.0,0.0,6
+EX-0467,Farah Krishnan,Own car,2026-09-05,Own car,,450.0,0.0,0.0,2
+EX-0468,Nila Pillai,Local travel,2026-08-29,Metro taxi,Metro taxi T20428,770.0,0.0,0.0,9
+EX-0469,Ravi Khan,Meals,2026-08-27,Annapurna Bhavan,Annapurna Bhavan M20422,400.0,0.0,0.0,11
+EX-0470,Uma Menon,Local travel,2026-08-28,City cabs,City cabs T20426,880.0,0.0,0.0,10
+EX-0471,Yamini Bose,Meals,2026-09-01,Annapurna Bhavan,Annapurna Bhavan M20436,650.0,0.0,0.0,6
+EX-0472,Priya Pillai,Train or bus,2026-09-06,Railways,Railways R20450,1610.0,0.0,0.0,1
+EX-0473,Ravi Krishnan,Meals,2026-08-28,Spice Route,Spice Route M20425,320.0,0.0,0.0,10
+EX-0474,Tarun Khan,Train or bus,2026-08-26,State bus,State bus R20420,410.0,0.0,0.0,12
+EX-0475,Omar Rao,Hotel,2026-09-04,Lotus Residency,Lotus Residency H20445,4800.0,0.0,0.0,4
+EX-0476,Sneha Sheikh,Hotel,2026-08-31,Green Park Inn,Green Park Inn H20433,2400.0,0.0,0.0,8
+EX-0477,Imran Das,Local travel,2026-08-31,City cabs,,600.0,0.0,600.0,8
+EX-0478,Ravi Krishnan,Meals,2026-09-06,Cafe Madras,Cafe Madras M20452,910.0,0.0,0.0,2
+EX-0479,Varun Nair,Local travel,2026-09-03,City cabs,City cabs T20443,410.0,0.0,0.0,5
+EX-0480,Jaya Nair,Local travel,2026-09-02,Metro taxi,Metro taxi T20439,170.0,0.0,0.0,7
+EX-0481,Mohan Bose,Train or bus,2026-09-03,Railways,Railways R20442,1080.0,0.0,0.0,6
+EX-0482,Uma Sheikh,Meals,2026-08-22,Annapurna Bhavan,Annapurna Bhavan M20409,700.0,0.0,0.0,18
+EX-0483,Gautam Rao,Local travel,2026-09-08,Metro taxi,Metro taxi T20457,680.0,0.0,0.0,2
+EX-0484,Priya Pillai,Own car,2026-09-05,Own car,,957.0,174.0,0.0,5
+EX-0485,Uma Sheikh,Hotel,2026-09-07,Grand Orchid,Grand Orchid H20453,2900.0,0.0,0.0,3
+EX-0486,Nila Pillai,Local travel,2026-09-10,City cabs,City cabs T20464,400.0,0.0,0.0,1
+EX-0487,Sneha Sheikh,Local travel,2026-09-02,Metro taxi,Metro taxi T20440,830.0,0.0,0.0,9
+EX-0488,Yamini Bose,Local travel,2026-09-02,City cabs,City cabs T20441,210.0,0.0,0.0,9
+EX-0489,Dev Bose,Client gifts,2026-09-10,Regal Gifts,Regal Gifts G20519,4700.0,0.0,0.0,1
+EX-0490,Dev Bose,Client gifts,2026-09-10,Regal Gifts,Regal Gifts G20520,4700.0,0.0,0.0,1
+EX-0491,Dev Bose,Client gifts,2026-09-10,Regal Gifts,Regal Gifts G20521,4900.0,0.0,0.0,1
+EX-0492,Jaya Khan,Meals,2026-09-09,Annapurna Bhavan,Annapurna Bhavan M20459,690.0,0.0,0.0,2
+EX-0493,Qadir Das,Train or bus,2026-09-03,State bus,State bus R20444,1510.0,0.0,0.0,9
+EX-0494,Sneha Sheikh,Hotel,2026-09-01,Green Park Inn,Green Park Inn H20437,3400.0,0.0,0.0,11
+EX-0495,Tarun Nair,Local travel,2026-09-07,City cabs,City cabs T20454,160.0,0.0,0.0,5
+EX-0496,Helen Krishnan,Meals,2026-08-31,Spice Route,Spice Route M20435,880.0,0.0,0.0,12
+EX-0497,Tarun Khan,Local travel,2026-09-09,Metro taxi,Metro taxi T20460,180.0,0.0,0.0,3
+EX-0498,Imran Sheikh,Local travel,2026-09-05,City cabs,City cabs T20448,330.0,0.0,0.0,9
+EX-0499,Uma Sheikh,Meals,2026-09-13,Temple Tiffin,Temple Tiffin M20470,500.0,0.0,0.0,2
+EX-0500,Latha Mathew,Meals,2026-09-04,Cafe Madras,Cafe Madras M20447,660.0,0.0,0.0,12
+EX-0501,Qadir Das,Own car,2026-09-15,Own car,,1206.0,0.0,0.0,1
+EX-0502,Uma Menon,Local travel,2026-09-12,City cabs,City cabs T20469,530.0,0.0,0.0,4
+EX-0503,Jaya Khan,Train or bus,2026-09-04,Railways,Railways R20446,1030.0,0.0,0.0,12
+EX-0504,Omar Bose,Meals,2026-09-06,Cafe Madras,Cafe Madras M20451,760.0,0.0,0.0,10
+EX-0505,Omar Rao,Local travel,2026-09-16,Metro taxi,Metro taxi T20481,420.0,0.0,0.0,1
+EX-0506,Asha Mathew,Local travel,2026-09-08,City cabs,City cabs T20456,890.0,0.0,0.0,9
+EX-0507,Tarun Khan,Meals,2026-09-15,Cafe Madras,Cafe Madras M20477,960.0,0.0,0.0,2
+EX-0508,Yamini Menon,Meals,2026-09-10,Spice Route,Spice Route M20462,230.0,0.0,0.0,7
+EX-0509,Imran Sheikh,Local travel,2026-09-13,Metro taxi,Metro taxi T20471,260.0,0.0,0.0,5
+EX-0510,Mohan Bose,Meals,2026-09-10,Cafe Madras,Cafe Madras M20463,490.0,0.0,0.0,8
+EX-0511,Nila Pillai,Meals,2026-09-07,Annapurna Bhavan,Annapurna Bhavan M20455,160.0,0.0,0.0,11
+EX-0512,Ravi Khan,Meals,2026-09-12,Annapurna Bhavan,Annapurna Bhavan M20467,920.0,0.0,0.0,6
+EX-0513,Uma Menon,Hotel,2026-09-12,Grand Orchid,Grand Orchid H20468,2400.0,0.0,0.0,6
+EX-0514,Tarun Nair,Hotel,2026-09-09,Hotel Sangam View,Hotel Sangam View H20461,7800.0,0.0,0.0,10
+EX-0515,Varun Mathew,Train or bus,2026-09-08,State bus,State bus R20458,1450.0,0.0,0.0,11
+EX-0516,Dev Rao,Meals,2026-09-19,Spice Route,Spice Route M20489,540.0,0.0,0.0,2
+EX-0517,Helen Khan,Local travel,2026-09-14,City cabs,City cabs T20475,510.0,0.0,0.0,7
+EX-0518,Helen Khan,Local travel,2026-09-18,Metro taxi,Metro taxi T20484,650.0,0.0,0.0,3
+EX-0519,Jaya Nair,Hotel,2026-09-16,Lotus Residency,Lotus Residency H20479,7800.0,0.0,0.0,5
+EX-0520,Mohan Bose,Local travel,2026-09-11,Metro taxi,Metro taxi T20465,170.0,0.0,0.0,10
+EX-0521,Priya Krishnan,Meals,2026-09-15,Temple Tiffin,Temple Tiffin M20476,970.0,0.0,0.0,6
+EX-0522,Nila Mathew,Meals,2026-09-11,Spice Route,Spice Route M20466,200.0,0.0,0.0,10
+EX-0523,Nila Mathew,Meals,2026-09-14,Spice Route,Spice Route M20473,230.0,0.0,0.0,7
+EX-0524,Omar Bose,Train or bus,2026-09-13,Railways,Railways R20472,1800.0,0.0,0.0,8
+EX-0525,Omar Rao,Local travel,2026-09-20,City cabs,City cabs T20490,150.0,0.0,0.0,2
+EX-0526,Asha Mathew,Local travel,2026-09-22,City cabs,City cabs T20497,640.0,0.0,0.0,1
+EX-0527,Uma Menon,Meals,2026-09-19,Spice Route,Spice Route M20489,540.0,0.0,0.0,5
+EX-0528,Asha Mathew,Own car,2026-09-21,Own car,,1026.0,0.0,0.0,3
+EX-0529,Priya Pillai,Own car,2026-09-18,Own car,,702.0,0.0,0.0,6
+EX-0530,Priya Krishnan,Local travel,2026-09-18,City cabs,City cabs T20486,210.0,0.0,0.0,7
+EX-0531,Latha Mathew,Meals,2026-09-14,Cafe Madras,Cafe Madras M20474,210.0,0.0,0.0,12
+EX-0532,Uma Menon,Meals,2026-09-17,Spice Route,Spice Route M20482,760.0,0.0,0.0,11
+EX-0533,Priya Pillai,Own car,2026-09-16,Own car,,918.0,0.0,0.0,12
+EX-0534,Priya Pillai,Meals,2026-09-19,Temple Tiffin,Temple Tiffin M20487,380.0,0.0,0.0,9
+EX-0535,Varun Nair,Hotel,2026-09-17,Lotus Residency,Lotus Residency H20483,4800.0,0.0,0.0,11
+EX-0536,Mohan Bose,Local travel,2026-09-21,Metro taxi,Metro taxi T20494,420.0,0.0,0.0,8
+EX-0537,Ravi Khan,Train or bus,2026-09-23,State bus,State bus R20499,840.0,0.0,0.0,6
+EX-0538,Jaya Khan,Meals,2026-09-22,Annapurna Bhavan,Annapurna Bhavan M20496,310.0,0.0,0.0,7
+EX-0539,Jaya Nair,Local travel,2026-09-23,City cabs,City cabs T20500,160.0,0.0,0.0,7
+EX-0540,Omar Rao,Local travel,2026-09-20,City cabs,City cabs T20491,230.0,0.0,0.0,10
+EX-0541,Ravi Khan,Local travel,2026-09-22,Metro taxi,Metro taxi T20498,780.0,0.0,0.0,8
+EX-0542,Farah Pillai,Meals,2026-09-19,Temple Tiffin,Temple Tiffin M20488,630.0,0.0,0.0,11
+EX-0543,Imran Das,Own car,2026-09-21,Own car,,1251.0,0.0,0.0,9
+EX-0544,Omar Bose,Meals,2026-09-20,Spice Route,Spice Route M20492,960.0,0.0,0.0,10

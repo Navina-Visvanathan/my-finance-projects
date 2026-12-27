@@ -1,0 +1,121 @@
+Legal name,Code,City,Country,Payment terms (days),Currency,Credit limit
+Sri Lakshmi Stores,C001,Salem,IN,45,INR,305000.0
+Sri Lakshmi Traders,C002,Salem,IN,45,INR,65000.0
+Sri Lakshmi Home Mart,C003,Chennai,IN,30,INR,85000.0
+Sri Lakshmi Electricals,C004,Salem,IN,30,INR,195000.0
+Sri Lakshmi Appliances,C005,Madurai,IN,15,INR,50000.0
+Sri Lakshmi Household,C006,Chennai,IN,15,INR,50000.0
+Coastal Stores,C007,Madurai,IN,30,INR,140000.0
+Coastal Traders,C008,Madurai,IN,30,INR,50000.0
+Coastal Home Mart,C009,Coimbatore,IN,45,INR,75000.0
+Coastal Electricals,C010,Chennai,IN,30,INR,95000.0
+Coastal Appliances,C011,Coimbatore,IN,45,INR,80000.0
+Coastal Household,C012,Chennai,IN,45,INR,60000.0
+Vivid Stores,C013,Madurai,IN,30,INR,50000.0
+Vivid Traders,C014,Salem,IN,15,INR,265000.0
+Vivid Home Mart,C015,Salem,IN,30,INR,80000.0
+Vivid Electricals,C016,Salem,IN,45,INR,165000.0
+Vivid Appliances,C017,Salem,IN,45,INR,205000.0
+Vivid Household,C018,Coimbatore,IN,45,INR,110000.0
+Metro Stores,C019,Madurai,IN,45,INR,110000.0
+Metro Traders,C020,Trichy,IN,30,INR,135000.0
+Metro Home Mart,C021,Chennai,IN,30,INR,50000.0
+Metro Electricals,C022,Coimbatore,IN,15,INR,50000.0
+Metro Appliances,C023,Trichy,IN,15,INR,50000.0
+Metro Household,C024,Salem,IN,15,INR,50000.0
+Anbu Stores,C025,Coimbatore,IN,30,INR,50000.0
+Anbu Traders,C026,Coimbatore,IN,45,INR,130000.0
+Anbu Home Mart,C027,Chennai,IN,30,INR,65000.0
+Anbu Electricals,C028,Chennai,IN,30,INR,65000.0
+Anbu Appliances,C029,Coimbatore,IN,15,INR,335000.0
+Anbu Household,C030,Coimbatore,IN,15,INR,85000.0
+Nilgiri Stores,C031,Salem,IN,15,INR,50000.0
+Nilgiri Traders,C032,Salem,IN,45,INR,65000.0
+Nilgiri Home Mart,C033,Chennai,IN,45,INR,270000.0
+Nilgiri Electricals,C034,Salem,IN,15,INR,55000.0
+Nilgiri Appliances,C035,Chennai,IN,15,INR,100000.0
+Nilgiri Household,C036,Salem,IN,15,INR,50000.0
+Royal Stores,C037,Trichy,IN,30,INR,165000.0
+Royal Traders,C038,Salem,IN,30,INR,50000.0
+Royal Home Mart,C039,Chennai,IN,45,INR,310000.0
+Royal Electricals,C040,Chennai,IN,15,INR,50000.0
+Royal Appliances,C041,Salem,IN,30,INR,305000.0
+Royal Household,C042,Trichy,IN,15,INR,50000.0
+Pearl City Stores,C043,Trichy,IN,30,INR,75000.0
+Pearl City Traders,C044,Salem,IN,30,INR,125000.0
+Pearl City Home Mart,C045,Chennai,IN,45,INR,50000.0
+Pearl City Electricals,C046,Salem,IN,15,INR,120000.0
+Pearl City Appliances,C047,Chennai,IN,15,INR,50000.0
+Pearl City Household,C048,Madurai,IN,15,INR,50000.0
+Garden City Stores,C049,Chennai,IN,15,INR,115000.0
+Garden City Traders,C050,Madurai,IN,45,INR,80000.0
+Garden City Home Mart,C051,Salem,IN,15,INR,60000.0
+Garden City Electricals,C052,Coimbatore,IN,15,INR,95000.0
+Garden City Appliances,C053,Trichy,IN,45,INR,65000.0
+Garden City Household,C054,Trichy,IN,45,INR,150000.0
+Temple Town Stores,C055,Salem,IN,30,INR,135000.0
+Temple Town Traders,C056,Madurai,IN,30,INR,150000.0
+Temple Town Home Mart,C057,Trichy,IN,30,INR,170000.0
+Temple Town Electricals,C058,Salem,IN,30,INR,270000.0
+Temple Town Appliances,C059,Salem,IN,30,INR,50000.0
+Temple Town Household,C060,Salem,IN,45,INR,115000.0
+Harbour Stores,C061,Trichy,IN,45,INR,50000.0
+Harbour Traders,C062,Salem,IN,15,INR,75000.0
+Harbour Home Mart,C063,Salem,IN,45,INR,100000.0
+Harbour Electricals,C064,Madurai,IN,45,INR,90000.0
+Harbour Appliances,C065,Salem,IN,30,INR,110000.0
+Harbour Household,C066,Coimbatore,IN,45,INR,50000.0
+Greenfield Stores,C067,Chennai,IN,45,INR,75000.0
+Greenfield Traders,C068,Trichy,IN,30,INR,50000.0
+Greenfield Home Mart,C069,Madurai,IN,45,INR,55000.0
+Greenfield Electricals,C070,Madurai,IN,30,INR,50000.0
+Greenfield Appliances,C071,Salem,IN,15,INR,50000.0
+Greenfield Household,C072,Coimbatore,IN,45,INR,50000.0
+Lakeview Stores,C073,Salem,IN,30,INR,280000.0
+Lakeview Traders,C074,Coimbatore,IN,30,INR,50000.0
+Lakeview Home Mart,C075,Coimbatore,IN,30,INR,95000.0
+Lakeview Electricals,C076,Trichy,IN,45,INR,150000.0
+Lakeview Appliances,C077,Chennai,IN,45,INR,330000.0
+Lakeview Household,C078,Trichy,IN,45,INR,295000.0
+Star Stores,C079,Trichy,IN,45,INR,120000.0
+Star Traders,C080,Madurai,IN,45,INR,115000.0
+Star Home Mart,C081,Chennai,IN,30,INR,325000.0
+Star Electricals,C082,Trichy,IN,30,INR,50000.0
+Star Appliances,C083,Madurai,IN,45,INR,105000.0
+Star Household,C084,Chennai,IN,45,INR,50000.0
+Bharani Stores,C085,Trichy,IN,45,INR,80000.0
+Bharani Traders,C086,Coimbatore,IN,15,INR,50000.0
+Bharani Home Mart,C087,Madurai,IN,45,INR,255000.0
+Bharani Electricals,C088,Salem,IN,15,INR,50000.0
+Bharani Appliances,C089,Coimbatore,IN,30,INR,140000.0
+Bharani Household,C090,Chennai,IN,45,INR,105000.0
+Orchid Stores,C091,Chennai,IN,30,INR,50000.0
+Orchid Traders,C092,Madurai,IN,30,INR,50000.0
+Orchid Home Mart,C093,Chennai,IN,30,INR,50000.0
+Orchid Electricals,C094,Chennai,IN,15,INR,50000.0
+Orchid Appliances,C095,Chennai,IN,30,INR,155000.0
+Orchid Household,C096,Trichy,IN,15,INR,50000.0
+Hilltop Stores,C097,Coimbatore,IN,45,INR,50000.0
+Hilltop Traders,C098,Chennai,IN,15,INR,50000.0
+Hilltop Home Mart,C099,Trichy,IN,30,INR,50000.0
+Hilltop Electricals,C100,Chennai,IN,30,INR,50000.0
+Hilltop Appliances,C101,Coimbatore,IN,30,INR,175000.0
+Hilltop Household,C102,Salem,IN,15,INR,95000.0
+Sunrise Stores,C103,Chennai,IN,15,INR,50000.0
+Sunrise Traders,C104,Salem,IN,30,INR,50000.0
+Sunrise Home Mart,C105,Madurai,IN,30,INR,125000.0
+Sunrise Electricals,C106,Madurai,IN,45,INR,285000.0
+Sunrise Appliances,C107,Trichy,IN,45,INR,110000.0
+Sunrise Household,C108,Chennai,IN,45,INR,255000.0
+Blue Moon Stores,C109,Coimbatore,IN,45,INR,185000.0
+Blue Moon Traders,C110,Madurai,IN,30,INR,70000.0
+Blue Moon Home Mart,C111,Salem,IN,45,INR,185000.0
+Blue Moon Electricals,C112,Madurai,IN,30,INR,145000.0
+Blue Moon Appliances,C113,Chennai,IN,45,INR,275000.0
+Blue Moon Household,C114,Coimbatore,IN,30,INR,60000.0
+Palani Stores,C115,Madurai,IN,30,INR,75000.0
+Palani Traders,C116,Salem,IN,30,INR,70000.0
+Palani Home Mart,C117,Salem,IN,30,INR,320000.0
+Palani Electricals,C118,Madurai,IN,30,INR,95000.0
+Palani Appliances,C119,Chennai,IN,30,INR,50000.0
+Palani Household,C120,Madurai,IN,30,INR,95000.0

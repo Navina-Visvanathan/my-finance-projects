@@ -1,0 +1,966 @@
+PO Number,Supplier,Order Date,Currency,Item Code,Description,Quantity,Unit Price,Amount
+PO-10001,Redwood Home Products LLP,2026-04-01,INR,IT07,Juicer,15,2150.0,32250.0
+PO-10002,Northfield Domestic LLP,2026-04-01,INR,IT07,Juicer,15,2150.0,32250.0
+PO-10003,Bluepeak Electricals Pvt Ltd,2026-04-01,INR,IT10,Egg boiler,36,310.0,11160.0
+PO-10004,Silverline Domestic Goods,2026-04-01,INR,IT04,Toaster,36,780.0,28080.0
+PO-10005,Trident Cartons Pvt Ltd,2026-04-01,INR,IT18,"Carton, medium",200,34.0,6800.0
+PO-10006,Redwood Home Products LLP,2026-04-01,INR,IT04,Toaster,15,780.0,11700.0
+PO-10007,Bright Hearth Industries LLP,2026-04-02,INR,IT01,Mixer grinder,12,1850.0,22200.0
+PO-10008,Kaveri Appliances Pvt Ltd,2026-04-02,INR,IT10,Egg boiler,30,310.0,9300.0
+PO-10009,Kaveri Appliances Pvt Ltd,2026-04-02,INR,IT02,Electric kettle,12,620.0,7440.0
+PO-10010,Coral Bay Electronics Pvt Ltd,2026-04-02,INR,IT13,Coffee maker,36,1720.0,61920.0
+PO-10011,Silverline Domestic Goods,2026-04-02,INR,IT11,Steam iron,24,720.0,17280.0
+PO-10012,Kaveri Appliances Pvt Ltd,2026-04-03,INR,IT09,Sandwich maker,18,840.0,15120.0
+PO-10013,Tungabhadra Homeware Pvt Ltd,2026-04-03,INR,IT08,Air fryer,30,3200.0,96000.0
+PO-10014,Trident Cartons Pvt Ltd,2026-04-03,INR,IT20,"Carton, printed",250,58.0,14500.0
+PO-10015,Eastern Ghat Appliances,2026-04-03,INR,IT15,Electric chopper,24,560.0,13440.0
+PO-10016,Tungabhadra Homeware Pvt Ltd,2026-04-03,INR,IT05,Hand blender,40,690.0,27600.0
+PO-10017,Bluepeak Electricals Pvt Ltd,2026-04-03,INR,IT06,Rice cooker,15,1340.0,20100.0
+PO-10018,Monsoon Home Tech Pvt Ltd,2026-04-04,INR,IT09,Sandwich maker,18,840.0,15120.0
+PO-10019,Vaigai Electro Works Pvt Ltd,2026-04-04,INR,IT01,Mixer grinder,15,1850.0,27750.0
+PO-10020,Sunbeam Kitchen Tech Pvt Ltd,2026-04-04,INR,IT05,Hand blender,18,690.0,12420.0
+PO-10021,Coral Bay Electronics Pvt Ltd,2026-04-04,INR,IT01,Mixer grinder,24,1850.0,44400.0
+PO-10022,Redwood Home Products LLP,2026-04-04,INR,IT06,Rice cooker,12,1340.0,16080.0
+PO-10023,Trident Cartons Pvt Ltd,2026-04-06,INR,IT20,"Carton, printed",300,58.0,17400.0
+PO-10024,Morning Star Electricals,2026-04-06,INR,IT07,Juicer,36,2150.0,77400.0
+PO-10025,Tungabhadra Homeware Pvt Ltd,2026-04-06,INR,IT02,Electric kettle,15,620.0,9300.0
+PO-10026,Morning Star Electricals,2026-04-06,INR,IT04,Toaster,30,780.0,23400.0
+PO-10027,Copper Kettle Traders,2026-04-06,INR,IT12,Food processor,30,3650.0,109500.0
+PO-10028,Eastern Ghat Appliances,2026-04-06,INR,IT11,Steam iron,15,720.0,10800.0
+PO-10029,Coral Bay Electronics Pvt Ltd,2026-04-06,INR,IT16,Room heater,18,1280.0,23040.0
+PO-10030,Lotus Lane Kitchenware,2026-04-06,INR,IT11,Steam iron,36,720.0,25920.0
+PO-10031,Silverline Domestic Goods,2026-04-06,INR,IT03,Induction cooktop,24,1480.0,35520.0
+PO-10032,Trident Cartons Pvt Ltd,2026-04-06,INR,IT20,"Carton, printed",150,58.0,8700.0
+PO-10033,Coral Bay Electronics Pvt Ltd,2026-04-06,INR,IT13,Coffee maker,12,1720.0,20640.0
+PO-10034,Coral Bay Electronics Pvt Ltd,2026-04-14,INR,IT07,Juicer,18,2150.0,38700.0
+PO-10035,Sunbeam Kitchen Tech Pvt Ltd,2026-04-07,INR,IT13,Coffee maker,36,1720.0,61920.0
+PO-10036,Trident Cartons Pvt Ltd,2026-04-07,INR,IT17,"Carton, large",300,42.0,12600.0
+PO-10037,Palmgrove Packaging,2026-04-07,INR,IT17,"Carton, large",300,42.0,12600.0
+PO-10038,Morning Star Electricals,2026-04-07,INR,IT07,Juicer,30,2150.0,64500.0
+PO-10039,Bluepeak Electricals Pvt Ltd,2026-04-08,INR,IT08,Air fryer,40,3200.0,128000.0
+PO-10040,Northfield Domestic LLP,2026-04-08,INR,IT07,Juicer,30,2150.0,64500.0
+PO-10041,Trident Cartons Pvt Ltd,2026-04-08,INR,IT18,"Carton, medium",250,34.0,8500.0
+PO-10042,Vaigai Electro Works Pvt Ltd,2026-04-08,INR,IT04,Toaster,18,780.0,14040.0
+PO-10043,Vaigai Electro Works Pvt Ltd,2026-04-08,INR,IT09,Sandwich maker,40,840.0,33600.0
+PO-10044,Tungabhadra Homeware Pvt Ltd,2026-04-09,INR,IT02,Electric kettle,36,620.0,22320.0
+PO-10045,Monsoon Home Tech Pvt Ltd,2026-04-09,INR,IT08,Air fryer,40,3200.0,128000.0
+PO-10046,Bluepeak Electricals Pvt Ltd,2026-04-09,INR,IT04,Toaster,15,780.0,11700.0
+PO-10047,Peacock Appliances Pvt Ltd,2026-04-09,INR,IT06,Rice cooker,24,1340.0,32160.0
+PO-10048,Redwood Home Products LLP,2026-04-09,INR,IT12,Food processor,12,3650.0,43800.0
+PO-10049,Kaveri Appliances Pvt Ltd,2026-04-09,INR,IT14,Table fan,24,1150.0,27600.0
+PO-10050,Palmgrove Packaging,2026-04-10,INR,IT18,"Carton, medium",100,34.0,3400.0
+PO-10051,Granite City Electricals Pvt Ltd,2026-04-10,INR,IT07,Juicer,15,2150.0,32250.0
+PO-10052,Trident Cartons Pvt Ltd,2026-04-10,INR,IT20,"Carton, printed",300,58.0,17400.0
+PO-10053,Redwood Home Products LLP,2026-04-10,INR,IT04,Toaster,12,780.0,9360.0
+PO-10054,Bluepeak Electricals Pvt Ltd,2026-04-10,INR,IT04,Toaster,36,780.0,28080.0
+PO-10055,Tungabhadra Homeware Pvt Ltd,2026-04-11,INR,IT02,Electric kettle,24,620.0,14880.0
+PO-10056,Kaveri Appliances Pvt Ltd,2026-04-11,INR,IT04,Toaster,12,780.0,9360.0
+PO-10057,Bright Hearth Industries LLP,2026-04-11,INR,IT08,Air fryer,24,3200.0,76800.0
+PO-10058,Silverline Domestic Goods,2026-04-11,INR,IT03,Induction cooktop,36,1480.0,53280.0
+PO-10059,Trident Cartons Pvt Ltd,2026-04-11,INR,IT20,"Carton, printed",200,58.0,11600.0
+PO-10060,Redwood Home Products LLP,2026-04-13,INR,IT04,Toaster,12,780.0,9360.0
+PO-10061,Northfield Domestic LLP,2026-04-13,INR,IT08,Air fryer,40,3200.0,128000.0
+PO-10062,Silverline Domestic Goods,2026-04-13,INR,IT14,Table fan,36,1150.0,41400.0
+PO-10063,Peacock Appliances Pvt Ltd,2026-04-13,INR,IT16,Room heater,36,1280.0,46080.0
+PO-10064,Tungabhadra Homeware Pvt Ltd,2026-04-13,INR,IT03,Induction cooktop,40,1480.0,59200.0
+PO-10065,Peacock Appliances Pvt Ltd,2026-04-13,INR,IT01,Mixer grinder,18,1850.0,33300.0
+PO-10066,Granite City Electricals Pvt Ltd,2026-04-13,INR,IT06,Rice cooker,12,1340.0,16080.0
+PO-10067,Vaigai Electro Works Pvt Ltd,2026-04-13,INR,IT13,Coffee maker,15,1720.0,25800.0
+PO-10068,Palmgrove Packaging,2026-04-13,INR,IT18,"Carton, medium",150,34.0,5100.0
+PO-10069,Silverline Domestic Goods,2026-04-13,INR,IT04,Toaster,24,780.0,18720.0
+PO-10070,Tungabhadra Homeware Pvt Ltd,2026-04-13,INR,IT03,Induction cooktop,24,1480.0,35520.0
+PO-10071,Kaveri Appliances Pvt Ltd,2026-04-14,INR,IT09,Sandwich maker,18,840.0,15120.0
+PO-10072,Bluepeak Electricals Pvt Ltd,2026-04-14,INR,IT06,Rice cooker,18,1340.0,24120.0
+PO-10073,Redwood Home Products LLP,2026-04-14,INR,IT06,Rice cooker,12,1340.0,16080.0
+PO-10074,Bright Hearth Industries LLP,2026-04-14,INR,IT01,Mixer grinder,12,1850.0,22200.0
+PO-10075,Coral Bay Electronics Pvt Ltd,2026-04-14,INR,IT07,Juicer,40,2150.0,86000.0
+PO-10076,Nandi Homeware LLP,2026-04-14,INR,IT03,Induction cooktop,18,1480.0,26640.0
+PO-10077,Boxwell Packaging LLP,2026-04-15,INR,IT20,"Carton, printed",200,58.0,11600.0
+PO-10078,Northfield Domestic LLP,2026-04-15,INR,IT07,Juicer,24,2150.0,51600.0
+PO-10079,Copper Kettle Traders,2026-04-15,INR,IT14,Table fan,36,1150.0,41400.0
+PO-10080,Tungabhadra Homeware Pvt Ltd,2026-04-15,INR,IT07,Juicer,24,2150.0,51600.0
+PO-10081,Redwood Home Products LLP,2026-04-15,INR,IT04,Toaster,24,780.0,18720.0
+PO-10082,Morning Star Electricals,2026-04-16,INR,IT08,Air fryer,24,3200.0,76800.0
+PO-10083,Bluepeak Electricals Pvt Ltd,2026-04-16,INR,IT11,Steam iron,24,720.0,17280.0
+PO-10084,Silverline Domestic Goods,2026-04-16,INR,IT14,Table fan,40,1150.0,46000.0
+PO-10085,Sunbeam Kitchen Tech Pvt Ltd,2026-04-16,INR,IT13,Coffee maker,18,1720.0,30960.0
+PO-10086,Palmgrove Packaging,2026-04-16,INR,IT18,"Carton, medium",100,34.0,3400.0
+PO-10087,Nandi Homeware LLP,2026-04-17,INR,IT11,Steam iron,40,720.0,28800.0
+PO-10088,Northfield Domestic LLP,2026-04-17,INR,IT13,Coffee maker,36,1720.0,61920.0
+PO-10089,Nandi Homeware LLP,2026-04-17,INR,IT12,Food processor,24,3650.0,87600.0
+PO-10090,Sunbeam Kitchen Tech Pvt Ltd,2026-04-17,INR,IT01,Mixer grinder,24,1850.0,44400.0
+PO-10091,Morning Star Electricals,2026-04-17,INR,IT10,Egg boiler,30,310.0,9300.0
+PO-10092,Bright Hearth Industries LLP,2026-04-17,INR,IT02,Electric kettle,30,620.0,18600.0
+PO-10093,Monsoon Home Tech Pvt Ltd,2026-04-18,INR,IT03,Induction cooktop,36,1480.0,53280.0
+PO-10094,Vaigai Electro Works Pvt Ltd,2026-04-18,INR,IT12,Food processor,40,3650.0,146000.0
+PO-10095,Trident Cartons Pvt Ltd,2026-04-18,INR,IT18,"Carton, medium",200,34.0,6800.0
+PO-10096,Granite City Electricals Pvt Ltd,2026-04-18,INR,IT06,Rice cooker,15,1340.0,20100.0
+PO-10097,Bluepeak Electricals Pvt Ltd,2026-04-18,INR,IT01,Mixer grinder,18,1850.0,33300.0
+PO-10098,Eastern Ghat Appliances,2026-04-20,INR,IT13,Coffee maker,30,1720.0,51600.0
+PO-10099,Bluepeak Electricals Pvt Ltd,2026-04-20,INR,IT01,Mixer grinder,30,1850.0,55500.0
+PO-10100,Sunbeam Kitchen Tech Pvt Ltd,2026-04-20,INR,IT15,Electric chopper,30,560.0,16800.0
+PO-10101,Nandi Homeware LLP,2026-04-20,INR,IT12,Food processor,12,3650.0,43800.0
+PO-10102,Nandi Homeware LLP,2026-04-20,INR,IT01,Mixer grinder,12,1850.0,22200.0
+PO-10103,Tungabhadra Homeware Pvt Ltd,2026-04-20,INR,IT05,Hand blender,30,690.0,20700.0
+PO-10104,Palmgrove Packaging,2026-04-27,INR,IT17,"Carton, large",150,42.0,6300.0
+PO-10105,Kaveri Appliances Pvt Ltd,2026-04-20,INR,IT04,Toaster,18,780.0,14040.0
+PO-10106,Granite City Electricals Pvt Ltd,2026-04-20,INR,IT06,Rice cooker,36,1340.0,48240.0
+PO-10107,Kaveri Appliances Pvt Ltd,2026-04-20,INR,IT03,Induction cooktop,24,1480.0,35520.0
+PO-10108,Copper Kettle Traders,2026-04-20,INR,IT15,Electric chopper,12,560.0,6720.0
+PO-10109,Eastern Ghat Appliances,2026-04-21,INR,IT11,Steam iron,15,720.0,10800.0
+PO-10110,Silverline Domestic Goods,2026-04-21,INR,IT03,Induction cooktop,18,1480.0,26640.0
+PO-10111,Bluepeak Electricals Pvt Ltd,2026-04-21,INR,IT04,Toaster,15,780.0,11700.0
+PO-10112,Granite City Electricals Pvt Ltd,2026-04-21,INR,IT06,Rice cooker,15,1340.0,20100.0
+PO-10113,Trident Cartons Pvt Ltd,2026-04-21,INR,IT17,"Carton, large",300,42.0,12600.0
+PO-10114,Coral Bay Electronics Pvt Ltd,2026-04-22,INR,IT13,Coffee maker,18,1720.0,30960.0
+PO-10115,Redwood Home Products LLP,2026-04-22,INR,IT06,Rice cooker,30,1340.0,40200.0
+PO-10116,Silverline Domestic Goods,2026-04-22,INR,IT11,Steam iron,18,720.0,12960.0
+PO-10117,Redwood Home Products LLP,2026-04-22,INR,IT06,Rice cooker,15,1340.0,20100.0
+PO-10118,Morning Star Electricals,2026-04-22,INR,IT07,Juicer,15,2150.0,32250.0
+PO-10119,Nandi Homeware LLP,2026-04-23,INR,IT12,Food processor,36,3650.0,131400.0
+PO-10120,Silverline Domestic Goods,2026-04-23,INR,IT01,Mixer grinder,18,1850.0,33300.0
+PO-10121,Eastern Ghat Appliances,2026-04-23,INR,IT15,Electric chopper,24,560.0,13440.0
+PO-10122,Boxwell Packaging LLP,2026-04-23,INR,IT19,"Carton, small",150,26.0,3900.0
+PO-10123,Peacock Appliances Pvt Ltd,2026-04-23,INR,IT16,Room heater,24,1280.0,30720.0
+PO-10124,Copper Kettle Traders,2026-04-23,INR,IT15,Electric chopper,12,560.0,6720.0
+PO-10125,Redwood Home Products LLP,2026-04-24,INR,IT04,Toaster,12,780.0,9360.0
+PO-10126,Redwood Home Products LLP,2026-04-24,INR,IT07,Juicer,40,2150.0,86000.0
+PO-10127,Granite City Electricals Pvt Ltd,2026-04-24,INR,IT07,Juicer,24,2150.0,51600.0
+PO-10128,Kaveri Appliances Pvt Ltd,2026-04-24,INR,IT10,Egg boiler,30,310.0,9300.0
+PO-10129,Coral Bay Electronics Pvt Ltd,2026-04-24,INR,IT07,Juicer,12,2150.0,25800.0
+PO-10130,Sunbeam Kitchen Tech Pvt Ltd,2026-04-25,INR,IT15,Electric chopper,24,560.0,13440.0
+PO-10131,Boxwell Packaging LLP,2026-04-25,INR,IT19,"Carton, small",100,26.0,2600.0
+PO-10132,Sunbeam Kitchen Tech Pvt Ltd,2026-04-25,INR,IT01,Mixer grinder,30,1850.0,55500.0
+PO-10133,Kaveri Appliances Pvt Ltd,2026-04-25,INR,IT03,Induction cooktop,12,1480.0,17760.0
+PO-10134,Silverline Domestic Goods,2026-04-25,INR,IT04,Toaster,30,780.0,23400.0
+PO-10135,Bright Hearth Industries LLP,2026-04-25,INR,IT08,Air fryer,36,3200.0,115200.0
+PO-10136,Redwood Home Products LLP,2026-04-27,INR,IT06,Rice cooker,12,1340.0,16080.0
+PO-10137,Silverline Domestic Goods,2026-04-27,INR,IT01,Mixer grinder,12,1850.0,22200.0
+PO-10138,Nandi Homeware LLP,2026-04-27,INR,IT01,Mixer grinder,18,1850.0,33300.0
+PO-10139,Vaigai Electro Works Pvt Ltd,2026-04-27,INR,IT10,Egg boiler,15,310.0,4650.0
+PO-10140,Boxwell Packaging LLP,2026-04-27,INR,IT19,"Carton, small",300,26.0,7800.0
+PO-10141,Lotus Lane Kitchenware,2026-04-27,INR,IT08,Air fryer,36,3200.0,115200.0
+PO-10142,Granite City Electricals Pvt Ltd,2026-04-27,INR,IT06,Rice cooker,12,1340.0,16080.0
+PO-10143,Bright Hearth Industries LLP,2026-04-27,INR,IT05,Hand blender,12,690.0,8280.0
+PO-10144,Sunbeam Kitchen Tech Pvt Ltd,2026-04-27,INR,IT01,Mixer grinder,18,1850.0,33300.0
+PO-10145,Peacock Appliances Pvt Ltd,2026-04-27,INR,IT06,Rice cooker,18,1340.0,24120.0
+PO-10146,Silverline Domestic Goods,2026-04-28,INR,IT04,Toaster,40,780.0,31200.0
+PO-10147,Lotus Lane Kitchenware,2026-04-28,INR,IT06,Rice cooker,36,1340.0,48240.0
+PO-10148,Peacock Appliances Pvt Ltd,2026-04-28,INR,IT03,Induction cooktop,12,1480.0,17760.0
+PO-10149,Boxwell Packaging LLP,2026-04-28,INR,IT18,"Carton, medium",250,34.0,8500.0
+PO-10150,Nandi Homeware LLP,2026-04-28,INR,IT08,Air fryer,40,3200.0,128000.0
+PO-10151,Granite City Electricals Pvt Ltd,2026-04-28,INR,IT03,Induction cooktop,24,1480.0,35520.0
+PO-10152,Vaigai Electro Works Pvt Ltd,2026-04-29,INR,IT09,Sandwich maker,36,840.0,30240.0
+PO-10153,Kaveri Appliances Pvt Ltd,2026-04-29,INR,IT10,Egg boiler,18,310.0,5580.0
+PO-10154,Redwood Home Products LLP,2026-04-29,INR,IT06,Rice cooker,40,1340.0,53600.0
+PO-10155,Kaveri Appliances Pvt Ltd,2026-04-29,INR,IT09,Sandwich maker,15,840.0,12600.0
+PO-10156,Peacock Appliances Pvt Ltd,2026-04-29,INR,IT06,Rice cooker,30,1340.0,40200.0
+PO-10157,Silverline Domestic Goods,2026-04-30,INR,IT04,Toaster,24,780.0,18720.0
+PO-10158,Boxwell Packaging LLP,2026-04-30,INR,IT17,"Carton, large",250,42.0,10500.0
+PO-10159,Redwood Home Products LLP,2026-04-30,INR,IT12,Food processor,15,3650.0,54750.0
+PO-10160,Vaigai Electro Works Pvt Ltd,2026-04-30,INR,IT01,Mixer grinder,36,1850.0,66600.0
+PO-10161,Lotus Lane Kitchenware,2026-04-30,INR,IT11,Steam iron,30,720.0,21600.0
+PO-10162,Tungabhadra Homeware Pvt Ltd,2026-05-01,INR,IT07,Juicer,36,2150.0,77400.0
+PO-10163,Bright Hearth Industries LLP,2026-05-01,INR,IT02,Electric kettle,36,620.0,22320.0
+PO-10164,Sunbeam Kitchen Tech Pvt Ltd,2026-05-01,INR,IT05,Hand blender,18,690.0,12420.0
+PO-10165,Vaigai Electro Works Pvt Ltd,2026-05-01,INR,IT10,Egg boiler,24,310.0,7440.0
+PO-10166,Peacock Appliances Pvt Ltd,2026-05-01,INR,IT16,Room heater,12,1280.0,15360.0
+PO-10167,Boxwell Packaging LLP,2026-05-01,INR,IT19,"Carton, small",250,26.0,6500.0
+PO-10168,Bright Hearth Industries LLP,2026-05-02,INR,IT02,Electric kettle,12,620.0,7440.0
+PO-10169,Copper Kettle Traders,2026-05-02,INR,IT15,Electric chopper,30,560.0,16800.0
+PO-10170,Nandi Homeware LLP,2026-05-02,INR,IT01,Mixer grinder,36,1850.0,66600.0
+PO-10171,Monsoon Home Tech Pvt Ltd,2026-05-02,INR,IT05,Hand blender,12,690.0,8280.0
+PO-10172,Vaigai Electro Works Pvt Ltd,2026-05-02,INR,IT09,Sandwich maker,24,840.0,20160.0
+PO-10173,Kaveri Appliances Pvt Ltd,2026-05-04,INR,IT04,Toaster,30,780.0,23400.0
+PO-10174,Bluepeak Electricals Pvt Ltd,2026-05-04,INR,IT04,Toaster,24,780.0,18720.0
+PO-10175,Coral Bay Electronics Pvt Ltd,2026-05-04,INR,IT13,Coffee maker,18,1720.0,30960.0
+PO-10176,Palmgrove Packaging,2026-05-04,INR,IT18,"Carton, medium",100,34.0,3400.0
+PO-10177,Nandi Homeware LLP,2026-05-04,INR,IT12,Food processor,40,3650.0,146000.0
+PO-10178,Northfield Domestic LLP,2026-05-04,INR,IT09,Sandwich maker,24,840.0,20160.0
+PO-10179,Nandi Homeware LLP,2026-05-04,INR,IT12,Food processor,40,3650.0,146000.0
+PO-10180,Peacock Appliances Pvt Ltd,2026-05-04,INR,IT03,Induction cooktop,40,1480.0,59200.0
+PO-10181,Northfield Domestic LLP,2026-05-04,INR,IT01,Mixer grinder,30,1850.0,55500.0
+PO-10182,Bluepeak Electricals Pvt Ltd,2026-05-04,INR,IT06,Rice cooker,24,1340.0,32160.0
+PO-10183,Northfield Domestic LLP,2026-05-04,INR,IT08,Air fryer,36,3200.0,115200.0
+PO-10184,Nandi Homeware LLP,2026-05-05,INR,IT07,Juicer,15,2150.0,32250.0
+PO-10185,Boxwell Packaging LLP,2026-05-05,INR,IT19,"Carton, small",300,26.0,7800.0
+PO-10186,Bright Hearth Industries LLP,2026-05-05,INR,IT01,Mixer grinder,40,1850.0,74000.0
+PO-10187,Kaveri Appliances Pvt Ltd,2026-05-05,INR,IT02,Electric kettle,24,620.0,14880.0
+PO-10188,Vaigai Electro Works Pvt Ltd,2026-05-05,INR,IT01,Mixer grinder,24,1850.0,44400.0
+PO-10189,Northfield Domestic LLP,2026-05-06,INR,IT13,Coffee maker,36,1720.0,61920.0
+PO-10190,Sunbeam Kitchen Tech Pvt Ltd,2026-05-06,INR,IT14,Table fan,36,1150.0,41400.0
+PO-10191,Lotus Lane Kitchenware,2026-05-06,INR,IT08,Air fryer,15,3200.0,48000.0
+PO-10192,Redwood Home Products LLP,2026-05-06,INR,IT10,Egg boiler,12,310.0,3720.0
+PO-10193,Vaigai Electro Works Pvt Ltd,2026-05-06,INR,IT09,Sandwich maker,36,840.0,30240.0
+PO-10194,Boxwell Packaging LLP,2026-05-06,INR,IT18,"Carton, medium",100,34.0,3400.0
+PO-10195,Nandi Homeware LLP,2026-05-07,INR,IT11,Steam iron,40,720.0,28800.0
+PO-10196,Morning Star Electricals,2026-05-07,INR,IT10,Egg boiler,40,310.0,12400.0
+PO-10197,Vaigai Electro Works Pvt Ltd,2026-05-07,INR,IT01,Mixer grinder,15,1850.0,27750.0
+PO-10198,Lotus Lane Kitchenware,2026-05-07,INR,IT08,Air fryer,12,3200.0,38400.0
+PO-10199,Kaveri Appliances Pvt Ltd,2026-05-07,INR,IT04,Toaster,40,780.0,31200.0
+PO-10200,Vaigai Electro Works Pvt Ltd,2026-05-08,INR,IT12,Food processor,12,3650.0,43800.0
+PO-10201,Morning Star Electricals,2026-05-08,INR,IT04,Toaster,12,780.0,9360.0
+PO-10202,Bright Hearth Industries LLP,2026-05-08,INR,IT08,Air fryer,18,3200.0,57600.0
+PO-10203,Palmgrove Packaging,2026-05-08,INR,IT19,"Carton, small",150,26.0,3900.0
+PO-10204,Nandi Homeware LLP,2026-05-08,INR,IT03,Induction cooktop,36,1480.0,53280.0
+PO-10205,Granite City Electricals Pvt Ltd,2026-05-16,INR,IT02,Electric kettle,15,620.0,9300.0
+PO-10206,Granite City Electricals Pvt Ltd,2026-05-09,INR,IT06,Rice cooker,24,1340.0,32160.0
+PO-10207,Nandi Homeware LLP,2026-05-09,INR,IT11,Steam iron,24,720.0,17280.0
+PO-10208,Kaveri Appliances Pvt Ltd,2026-05-09,INR,IT04,Toaster,18,780.0,14040.0
+PO-10209,Nandi Homeware LLP,2026-05-09,INR,IT08,Air fryer,15,3200.0,48000.0
+PO-10210,Nandi Homeware LLP,2026-05-09,INR,IT01,Mixer grinder,40,1850.0,74000.0
+PO-10211,Redwood Home Products LLP,2026-05-11,INR,IT10,Egg boiler,12,310.0,3720.0
+PO-10212,Palmgrove Packaging,2026-05-11,INR,IT17,"Carton, large",100,42.0,4200.0
+PO-10213,Bright Hearth Industries LLP,2026-05-11,INR,IT05,Hand blender,40,690.0,27600.0
+PO-10214,Coral Bay Electronics Pvt Ltd,2026-05-11,INR,IT06,Rice cooker,15,1340.0,20100.0
+PO-10215,Kaveri Appliances Pvt Ltd,2026-05-11,INR,IT10,Egg boiler,36,310.0,11160.0
+PO-10216,Vaigai Electro Works Pvt Ltd,2026-05-11,INR,IT01,Mixer grinder,18,1850.0,33300.0
+PO-10217,Eastern Ghat Appliances,2026-05-11,INR,IT11,Steam iron,40,720.0,28800.0
+PO-10218,Nandi Homeware LLP,2026-05-11,INR,IT11,Steam iron,12,720.0,8640.0
+PO-10219,Silverline Domestic Goods,2026-05-11,INR,IT14,Table fan,12,1150.0,13800.0
+PO-10220,Redwood Home Products LLP,2026-05-11,INR,IT06,Rice cooker,36,1340.0,48240.0
+PO-10221,Palmgrove Packaging,2026-05-12,INR,IT20,"Carton, printed",300,58.0,17400.0
+PO-10222,Sunbeam Kitchen Tech Pvt Ltd,2026-05-12,INR,IT14,Table fan,30,1150.0,34500.0
+PO-10223,Bluepeak Electricals Pvt Ltd,2026-05-12,INR,IT11,Steam iron,15,720.0,10800.0
+PO-10224,Coral Bay Electronics Pvt Ltd,2026-05-12,INR,IT16,Room heater,18,1280.0,23040.0
+PO-10225,Eastern Ghat Appliances,2026-05-12,INR,IT07,Juicer,40,2150.0,86000.0
+PO-10226,Bluepeak Electricals Pvt Ltd,2026-05-12,INR,IT10,Egg boiler,40,310.0,12400.0
+PO-10227,Nandi Homeware LLP,2026-05-13,INR,IT01,Mixer grinder,40,1850.0,74000.0
+PO-10228,Kaveri Appliances Pvt Ltd,2026-05-13,INR,IT04,Toaster,15,780.0,11700.0
+PO-10229,Northfield Domestic LLP,2026-05-13,INR,IT07,Juicer,12,2150.0,25800.0
+PO-10230,Palmgrove Packaging,2026-05-13,INR,IT20,"Carton, printed",150,58.0,8700.0
+PO-10231,Coral Bay Electronics Pvt Ltd,2026-05-13,INR,IT01,Mixer grinder,36,1850.0,66600.0
+PO-10232,Lotus Lane Kitchenware,2026-05-14,INR,IT10,Egg boiler,24,310.0,7440.0
+PO-10233,Nandi Homeware LLP,2026-05-14,INR,IT11,Steam iron,15,720.0,10800.0
+PO-10234,Bluepeak Electricals Pvt Ltd,2026-05-14,INR,IT04,Toaster,24,780.0,18720.0
+PO-10235,Redwood Home Products LLP,2026-05-14,INR,IT12,Food processor,15,3650.0,54750.0
+PO-10236,Vaigai Electro Works Pvt Ltd,2026-05-14,INR,IT13,Coffee maker,24,1720.0,41280.0
+PO-10237,Peacock Appliances Pvt Ltd,2026-05-15,INR,IT10,Egg boiler,40,310.0,12400.0
+PO-10238,Bluepeak Electricals Pvt Ltd,2026-05-15,INR,IT04,Toaster,12,780.0,9360.0
+PO-10239,Boxwell Packaging LLP,2026-05-15,INR,IT20,"Carton, printed",100,58.0,5800.0
+PO-10240,Northfield Domestic LLP,2026-05-15,INR,IT13,Coffee maker,24,1720.0,41280.0
+PO-10241,Granite City Electricals Pvt Ltd,2026-05-15,INR,IT07,Juicer,12,2150.0,25800.0
+PO-10242,Kaveri Appliances Pvt Ltd,2026-05-15,INR,IT14,Table fan,12,1150.0,13800.0
+PO-10243,Sunbeam Kitchen Tech Pvt Ltd,2026-05-16,INR,IT15,Electric chopper,24,560.0,13440.0
+PO-10244,Morning Star Electricals,2026-05-16,INR,IT06,Rice cooker,15,1340.0,20100.0
+PO-10245,Northfield Domestic LLP,2026-05-16,INR,IT01,Mixer grinder,18,1850.0,33300.0
+PO-10246,Peacock Appliances Pvt Ltd,2026-05-16,INR,IT12,Food processor,24,3650.0,87600.0
+PO-10247,Coral Bay Electronics Pvt Ltd,2026-05-16,INR,IT06,Rice cooker,24,1340.0,32160.0
+PO-10248,Trident Cartons Pvt Ltd,2026-05-18,INR,IT19,"Carton, small",200,26.0,5200.0
+PO-10249,Sunbeam Kitchen Tech Pvt Ltd,2026-05-18,INR,IT08,Air fryer,15,3200.0,48000.0
+PO-10250,Eastern Ghat Appliances,2026-05-18,INR,IT07,Juicer,30,2150.0,64500.0
+PO-10251,Sunbeam Kitchen Tech Pvt Ltd,2026-05-18,INR,IT13,Coffee maker,18,1720.0,30960.0
+PO-10252,Coral Bay Electronics Pvt Ltd,2026-05-18,INR,IT16,Room heater,30,1280.0,38400.0
+PO-10253,Monsoon Home Tech Pvt Ltd,2026-05-18,INR,IT08,Air fryer,30,3200.0,96000.0
+PO-10254,Copper Kettle Traders,2026-05-18,INR,IT15,Electric chopper,15,560.0,8400.0
+PO-10255,Coral Bay Electronics Pvt Ltd,2026-05-18,INR,IT16,Room heater,15,1280.0,19200.0
+PO-10256,Monsoon Home Tech Pvt Ltd,2026-05-18,INR,IT03,Induction cooktop,30,1480.0,44400.0
+PO-10257,Boxwell Packaging LLP,2026-05-18,INR,IT17,"Carton, large",250,42.0,10500.0
+PO-10258,Sunbeam Kitchen Tech Pvt Ltd,2026-05-18,INR,IT01,Mixer grinder,12,1850.0,22200.0
+PO-10259,Bluepeak Electricals Pvt Ltd,2026-05-19,INR,IT04,Toaster,15,780.0,11700.0
+PO-10260,Copper Kettle Traders,2026-05-19,INR,IT14,Table fan,30,1150.0,34500.0
+PO-10261,Coral Bay Electronics Pvt Ltd,2026-05-19,INR,IT16,Room heater,36,1280.0,46080.0
+PO-10262,Coral Bay Electronics Pvt Ltd,2026-05-19,INR,IT01,Mixer grinder,12,1850.0,22200.0
+PO-10263,Monsoon Home Tech Pvt Ltd,2026-05-19,INR,IT05,Hand blender,30,690.0,20700.0
+PO-10264,Coral Bay Electronics Pvt Ltd,2026-05-20,INR,IT06,Rice cooker,24,1340.0,32160.0
+PO-10265,Tungabhadra Homeware Pvt Ltd,2026-05-20,INR,IT02,Electric kettle,40,620.0,24800.0
+PO-10266,Trident Cartons Pvt Ltd,2026-05-20,INR,IT18,"Carton, medium",150,34.0,5100.0
+PO-10267,Bluepeak Electricals Pvt Ltd,2026-05-20,INR,IT04,Toaster,12,780.0,9360.0
+PO-10268,Bright Hearth Industries LLP,2026-05-20,INR,IT09,Sandwich maker,30,840.0,25200.0
+PO-10269,Bluepeak Electricals Pvt Ltd,2026-05-20,INR,IT08,Air fryer,24,3200.0,76800.0
+PO-10270,Nandi Homeware LLP,2026-05-21,INR,IT07,Juicer,24,2150.0,51600.0
+PO-10271,Eastern Ghat Appliances,2026-05-21,INR,IT11,Steam iron,24,720.0,17280.0
+PO-10272,Sunbeam Kitchen Tech Pvt Ltd,2026-05-21,INR,IT15,Electric chopper,12,560.0,6720.0
+PO-10273,Silverline Domestic Goods,2026-05-21,INR,IT14,Table fan,30,1150.0,34500.0
+PO-10274,Bluepeak Electricals Pvt Ltd,2026-05-21,INR,IT08,Air fryer,12,3200.0,38400.0
+PO-10275,Boxwell Packaging LLP,2026-05-22,INR,IT18,"Carton, medium",300,34.0,10200.0
+PO-10276,Tungabhadra Homeware Pvt Ltd,2026-05-22,INR,IT08,Air fryer,24,3200.0,76800.0
+PO-10277,Kaveri Appliances Pvt Ltd,2026-05-22,INR,IT10,Egg boiler,36,310.0,11160.0
+PO-10278,Bright Hearth Industries LLP,2026-05-22,INR,IT09,Sandwich maker,18,840.0,15120.0
+PO-10279,Coral Bay Electronics Pvt Ltd,2026-05-22,INR,IT01,Mixer grinder,24,1850.0,44400.0
+PO-10280,Granite City Electricals Pvt Ltd,2026-05-23,INR,IT12,Food processor,12,3650.0,43800.0
+PO-10281,Lotus Lane Kitchenware,2026-05-23,INR,IT06,Rice cooker,12,1340.0,16080.0
+PO-10282,Kaveri Appliances Pvt Ltd,2026-05-23,INR,IT14,Table fan,30,1150.0,34500.0
+PO-10283,Granite City Electricals Pvt Ltd,2026-05-23,INR,IT06,Rice cooker,18,1340.0,24120.0
+PO-10284,Trident Cartons Pvt Ltd,2026-05-23,INR,IT20,"Carton, printed",200,58.0,11600.0
+PO-10285,Granite City Electricals Pvt Ltd,2026-05-23,INR,IT02,Electric kettle,24,620.0,14880.0
+PO-10286,Tungabhadra Homeware Pvt Ltd,2026-05-25,INR,IT05,Hand blender,24,690.0,16560.0
+PO-10287,Granite City Electricals Pvt Ltd,2026-05-25,INR,IT12,Food processor,24,3650.0,87600.0
+PO-10288,Kaveri Appliances Pvt Ltd,2026-05-25,INR,IT04,Toaster,15,780.0,11700.0
+PO-10289,Monsoon Home Tech Pvt Ltd,2026-05-25,INR,IT08,Air fryer,40,3200.0,128000.0
+PO-10290,Kaveri Appliances Pvt Ltd,2026-05-25,INR,IT02,Electric kettle,12,620.0,7440.0
+PO-10291,Silverline Domestic Goods,2026-05-25,INR,IT04,Toaster,40,780.0,31200.0
+PO-10292,Redwood Home Products LLP,2026-05-25,INR,IT12,Food processor,36,3650.0,131400.0
+PO-10293,Boxwell Packaging LLP,2026-05-25,INR,IT19,"Carton, small",150,26.0,3900.0
+PO-10294,Redwood Home Products LLP,2026-05-25,INR,IT10,Egg boiler,24,310.0,7440.0
+PO-10295,Vaigai Electro Works Pvt Ltd,2026-05-25,INR,IT13,Coffee maker,36,1720.0,61920.0
+PO-10296,Coral Bay Electronics Pvt Ltd,2026-05-26,INR,IT01,Mixer grinder,24,1850.0,44400.0
+PO-10297,Sunbeam Kitchen Tech Pvt Ltd,2026-05-26,INR,IT15,Electric chopper,12,560.0,6720.0
+PO-10298,Monsoon Home Tech Pvt Ltd,2026-05-26,INR,IT05,Hand blender,30,690.0,20700.0
+PO-10299,Granite City Electricals Pvt Ltd,2026-05-26,INR,IT03,Induction cooktop,30,1480.0,44400.0
+PO-10300,Bluepeak Electricals Pvt Ltd,2026-05-26,INR,IT10,Egg boiler,40,310.0,12400.0
+PO-10301,Bluepeak Electricals Pvt Ltd,2026-05-26,INR,IT11,Steam iron,18,720.0,12960.0
+PO-10302,Palmgrove Packaging,2026-05-27,INR,IT17,"Carton, large",100,42.0,4200.0
+PO-10303,Sunbeam Kitchen Tech Pvt Ltd,2026-05-27,INR,IT13,Coffee maker,15,1720.0,25800.0
+PO-10304,Bright Hearth Industries LLP,2026-05-27,INR,IT05,Hand blender,30,690.0,20700.0
+PO-10305,Nandi Homeware LLP,2026-05-27,INR,IT11,Steam iron,18,720.0,12960.0
+PO-10306,Copper Kettle Traders,2026-05-27,INR,IT11,Steam iron,40,720.0,28800.0
+PO-10307,Kaveri Appliances Pvt Ltd,2026-05-28,INR,IT04,Toaster,36,780.0,28080.0
+PO-10308,Eastern Ghat Appliances,2026-05-28,INR,IT15,Electric chopper,40,560.0,22400.0
+PO-10309,Nandi Homeware LLP,2026-05-28,INR,IT12,Food processor,36,3650.0,131400.0
+PO-10310,Northfield Domestic LLP,2026-05-28,INR,IT04,Toaster,12,780.0,9360.0
+PO-10311,Boxwell Packaging LLP,2026-05-28,INR,IT19,"Carton, small",100,26.0,2600.0
+PO-10312,Granite City Electricals Pvt Ltd,2026-05-28,INR,IT04,Toaster,36,780.0,28080.0
+PO-10313,Lotus Lane Kitchenware,2026-05-29,INR,IT08,Air fryer,30,3200.0,96000.0
+PO-10314,Peacock Appliances Pvt Ltd,2026-05-29,INR,IT03,Induction cooktop,30,1480.0,44400.0
+PO-10315,Redwood Home Products LLP,2026-05-29,INR,IT12,Food processor,40,3650.0,146000.0
+PO-10316,Redwood Home Products LLP,2026-05-29,INR,IT06,Rice cooker,36,1340.0,48240.0
+PO-10317,Tungabhadra Homeware Pvt Ltd,2026-05-29,INR,IT14,Table fan,18,1150.0,20700.0
+PO-10318,Kaveri Appliances Pvt Ltd,2026-05-30,INR,IT09,Sandwich maker,40,840.0,33600.0
+PO-10319,Bright Hearth Industries LLP,2026-05-30,INR,IT08,Air fryer,36,3200.0,115200.0
+PO-10320,Boxwell Packaging LLP,2026-05-30,INR,IT19,"Carton, small",300,26.0,7800.0
+PO-10321,Vaigai Electro Works Pvt Ltd,2026-05-30,INR,IT04,Toaster,24,780.0,18720.0
+PO-10322,Sunbeam Kitchen Tech Pvt Ltd,2026-05-30,INR,IT14,Table fan,36,1150.0,41400.0
+PO-10323,Redwood Home Products LLP,2026-06-01,INR,IT04,Toaster,24,780.0,18720.0
+PO-10324,Vaigai Electro Works Pvt Ltd,2026-06-01,INR,IT10,Egg boiler,30,310.0,9300.0
+PO-10325,Sunbeam Kitchen Tech Pvt Ltd,2026-06-01,INR,IT15,Electric chopper,12,560.0,6720.0
+PO-10326,Morning Star Electricals,2026-06-01,INR,IT02,Electric kettle,24,620.0,14880.0
+PO-10327,Sunbeam Kitchen Tech Pvt Ltd,2026-06-01,INR,IT13,Coffee maker,30,1720.0,51600.0
+PO-10328,Tungabhadra Homeware Pvt Ltd,2026-06-01,INR,IT08,Air fryer,12,3200.0,38400.0
+PO-10329,Boxwell Packaging LLP,2026-06-01,INR,IT17,"Carton, large",150,42.0,6300.0
+PO-10330,Eastern Ghat Appliances,2026-06-01,INR,IT05,Hand blender,40,690.0,27600.0
+PO-10331,Sunbeam Kitchen Tech Pvt Ltd,2026-06-01,INR,IT14,Table fan,36,1150.0,41400.0
+PO-10332,Bluepeak Electricals Pvt Ltd,2026-06-01,INR,IT04,Toaster,24,780.0,18720.0
+PO-10333,Sunbeam Kitchen Tech Pvt Ltd,2026-06-01,INR,IT01,Mixer grinder,24,1850.0,44400.0
+PO-10334,Northfield Domestic LLP,2026-06-02,INR,IT08,Air fryer,30,3200.0,96000.0
+PO-10335,Kaveri Appliances Pvt Ltd,2026-06-02,INR,IT02,Electric kettle,30,620.0,18600.0
+PO-10336,Bluepeak Electricals Pvt Ltd,2026-06-02,INR,IT08,Air fryer,36,3200.0,115200.0
+PO-10337,Silverline Domestic Goods,2026-06-02,INR,IT04,Toaster,18,780.0,14040.0
+PO-10338,Boxwell Packaging LLP,2026-06-02,INR,IT19,"Carton, small",250,26.0,6500.0
+PO-10339,Sunbeam Kitchen Tech Pvt Ltd,2026-06-03,INR,IT15,Electric chopper,36,560.0,20160.0
+PO-10340,Monsoon Home Tech Pvt Ltd,2026-06-03,INR,IT06,Rice cooker,36,1340.0,48240.0
+PO-10341,Redwood Home Products LLP,2026-06-03,INR,IT07,Juicer,12,2150.0,25800.0
+PO-10342,Bright Hearth Industries LLP,2026-06-03,INR,IT02,Electric kettle,40,620.0,24800.0
+PO-10343,Nandi Homeware LLP,2026-06-03,INR,IT08,Air fryer,30,3200.0,96000.0
+PO-10344,Coral Bay Electronics Pvt Ltd,2026-06-03,INR,IT13,Coffee maker,40,1720.0,68800.0
+PO-10345,Eastern Ghat Appliances,2026-06-04,INR,IT13,Coffee maker,15,1720.0,25800.0
+PO-10346,Lotus Lane Kitchenware,2026-06-04,INR,IT06,Rice cooker,40,1340.0,53600.0
+PO-10347,Palmgrove Packaging,2026-06-04,INR,IT17,"Carton, large",100,42.0,4200.0
+PO-10348,Bluepeak Electricals Pvt Ltd,2026-06-04,INR,IT08,Air fryer,15,3200.0,48000.0
+PO-10349,Vaigai Electro Works Pvt Ltd,2026-06-04,INR,IT12,Food processor,30,3650.0,109500.0
+PO-10350,Coral Bay Electronics Pvt Ltd,2026-06-05,INR,IT07,Juicer,12,2150.0,25800.0
+PO-10351,Lotus Lane Kitchenware,2026-06-05,INR,IT15,Electric chopper,30,560.0,16800.0
+PO-10352,Vaigai Electro Works Pvt Ltd,2026-06-05,INR,IT04,Toaster,12,780.0,9360.0
+PO-10353,Vaigai Electro Works Pvt Ltd,2026-06-05,INR,IT13,Coffee maker,30,1720.0,51600.0
+PO-10354,Northfield Domestic LLP,2026-06-05,INR,IT09,Sandwich maker,15,840.0,12600.0
+PO-10355,Bluepeak Electricals Pvt Ltd,2026-06-06,INR,IT04,Toaster,24,780.0,18720.0
+PO-10356,Palmgrove Packaging,2026-06-06,INR,IT19,"Carton, small",200,26.0,5200.0
+PO-10357,Silverline Domestic Goods,2026-06-06,INR,IT02,Electric kettle,36,620.0,22320.0
+PO-10358,Tungabhadra Homeware Pvt Ltd,2026-06-06,INR,IT05,Hand blender,40,690.0,27600.0
+PO-10359,Northfield Domestic LLP,2026-06-06,INR,IT08,Air fryer,12,3200.0,38400.0
+PO-10360,Silverline Domestic Goods,2026-06-06,INR,IT01,Mixer grinder,15,1850.0,27750.0
+PO-10361,Tungabhadra Homeware Pvt Ltd,2026-06-08,INR,IT07,Juicer,24,2150.0,51600.0
+PO-10362,Sunbeam Kitchen Tech Pvt Ltd,2026-06-08,INR,IT14,Table fan,12,1150.0,13800.0
+PO-10363,Bluepeak Electricals Pvt Ltd,2026-06-08,INR,IT11,Steam iron,24,720.0,17280.0
+PO-10364,Kaveri Appliances Pvt Ltd,2026-06-08,INR,IT09,Sandwich maker,18,840.0,15120.0
+PO-10365,Boxwell Packaging LLP,2026-06-08,INR,IT17,"Carton, large",250,42.0,10500.0
+PO-10366,Copper Kettle Traders,2026-06-08,INR,IT16,Room heater,18,1280.0,23040.0
+PO-10367,Coral Bay Electronics Pvt Ltd,2026-06-08,INR,IT06,Rice cooker,40,1340.0,53600.0
+PO-10368,Silverline Domestic Goods,2026-06-08,INR,IT04,Toaster,15,780.0,11700.0
+PO-10369,Kaveri Appliances Pvt Ltd,2026-06-08,INR,IT10,Egg boiler,15,310.0,4650.0
+PO-10370,Peacock Appliances Pvt Ltd,2026-06-08,INR,IT01,Mixer grinder,12,1850.0,22200.0
+PO-10371,Morning Star Electricals,2026-06-08,INR,IT08,Air fryer,24,3200.0,76800.0
+PO-10372,Bluepeak Electricals Pvt Ltd,2026-06-09,INR,IT10,Egg boiler,36,310.0,11160.0
+PO-10373,Morning Star Electricals,2026-06-09,INR,IT02,Electric kettle,36,620.0,22320.0
+PO-10374,Boxwell Packaging LLP,2026-06-09,INR,IT17,"Carton, large",250,42.0,10500.0
+PO-10375,Eastern Ghat Appliances,2026-06-09,INR,IT15,Electric chopper,40,560.0,22400.0
+PO-10376,Coral Bay Electronics Pvt Ltd,2026-06-09,INR,IT08,Air fryer,30,3200.0,96000.0
+PO-10377,Peacock Appliances Pvt Ltd,2026-06-10,INR,IT03,Induction cooktop,24,1480.0,35520.0
+PO-10378,Monsoon Home Tech Pvt Ltd,2026-06-10,INR,IT14,Table fan,40,1150.0,46000.0
+PO-10379,Kaveri Appliances Pvt Ltd,2026-06-10,INR,IT03,Induction cooktop,15,1480.0,22200.0
+PO-10380,Silverline Domestic Goods,2026-06-10,INR,IT02,Electric kettle,12,620.0,7440.0
+PO-10381,Bright Hearth Industries LLP,2026-06-10,INR,IT02,Electric kettle,36,620.0,22320.0
+PO-10382,Eastern Ghat Appliances,2026-06-11,INR,IT06,Rice cooker,12,1340.0,16080.0
+PO-10383,Trident Cartons Pvt Ltd,2026-06-11,INR,IT19,"Carton, small",300,26.0,7800.0
+PO-10384,Coral Bay Electronics Pvt Ltd,2026-06-11,INR,IT01,Mixer grinder,15,1850.0,27750.0
+PO-10385,Kaveri Appliances Pvt Ltd,2026-06-11,INR,IT03,Induction cooktop,12,1480.0,17760.0
+PO-10386,Sunbeam Kitchen Tech Pvt Ltd,2026-06-11,INR,IT13,Coffee maker,30,1720.0,51600.0
+PO-10387,Coral Bay Electronics Pvt Ltd,2026-06-11,INR,IT01,Mixer grinder,24,1850.0,44400.0
+PO-10388,Peacock Appliances Pvt Ltd,2026-06-12,INR,IT16,Room heater,36,1280.0,46080.0
+PO-10389,Coral Bay Electronics Pvt Ltd,2026-06-12,INR,IT08,Air fryer,36,3200.0,115200.0
+PO-10390,Northfield Domestic LLP,2026-06-12,INR,IT04,Toaster,40,780.0,31200.0
+PO-10391,Lotus Lane Kitchenware,2026-06-12,INR,IT06,Rice cooker,18,1340.0,24120.0
+PO-10392,Palmgrove Packaging,2026-06-12,INR,IT20,"Carton, printed",150,58.0,8700.0
+PO-10393,Sunbeam Kitchen Tech Pvt Ltd,2026-06-13,INR,IT01,Mixer grinder,18,1850.0,33300.0
+PO-10394,Northfield Domestic LLP,2026-06-13,INR,IT07,Juicer,30,2150.0,64500.0
+PO-10395,Vaigai Electro Works Pvt Ltd,2026-06-13,INR,IT09,Sandwich maker,30,840.0,25200.0
+PO-10396,Redwood Home Products LLP,2026-06-13,INR,IT06,Rice cooker,18,1340.0,24120.0
+PO-10397,Eastern Ghat Appliances,2026-06-13,INR,IT05,Hand blender,36,690.0,24840.0
+PO-10398,Sunbeam Kitchen Tech Pvt Ltd,2026-06-15,INR,IT08,Air fryer,15,3200.0,48000.0
+PO-10399,Sunbeam Kitchen Tech Pvt Ltd,2026-06-15,INR,IT15,Electric chopper,24,560.0,13440.0
+PO-10400,Sunbeam Kitchen Tech Pvt Ltd,2026-06-15,INR,IT01,Mixer grinder,40,1850.0,74000.0
+PO-10401,Trident Cartons Pvt Ltd,2026-06-15,INR,IT20,"Carton, printed",100,58.0,5800.0
+PO-10402,Vaigai Electro Works Pvt Ltd,2026-06-15,INR,IT09,Sandwich maker,40,840.0,33600.0
+PO-10403,Vaigai Electro Works Pvt Ltd,2026-06-15,INR,IT09,Sandwich maker,40,840.0,33600.0
+PO-10404,Eastern Ghat Appliances,2026-06-15,INR,IT13,Coffee maker,15,1720.0,25800.0
+PO-10405,Peacock Appliances Pvt Ltd,2026-06-15,INR,IT01,Mixer grinder,30,1850.0,55500.0
+PO-10406,Nandi Homeware LLP,2026-06-15,INR,IT01,Mixer grinder,40,1850.0,74000.0
+PO-10407,Morning Star Electricals,2026-06-15,INR,IT06,Rice cooker,40,1340.0,53600.0
+PO-10408,Nandi Homeware LLP,2026-06-15,INR,IT03,Induction cooktop,12,1480.0,17760.0
+PO-10409,Bright Hearth Industries LLP,2026-06-16,INR,IT02,Electric kettle,36,620.0,22320.0
+PO-10410,Boxwell Packaging LLP,2026-06-16,INR,IT17,"Carton, large",250,42.0,10500.0
+PO-10411,Kaveri Appliances Pvt Ltd,2026-06-16,INR,IT10,Egg boiler,18,310.0,5580.0
+PO-10412,Vaigai Electro Works Pvt Ltd,2026-06-16,INR,IT13,Coffee maker,18,1720.0,30960.0
+PO-10413,Redwood Home Products LLP,2026-06-16,INR,IT06,Rice cooker,18,1340.0,24120.0
+PO-10414,Northfield Domestic LLP,2026-06-17,INR,IT04,Toaster,30,780.0,23400.0
+PO-10415,Copper Kettle Traders,2026-06-17,INR,IT15,Electric chopper,18,560.0,10080.0
+PO-10416,Nandi Homeware LLP,2026-06-17,INR,IT03,Induction cooktop,40,1480.0,59200.0
+PO-10417,Coral Bay Electronics Pvt Ltd,2026-06-17,INR,IT08,Air fryer,24,3200.0,76800.0
+PO-10418,Bluepeak Electricals Pvt Ltd,2026-06-17,INR,IT08,Air fryer,12,3200.0,38400.0
+PO-10419,Palmgrove Packaging,2026-06-17,INR,IT18,"Carton, medium",200,34.0,6800.0
+PO-10420,Bright Hearth Industries LLP,2026-06-18,INR,IT05,Hand blender,36,690.0,24840.0
+PO-10421,Bluepeak Electricals Pvt Ltd,2026-06-18,INR,IT08,Air fryer,15,3200.0,48000.0
+PO-10422,Coral Bay Electronics Pvt Ltd,2026-06-18,INR,IT07,Juicer,30,2150.0,64500.0
+PO-10423,Bright Hearth Industries LLP,2026-06-18,INR,IT01,Mixer grinder,40,1850.0,74000.0
+PO-10424,Bright Hearth Industries LLP,2026-06-18,INR,IT02,Electric kettle,15,620.0,9300.0
+PO-10425,Vaigai Electro Works Pvt Ltd,2026-06-19,INR,IT09,Sandwich maker,18,840.0,15120.0
+PO-10426,Kaveri Appliances Pvt Ltd,2026-06-19,INR,IT10,Egg boiler,24,310.0,7440.0
+PO-10427,Granite City Electricals Pvt Ltd,2026-06-19,INR,IT07,Juicer,36,2150.0,77400.0
+PO-10428,Boxwell Packaging LLP,2026-06-19,INR,IT18,"Carton, medium",150,34.0,5100.0
+PO-10429,Nandi Homeware LLP,2026-06-19,INR,IT08,Air fryer,18,3200.0,57600.0
+PO-10430,Nandi Homeware LLP,2026-06-19,INR,IT12,Food processor,40,3650.0,146000.0
+PO-10431,Silverline Domestic Goods,2026-06-20,INR,IT01,Mixer grinder,36,1850.0,66600.0
+PO-10432,Morning Star Electricals,2026-06-20,INR,IT02,Electric kettle,30,620.0,18600.0
+PO-10433,Kaveri Appliances Pvt Ltd,2026-06-20,INR,IT04,Toaster,30,780.0,23400.0
+PO-10434,Eastern Ghat Appliances,2026-06-20,INR,IT06,Rice cooker,12,1340.0,16080.0
+PO-10435,Vaigai Electro Works Pvt Ltd,2026-06-20,INR,IT09,Sandwich maker,18,840.0,15120.0
+PO-10436,Peacock Appliances Pvt Ltd,2026-06-22,INR,IT01,Mixer grinder,18,1850.0,33300.0
+PO-10437,Palmgrove Packaging,2026-06-22,INR,IT20,"Carton, printed",300,58.0,17400.0
+PO-10438,Coral Bay Electronics Pvt Ltd,2026-06-22,INR,IT01,Mixer grinder,24,1850.0,44400.0
+PO-10439,Silverline Domestic Goods,2026-06-22,INR,IT01,Mixer grinder,18,1850.0,33300.0
+PO-10440,Sunbeam Kitchen Tech Pvt Ltd,2026-06-22,INR,IT05,Hand blender,36,690.0,24840.0
+PO-10441,Redwood Home Products LLP,2026-06-22,INR,IT07,Juicer,30,2150.0,64500.0
+PO-10442,Bright Hearth Industries LLP,2026-06-22,INR,IT05,Hand blender,12,690.0,8280.0
+PO-10443,Silverline Domestic Goods,2026-06-22,INR,IT03,Induction cooktop,15,1480.0,22200.0
+PO-10444,Coral Bay Electronics Pvt Ltd,2026-06-22,INR,IT16,Room heater,18,1280.0,23040.0
+PO-10445,Vaigai Electro Works Pvt Ltd,2026-06-22,INR,IT04,Toaster,24,780.0,18720.0
+PO-10446,Trident Cartons Pvt Ltd,2026-06-22,INR,IT17,"Carton, large",150,42.0,6300.0
+PO-10447,Bright Hearth Industries LLP,2026-06-23,INR,IT09,Sandwich maker,18,840.0,15120.0
+PO-10448,Granite City Electricals Pvt Ltd,2026-06-23,INR,IT07,Juicer,40,2150.0,86000.0
+PO-10449,Kaveri Appliances Pvt Ltd,2026-06-23,INR,IT04,Toaster,40,780.0,31200.0
+PO-10450,Bright Hearth Industries LLP,2026-06-23,INR,IT06,Rice cooker,24,1340.0,32160.0
+PO-10451,Kaveri Appliances Pvt Ltd,2026-06-23,INR,IT09,Sandwich maker,36,840.0,30240.0
+PO-10452,Kaveri Appliances Pvt Ltd,2026-06-24,INR,IT10,Egg boiler,12,310.0,3720.0
+PO-10453,Bluepeak Electricals Pvt Ltd,2026-06-24,INR,IT11,Steam iron,15,720.0,10800.0
+PO-10454,Tungabhadra Homeware Pvt Ltd,2026-06-24,INR,IT14,Table fan,15,1150.0,17250.0
+PO-10455,Palmgrove Packaging,2026-06-24,INR,IT17,"Carton, large",300,42.0,12600.0
+PO-10456,Copper Kettle Traders,2026-06-24,INR,IT12,Food processor,18,3650.0,65700.0
+PO-10457,Silverline Domestic Goods,2026-06-25,INR,IT01,Mixer grinder,24,1850.0,44400.0
+PO-10458,Coral Bay Electronics Pvt Ltd,2026-06-25,INR,IT07,Juicer,30,2150.0,64500.0
+PO-10459,Sunbeam Kitchen Tech Pvt Ltd,2026-06-25,INR,IT14,Table fan,24,1150.0,27600.0
+PO-10460,Tungabhadra Homeware Pvt Ltd,2026-06-25,INR,IT08,Air fryer,15,3200.0,48000.0
+PO-10461,Bright Hearth Industries LLP,2026-06-25,INR,IT05,Hand blender,30,690.0,20700.0
+PO-10462,Coral Bay Electronics Pvt Ltd,2026-06-25,INR,IT07,Juicer,15,2150.0,32250.0
+PO-10463,Bluepeak Electricals Pvt Ltd,2026-06-26,INR,IT06,Rice cooker,30,1340.0,40200.0
+PO-10464,Boxwell Packaging LLP,2026-06-26,INR,IT19,"Carton, small",200,26.0,5200.0
+PO-10465,Monsoon Home Tech Pvt Ltd,2026-06-26,INR,IT08,Air fryer,12,3200.0,38400.0
+PO-10466,Vaigai Electro Works Pvt Ltd,2026-06-26,INR,IT04,Toaster,30,780.0,23400.0
+PO-10467,Lotus Lane Kitchenware,2026-06-26,INR,IT11,Steam iron,18,720.0,12960.0
+PO-10468,Vaigai Electro Works Pvt Ltd,2026-06-27,INR,IT10,Egg boiler,15,310.0,4650.0
+PO-10469,Redwood Home Products LLP,2026-06-27,INR,IT05,Hand blender,36,690.0,24840.0
+PO-10470,Tungabhadra Homeware Pvt Ltd,2026-06-27,INR,IT07,Juicer,30,2150.0,64500.0
+PO-10471,Redwood Home Products LLP,2026-06-27,INR,IT05,Hand blender,36,690.0,24840.0
+PO-10472,Silverline Domestic Goods,2026-06-27,INR,IT01,Mixer grinder,30,1850.0,55500.0
+PO-10473,Palmgrove Packaging,2026-06-29,INR,IT18,"Carton, medium",150,34.0,5100.0
+PO-10474,Eastern Ghat Appliances,2026-06-29,INR,IT06,Rice cooker,40,1340.0,53600.0
+PO-10475,Nandi Homeware LLP,2026-06-29,INR,IT11,Steam iron,24,720.0,17280.0
+PO-10476,Eastern Ghat Appliances,2026-06-29,INR,IT06,Rice cooker,40,1340.0,53600.0
+PO-10477,Lotus Lane Kitchenware,2026-06-29,INR,IT15,Electric chopper,18,560.0,10080.0
+PO-10478,Bluepeak Electricals Pvt Ltd,2026-06-29,INR,IT10,Egg boiler,30,310.0,9300.0
+PO-10479,Vaigai Electro Works Pvt Ltd,2026-06-29,INR,IT12,Food processor,36,3650.0,131400.0
+PO-10480,Vaigai Electro Works Pvt Ltd,2026-06-29,INR,IT01,Mixer grinder,15,1850.0,27750.0
+PO-10481,Redwood Home Products LLP,2026-06-29,INR,IT12,Food processor,24,3650.0,87600.0
+PO-10482,Boxwell Packaging LLP,2026-06-29,INR,IT17,"Carton, large",250,42.0,10500.0
+PO-10483,Sunbeam Kitchen Tech Pvt Ltd,2026-06-29,INR,IT14,Table fan,18,1150.0,20700.0
+PO-10484,Morning Star Electricals,2026-06-30,INR,IT02,Electric kettle,12,620.0,7440.0
+PO-10485,Monsoon Home Tech Pvt Ltd,2026-06-30,INR,IT05,Hand blender,24,690.0,16560.0
+PO-10486,Silverline Domestic Goods,2026-06-30,INR,IT02,Electric kettle,36,620.0,22320.0
+PO-10487,Granite City Electricals Pvt Ltd,2026-06-30,INR,IT06,Rice cooker,24,1340.0,32160.0
+PO-10488,Kaveri Appliances Pvt Ltd,2026-06-30,INR,IT03,Induction cooktop,30,1480.0,44400.0
+PO-10489,Morning Star Electricals,2026-06-30,INR,IT02,Electric kettle,36,620.0,22320.0
+PO-10490,Monsoon Home Tech Pvt Ltd,2026-07-01,INR,IT08,Air fryer,18,3200.0,57600.0
+PO-10491,Boxwell Packaging LLP,2026-07-01,INR,IT17,"Carton, large",300,42.0,12600.0
+PO-10492,Copper Kettle Traders,2026-07-01,INR,IT01,Mixer grinder,18,1850.0,33300.0
+PO-10493,Bluepeak Electricals Pvt Ltd,2026-07-01,INR,IT11,Steam iron,15,720.0,10800.0
+PO-10494,Tungabhadra Homeware Pvt Ltd,2026-07-01,INR,IT02,Electric kettle,30,620.0,18600.0
+PO-10495,Redwood Home Products LLP,2026-07-02,INR,IT04,Toaster,18,780.0,14040.0
+PO-10496,Kaveri Appliances Pvt Ltd,2026-07-02,INR,IT10,Egg boiler,15,310.0,4650.0
+PO-10497,Bright Hearth Industries LLP,2026-07-02,INR,IT05,Hand blender,30,690.0,20700.0
+PO-10498,Peacock Appliances Pvt Ltd,2026-07-02,INR,IT01,Mixer grinder,36,1850.0,66600.0
+PO-10499,Eastern Ghat Appliances,2026-07-02,INR,IT13,Coffee maker,12,1720.0,20640.0
+PO-10500,Trident Cartons Pvt Ltd,2026-07-03,INR,IT20,"Carton, printed",200,58.0,11600.0
+PO-10501,Coral Bay Electronics Pvt Ltd,2026-07-03,INR,IT13,Coffee maker,18,1720.0,30960.0
+PO-10502,Redwood Home Products LLP,2026-07-03,INR,IT12,Food processor,40,3650.0,146000.0
+PO-10503,Silverline Domestic Goods,2026-07-03,INR,IT04,Toaster,36,780.0,28080.0
+PO-10504,Tungabhadra Homeware Pvt Ltd,2026-07-03,INR,IT07,Juicer,15,2150.0,32250.0
+PO-10505,Nandi Homeware LLP,2026-07-03,INR,IT12,Food processor,15,3650.0,54750.0
+PO-10506,Bluepeak Electricals Pvt Ltd,2026-07-04,INR,IT01,Mixer grinder,15,1850.0,27750.0
+PO-10507,Redwood Home Products LLP,2026-07-04,INR,IT12,Food processor,24,3650.0,87600.0
+PO-10508,Bluepeak Electricals Pvt Ltd,2026-07-04,INR,IT04,Toaster,24,780.0,18720.0
+PO-10509,Boxwell Packaging LLP,2026-07-04,INR,IT20,"Carton, printed",200,58.0,11600.0
+PO-10510,Coral Bay Electronics Pvt Ltd,2026-07-04,INR,IT13,Coffee maker,15,1720.0,25800.0
+PO-10511,Redwood Home Products LLP,2026-07-06,INR,IT12,Food processor,24,3650.0,87600.0
+PO-10512,Sunbeam Kitchen Tech Pvt Ltd,2026-07-06,INR,IT14,Table fan,36,1150.0,41400.0
+PO-10513,Silverline Domestic Goods,2026-07-06,INR,IT01,Mixer grinder,36,1850.0,66600.0
+PO-10514,Copper Kettle Traders,2026-07-06,INR,IT14,Table fan,36,1150.0,41400.0
+PO-10515,Granite City Electricals Pvt Ltd,2026-07-06,INR,IT04,Toaster,30,780.0,23400.0
+PO-10516,Coral Bay Electronics Pvt Ltd,2026-07-06,INR,IT06,Rice cooker,15,1340.0,20100.0
+PO-10517,Lotus Lane Kitchenware,2026-07-06,INR,IT08,Air fryer,40,3200.0,128000.0
+PO-10518,Boxwell Packaging LLP,2026-07-06,INR,IT20,"Carton, printed",250,58.0,14500.0
+PO-10519,Coral Bay Electronics Pvt Ltd,2026-07-06,INR,IT08,Air fryer,36,3200.0,115200.0
+PO-10520,Copper Kettle Traders,2026-07-06,INR,IT15,Electric chopper,18,560.0,10080.0
+PO-10521,Peacock Appliances Pvt Ltd,2026-07-06,INR,IT16,Room heater,36,1280.0,46080.0
+PO-10522,Nandi Homeware LLP,2026-07-07,INR,IT08,Air fryer,40,3200.0,128000.0
+PO-10523,Redwood Home Products LLP,2026-07-07,INR,IT10,Egg boiler,15,310.0,4650.0
+PO-10524,Vaigai Electro Works Pvt Ltd,2026-07-07,INR,IT12,Food processor,24,3650.0,87600.0
+PO-10525,Nandi Homeware LLP,2026-07-07,INR,IT11,Steam iron,18,720.0,12960.0
+PO-10526,Bright Hearth Industries LLP,2026-07-07,INR,IT06,Rice cooker,18,1340.0,24120.0
+PO-10527,Boxwell Packaging LLP,2026-07-08,INR,IT20,"Carton, printed",100,58.0,5800.0
+PO-10528,Granite City Electricals Pvt Ltd,2026-07-08,INR,IT06,Rice cooker,24,1340.0,32160.0
+PO-10529,Bright Hearth Industries LLP,2026-07-08,INR,IT06,Rice cooker,12,1340.0,16080.0
+PO-10530,Redwood Home Products LLP,2026-07-08,INR,IT04,Toaster,36,780.0,28080.0
+PO-10531,Kaveri Appliances Pvt Ltd,2026-07-08,INR,IT04,Toaster,36,780.0,28080.0
+PO-10532,Kaveri Appliances Pvt Ltd,2026-07-09,INR,IT09,Sandwich maker,30,840.0,25200.0
+PO-10533,Bluepeak Electricals Pvt Ltd,2026-07-09,INR,IT10,Egg boiler,40,310.0,12400.0
+PO-10534,Silverline Domestic Goods,2026-07-09,INR,IT14,Table fan,18,1150.0,20700.0
+PO-10535,Sunbeam Kitchen Tech Pvt Ltd,2026-07-09,INR,IT01,Mixer grinder,15,1850.0,27750.0
+PO-10536,Palmgrove Packaging,2026-07-09,INR,IT18,"Carton, medium",300,34.0,10200.0
+PO-10537,Redwood Home Products LLP,2026-07-09,INR,IT04,Toaster,12,780.0,9360.0
+PO-10538,Northfield Domestic LLP,2026-07-10,INR,IT01,Mixer grinder,24,1850.0,44400.0
+PO-10539,Vaigai Electro Works Pvt Ltd,2026-07-10,INR,IT01,Mixer grinder,18,1850.0,33300.0
+PO-10540,Copper Kettle Traders,2026-07-10,INR,IT15,Electric chopper,30,560.0,16800.0
+PO-10541,Vaigai Electro Works Pvt Ltd,2026-07-10,INR,IT10,Egg boiler,36,310.0,11160.0
+PO-10542,Nandi Homeware LLP,2026-07-10,INR,IT01,Mixer grinder,36,1850.0,66600.0
+PO-10543,Morning Star Electricals,2026-07-11,INR,IT02,Electric kettle,24,620.0,14880.0
+PO-10544,Bright Hearth Industries LLP,2026-07-11,INR,IT01,Mixer grinder,30,1850.0,55500.0
+PO-10545,Palmgrove Packaging,2026-07-11,INR,IT18,"Carton, medium",300,34.0,10200.0
+PO-10546,Tungabhadra Homeware Pvt Ltd,2026-07-11,INR,IT02,Electric kettle,12,620.0,7440.0
+PO-10547,Coral Bay Electronics Pvt Ltd,2026-07-11,INR,IT06,Rice cooker,36,1340.0,48240.0
+PO-10548,Silverline Domestic Goods,2026-07-11,INR,IT04,Toaster,18,780.0,14040.0
+PO-10549,Kaveri Appliances Pvt Ltd,2026-07-13,INR,IT10,Egg boiler,18,310.0,5580.0
+PO-10550,Sunbeam Kitchen Tech Pvt Ltd,2026-07-13,INR,IT08,Air fryer,40,3200.0,128000.0
+PO-10551,Coral Bay Electronics Pvt Ltd,2026-07-13,INR,IT06,Rice cooker,12,1340.0,16080.0
+PO-10552,Nandi Homeware LLP,2026-07-13,INR,IT03,Induction cooktop,18,1480.0,26640.0
+PO-10553,Morning Star Electricals,2026-07-13,INR,IT07,Juicer,15,2150.0,32250.0
+PO-10554,Palmgrove Packaging,2026-07-13,INR,IT20,"Carton, printed",100,58.0,5800.0
+PO-10555,Bright Hearth Industries LLP,2026-07-13,INR,IT06,Rice cooker,15,1340.0,20100.0
+PO-10556,Bright Hearth Industries LLP,2026-07-13,INR,IT05,Hand blender,36,690.0,24840.0
+PO-10557,Silverline Domestic Goods,2026-07-13,INR,IT01,Mixer grinder,18,1850.0,33300.0
+PO-10558,Silverline Domestic Goods,2026-07-13,INR,IT14,Table fan,12,1150.0,13800.0
+PO-10559,Kaveri Appliances Pvt Ltd,2026-07-14,INR,IT02,Electric kettle,36,620.0,22320.0
+PO-10560,Copper Kettle Traders,2026-07-14,INR,IT01,Mixer grinder,36,1850.0,66600.0
+PO-10561,Vaigai Electro Works Pvt Ltd,2026-07-14,INR,IT12,Food processor,36,3650.0,131400.0
+PO-10562,Copper Kettle Traders,2026-07-14,INR,IT11,Steam iron,24,720.0,17280.0
+PO-10563,Boxwell Packaging LLP,2026-07-14,INR,IT18,"Carton, medium",200,34.0,6800.0
+PO-10564,Morning Star Electricals,2026-07-14,INR,IT07,Juicer,36,2150.0,77400.0
+PO-10565,Vaigai Electro Works Pvt Ltd,2026-07-15,INR,IT01,Mixer grinder,15,1850.0,27750.0
+PO-10566,Copper Kettle Traders,2026-07-15,INR,IT16,Room heater,15,1280.0,19200.0
+PO-10567,Granite City Electricals Pvt Ltd,2026-07-15,INR,IT03,Induction cooktop,40,1480.0,59200.0
+PO-10568,Copper Kettle Traders,2026-07-15,INR,IT16,Room heater,18,1280.0,23040.0
+PO-10569,Nandi Homeware LLP,2026-07-15,INR,IT01,Mixer grinder,15,1850.0,27750.0
+PO-10570,Tungabhadra Homeware Pvt Ltd,2026-07-16,INR,IT02,Electric kettle,30,620.0,18600.0
+PO-10571,Nandi Homeware LLP,2026-07-16,INR,IT08,Air fryer,30,3200.0,96000.0
+PO-10572,Palmgrove Packaging,2026-07-16,INR,IT18,"Carton, medium",300,34.0,10200.0
+PO-10573,Morning Star Electricals,2026-07-16,INR,IT04,Toaster,24,780.0,18720.0
+PO-10574,Bluepeak Electricals Pvt Ltd,2026-07-16,INR,IT08,Air fryer,24,3200.0,76800.0
+PO-10575,Coral Bay Electronics Pvt Ltd,2026-07-17,INR,IT16,Room heater,24,1280.0,30720.0
+PO-10576,Bluepeak Electricals Pvt Ltd,2026-07-17,INR,IT04,Toaster,36,780.0,28080.0
+PO-10577,Granite City Electricals Pvt Ltd,2026-07-17,INR,IT12,Food processor,36,3650.0,131400.0
+PO-10578,Bright Hearth Industries LLP,2026-07-17,INR,IT09,Sandwich maker,15,840.0,12600.0
+PO-10579,Tungabhadra Homeware Pvt Ltd,2026-07-17,INR,IT08,Air fryer,12,3200.0,38400.0
+PO-10580,Silverline Domestic Goods,2026-07-17,INR,IT01,Mixer grinder,30,1850.0,55500.0
+PO-10581,Palmgrove Packaging,2026-07-18,INR,IT19,"Carton, small",150,26.0,3900.0
+PO-10582,Morning Star Electricals,2026-07-18,INR,IT08,Air fryer,12,3200.0,38400.0
+PO-10583,Granite City Electricals Pvt Ltd,2026-07-18,INR,IT04,Toaster,12,780.0,9360.0
+PO-10584,Silverline Domestic Goods,2026-07-18,INR,IT01,Mixer grinder,30,1850.0,55500.0
+PO-10585,Peacock Appliances Pvt Ltd,2026-07-18,INR,IT01,Mixer grinder,18,1850.0,33300.0
+PO-10586,Morning Star Electricals,2026-07-20,INR,IT08,Air fryer,30,3200.0,96000.0
+PO-10587,Kaveri Appliances Pvt Ltd,2026-07-20,INR,IT02,Electric kettle,15,620.0,9300.0
+PO-10588,Peacock Appliances Pvt Ltd,2026-07-20,INR,IT16,Room heater,40,1280.0,51200.0
+PO-10589,Sunbeam Kitchen Tech Pvt Ltd,2026-07-20,INR,IT13,Coffee maker,30,1720.0,51600.0
+PO-10590,Trident Cartons Pvt Ltd,2026-07-20,INR,IT17,"Carton, large",200,42.0,8400.0
+PO-10591,Bluepeak Electricals Pvt Ltd,2026-07-27,INR,IT08,Air fryer,18,3200.0,57600.0
+PO-10592,Bluepeak Electricals Pvt Ltd,2026-07-20,INR,IT04,Toaster,36,780.0,28080.0
+PO-10593,Coral Bay Electronics Pvt Ltd,2026-07-20,INR,IT06,Rice cooker,18,1340.0,24120.0
+PO-10594,Silverline Domestic Goods,2026-07-20,INR,IT11,Steam iron,18,720.0,12960.0
+PO-10595,Nandi Homeware LLP,2026-07-20,INR,IT01,Mixer grinder,30,1850.0,55500.0
+PO-10596,Nandi Homeware LLP,2026-07-20,INR,IT01,Mixer grinder,15,1850.0,27750.0
+PO-10597,Redwood Home Products LLP,2026-07-21,INR,IT12,Food processor,24,3650.0,87600.0
+PO-10598,Tungabhadra Homeware Pvt Ltd,2026-07-21,INR,IT05,Hand blender,40,690.0,27600.0
+PO-10599,Palmgrove Packaging,2026-07-21,INR,IT19,"Carton, small",300,26.0,7800.0
+PO-10600,Bluepeak Electricals Pvt Ltd,2026-07-21,INR,IT06,Rice cooker,15,1340.0,20100.0
+PO-10601,Coral Bay Electronics Pvt Ltd,2026-07-21,INR,IT16,Room heater,40,1280.0,51200.0
+PO-10602,Coral Bay Electronics Pvt Ltd,2026-07-22,INR,IT06,Rice cooker,15,1340.0,20100.0
+PO-10603,Peacock Appliances Pvt Ltd,2026-07-22,INR,IT16,Room heater,36,1280.0,46080.0
+PO-10604,Nandi Homeware LLP,2026-07-22,INR,IT11,Steam iron,24,720.0,17280.0
+PO-10605,Bluepeak Electricals Pvt Ltd,2026-07-22,INR,IT10,Egg boiler,15,310.0,4650.0
+PO-10606,Peacock Appliances Pvt Ltd,2026-07-22,INR,IT06,Rice cooker,36,1340.0,48240.0
+PO-10607,Coral Bay Electronics Pvt Ltd,2026-07-22,INR,IT13,Coffee maker,24,1720.0,41280.0
+PO-10608,Trident Cartons Pvt Ltd,2026-07-23,INR,IT20,"Carton, printed",250,58.0,14500.0
+PO-10609,Lotus Lane Kitchenware,2026-07-23,INR,IT08,Air fryer,30,3200.0,96000.0
+PO-10610,Peacock Appliances Pvt Ltd,2026-07-23,INR,IT16,Room heater,24,1280.0,30720.0
+PO-10611,Redwood Home Products LLP,2026-07-23,INR,IT07,Juicer,30,2150.0,64500.0
+PO-10612,Eastern Ghat Appliances,2026-07-23,INR,IT05,Hand blender,40,690.0,27600.0
+PO-10613,Silverline Domestic Goods,2026-07-24,INR,IT02,Electric kettle,15,620.0,9300.0
+PO-10614,Bright Hearth Industries LLP,2026-07-24,INR,IT05,Hand blender,18,690.0,12420.0
+PO-10615,Copper Kettle Traders,2026-07-24,INR,IT11,Steam iron,30,720.0,21600.0
+PO-10616,Redwood Home Products LLP,2026-07-24,INR,IT07,Juicer,36,2150.0,77400.0
+PO-10617,Boxwell Packaging LLP,2026-07-24,INR,IT20,"Carton, printed",250,58.0,14500.0
+PO-10618,Kaveri Appliances Pvt Ltd,2026-07-25,INR,IT04,Toaster,40,780.0,31200.0
+PO-10619,Redwood Home Products LLP,2026-08-01,INR,IT06,Rice cooker,30,1340.0,40200.0
+PO-10620,Tungabhadra Homeware Pvt Ltd,2026-08-01,INR,IT03,Induction cooktop,40,1480.0,59200.0
+PO-10621,Monsoon Home Tech Pvt Ltd,2026-07-25,INR,IT14,Table fan,15,1150.0,17250.0
+PO-10622,Sunbeam Kitchen Tech Pvt Ltd,2026-07-25,INR,IT08,Air fryer,24,3200.0,76800.0
+PO-10623,Sunbeam Kitchen Tech Pvt Ltd,2026-07-25,INR,IT05,Hand blender,40,690.0,27600.0
+PO-10624,Coral Bay Electronics Pvt Ltd,2026-07-27,INR,IT07,Juicer,18,2150.0,38700.0
+PO-10625,Bright Hearth Industries LLP,2026-07-27,INR,IT09,Sandwich maker,12,840.0,10080.0
+PO-10626,Trident Cartons Pvt Ltd,2026-07-27,INR,IT17,"Carton, large",250,42.0,10500.0
+PO-10627,Nandi Homeware LLP,2026-07-27,INR,IT01,Mixer grinder,24,1850.0,44400.0
+PO-10628,Redwood Home Products LLP,2026-07-27,INR,IT12,Food processor,24,3650.0,87600.0
+PO-10629,Lotus Lane Kitchenware,2026-07-27,INR,IT06,Rice cooker,15,1340.0,20100.0
+PO-10630,Granite City Electricals Pvt Ltd,2026-07-27,INR,IT03,Induction cooktop,15,1480.0,22200.0
+PO-10631,Peacock Appliances Pvt Ltd,2026-07-27,INR,IT01,Mixer grinder,30,1850.0,55500.0
+PO-10632,Vaigai Electro Works Pvt Ltd,2026-07-27,INR,IT04,Toaster,36,780.0,28080.0
+PO-10633,Nandi Homeware LLP,2026-07-27,INR,IT12,Food processor,40,3650.0,146000.0
+PO-10634,Eastern Ghat Appliances,2026-07-28,INR,IT15,Electric chopper,24,560.0,13440.0
+PO-10635,Boxwell Packaging LLP,2026-07-28,INR,IT18,"Carton, medium",100,34.0,3400.0
+PO-10636,Kaveri Appliances Pvt Ltd,2026-07-28,INR,IT02,Electric kettle,36,620.0,22320.0
+PO-10637,Silverline Domestic Goods,2026-07-28,INR,IT11,Steam iron,40,720.0,28800.0
+PO-10638,Kaveri Appliances Pvt Ltd,2026-07-28,INR,IT10,Egg boiler,12,310.0,3720.0
+PO-10639,Redwood Home Products LLP,2026-07-28,INR,IT12,Food processor,12,3650.0,43800.0
+PO-10640,Bluepeak Electricals Pvt Ltd,2026-07-29,INR,IT01,Mixer grinder,12,1850.0,22200.0
+PO-10641,Eastern Ghat Appliances,2026-07-29,INR,IT07,Juicer,15,2150.0,32250.0
+PO-10642,Morning Star Electricals,2026-07-29,INR,IT07,Juicer,15,2150.0,32250.0
+PO-10643,Nandi Homeware LLP,2026-07-29,INR,IT11,Steam iron,12,720.0,8640.0
+PO-10644,Boxwell Packaging LLP,2026-07-29,INR,IT20,"Carton, printed",200,58.0,11600.0
+PO-10645,Nandi Homeware LLP,2026-07-30,INR,IT11,Steam iron,30,720.0,21600.0
+PO-10646,Kaveri Appliances Pvt Ltd,2026-07-30,INR,IT10,Egg boiler,24,310.0,7440.0
+PO-10647,Granite City Electricals Pvt Ltd,2026-07-30,INR,IT12,Food processor,24,3650.0,87600.0
+PO-10648,Tungabhadra Homeware Pvt Ltd,2026-07-30,INR,IT03,Induction cooktop,12,1480.0,17760.0
+PO-10649,Peacock Appliances Pvt Ltd,2026-07-30,INR,IT16,Room heater,18,1280.0,23040.0
+PO-10650,Bright Hearth Industries LLP,2026-07-31,INR,IT08,Air fryer,24,3200.0,76800.0
+PO-10651,Nandi Homeware LLP,2026-07-31,INR,IT08,Air fryer,18,3200.0,57600.0
+PO-10652,Granite City Electricals Pvt Ltd,2026-07-31,INR,IT12,Food processor,15,3650.0,54750.0
+PO-10653,Boxwell Packaging LLP,2026-07-31,INR,IT18,"Carton, medium",100,34.0,3400.0
+PO-10654,Bluepeak Electricals Pvt Ltd,2026-07-31,INR,IT04,Toaster,30,780.0,23400.0
+PO-10655,Bluepeak Electricals Pvt Ltd,2026-07-31,INR,IT06,Rice cooker,30,1340.0,40200.0
+PO-10656,Sunbeam Kitchen Tech Pvt Ltd,2026-08-01,INR,IT15,Electric chopper,12,560.0,6720.0
+PO-10657,Kaveri Appliances Pvt Ltd,2026-08-01,INR,IT14,Table fan,30,1150.0,34500.0
+PO-10658,Kaveri Appliances Pvt Ltd,2026-08-01,INR,IT04,Toaster,12,780.0,9360.0
+PO-10659,Sunbeam Kitchen Tech Pvt Ltd,2026-08-01,INR,IT13,Coffee maker,36,1720.0,61920.0
+PO-10660,Bluepeak Electricals Pvt Ltd,2026-08-01,INR,IT01,Mixer grinder,40,1850.0,74000.0
+PO-10661,Morning Star Electricals,2026-08-03,INR,IT04,Toaster,36,780.0,28080.0
+PO-10662,Palmgrove Packaging,2026-08-03,INR,IT18,"Carton, medium",150,34.0,5100.0
+PO-10663,Bluepeak Electricals Pvt Ltd,2026-08-03,INR,IT11,Steam iron,40,720.0,28800.0
+PO-10664,Granite City Electricals Pvt Ltd,2026-08-03,INR,IT12,Food processor,18,3650.0,65700.0
+PO-10665,Lotus Lane Kitchenware,2026-08-03,INR,IT06,Rice cooker,15,1340.0,20100.0
+PO-10666,Nandi Homeware LLP,2026-08-03,INR,IT08,Air fryer,15,3200.0,48000.0
+PO-10667,Granite City Electricals Pvt Ltd,2026-08-03,INR,IT07,Juicer,40,2150.0,86000.0
+PO-10668,Tungabhadra Homeware Pvt Ltd,2026-08-03,INR,IT02,Electric kettle,12,620.0,7440.0
+PO-10669,Vaigai Electro Works Pvt Ltd,2026-08-03,INR,IT12,Food processor,18,3650.0,65700.0
+PO-10670,Morning Star Electricals,2026-08-03,INR,IT07,Juicer,40,2150.0,86000.0
+PO-10671,Palmgrove Packaging,2026-08-03,INR,IT20,"Carton, printed",200,58.0,11600.0
+PO-10672,Kaveri Appliances Pvt Ltd,2026-08-04,INR,IT14,Table fan,15,1150.0,17250.0
+PO-10673,Bluepeak Electricals Pvt Ltd,2026-08-04,INR,IT01,Mixer grinder,40,1850.0,74000.0
+PO-10674,Sunbeam Kitchen Tech Pvt Ltd,2026-08-04,INR,IT13,Coffee maker,18,1720.0,30960.0
+PO-10675,Tungabhadra Homeware Pvt Ltd,2026-08-04,INR,IT02,Electric kettle,36,620.0,22320.0
+PO-10676,Sunbeam Kitchen Tech Pvt Ltd,2026-08-04,INR,IT05,Hand blender,30,690.0,20700.0
+PO-10677,Tungabhadra Homeware Pvt Ltd,2026-08-05,INR,IT05,Hand blender,18,690.0,12420.0
+PO-10678,Eastern Ghat Appliances,2026-08-05,INR,IT05,Hand blender,15,690.0,10350.0
+PO-10679,Peacock Appliances Pvt Ltd,2026-08-05,INR,IT10,Egg boiler,40,310.0,12400.0
+PO-10680,Palmgrove Packaging,2026-08-05,INR,IT17,"Carton, large",250,42.0,10500.0
+PO-10681,Nandi Homeware LLP,2026-08-05,INR,IT01,Mixer grinder,18,1850.0,33300.0
+PO-10682,Sunbeam Kitchen Tech Pvt Ltd,2026-08-05,INR,IT14,Table fan,18,1150.0,20700.0
+PO-10683,Redwood Home Products LLP,2026-08-06,INR,IT04,Toaster,12,780.0,9360.0
+PO-10684,Peacock Appliances Pvt Ltd,2026-08-06,INR,IT06,Rice cooker,24,1340.0,32160.0
+PO-10685,Redwood Home Products LLP,2026-08-06,INR,IT04,Toaster,24,780.0,18720.0
+PO-10686,Redwood Home Products LLP,2026-08-06,INR,IT04,Toaster,15,780.0,11700.0
+PO-10687,Silverline Domestic Goods,2026-08-06,INR,IT04,Toaster,18,780.0,14040.0
+PO-10688,Tungabhadra Homeware Pvt Ltd,2026-08-07,INR,IT08,Air fryer,12,3200.0,38400.0
+PO-10689,Trident Cartons Pvt Ltd,2026-08-07,INR,IT20,"Carton, printed",250,58.0,14500.0
+PO-10690,Peacock Appliances Pvt Ltd,2026-08-07,INR,IT16,Room heater,15,1280.0,19200.0
+PO-10691,Redwood Home Products LLP,2026-08-07,INR,IT10,Egg boiler,18,310.0,5580.0
+PO-10692,Copper Kettle Traders,2026-08-07,INR,IT12,Food processor,18,3650.0,65700.0
+PO-10693,Coral Bay Electronics Pvt Ltd,2026-08-08,INR,IT08,Air fryer,40,3200.0,128000.0
+PO-10694,Copper Kettle Traders,2026-08-08,INR,IT11,Steam iron,40,720.0,28800.0
+PO-10695,Redwood Home Products LLP,2026-08-08,INR,IT10,Egg boiler,12,310.0,3720.0
+PO-10696,Granite City Electricals Pvt Ltd,2026-08-08,INR,IT07,Juicer,12,2150.0,25800.0
+PO-10697,Palmgrove Packaging,2026-08-08,INR,IT20,"Carton, printed",300,58.0,17400.0
+PO-10698,Trident Cartons Pvt Ltd,2026-08-08,INR,IT18,"Carton, medium",150,34.0,5100.0
+PO-10699,Peacock Appliances Pvt Ltd,2026-08-10,INR,IT01,Mixer grinder,18,1850.0,33300.0
+PO-10700,Redwood Home Products LLP,2026-08-10,INR,IT06,Rice cooker,12,1340.0,16080.0
+PO-10701,Nandi Homeware LLP,2026-08-10,INR,IT08,Air fryer,24,3200.0,76800.0
+PO-10702,Sunbeam Kitchen Tech Pvt Ltd,2026-08-10,INR,IT01,Mixer grinder,15,1850.0,27750.0
+PO-10703,Coral Bay Electronics Pvt Ltd,2026-08-10,INR,IT06,Rice cooker,40,1340.0,53600.0
+PO-10704,Nandi Homeware LLP,2026-08-10,INR,IT01,Mixer grinder,36,1850.0,66600.0
+PO-10705,Morning Star Electricals,2026-08-10,INR,IT08,Air fryer,24,3200.0,76800.0
+PO-10706,Silverline Domestic Goods,2026-08-10,INR,IT11,Steam iron,40,720.0,28800.0
+PO-10707,Boxwell Packaging LLP,2026-08-10,INR,IT19,"Carton, small",100,26.0,2600.0
+PO-10708,Nandi Homeware LLP,2026-08-10,INR,IT11,Steam iron,24,720.0,17280.0
+PO-10709,Kaveri Appliances Pvt Ltd,2026-08-11,INR,IT03,Induction cooktop,15,1480.0,22200.0
+PO-10710,Nandi Homeware LLP,2026-08-11,INR,IT01,Mixer grinder,36,1850.0,66600.0
+PO-10711,Bluepeak Electricals Pvt Ltd,2026-08-11,INR,IT04,Toaster,15,780.0,11700.0
+PO-10712,Nandi Homeware LLP,2026-08-11,INR,IT08,Air fryer,30,3200.0,96000.0
+PO-10713,Silverline Domestic Goods,2026-08-11,INR,IT03,Induction cooktop,12,1480.0,17760.0
+PO-10714,Sunbeam Kitchen Tech Pvt Ltd,2026-08-11,INR,IT08,Air fryer,36,3200.0,115200.0
+PO-10715,Vaigai Electro Works Pvt Ltd,2026-08-12,INR,IT09,Sandwich maker,15,840.0,12600.0
+PO-10716,Trident Cartons Pvt Ltd,2026-08-12,INR,IT20,"Carton, printed",300,58.0,17400.0
+PO-10717,Eastern Ghat Appliances,2026-08-12,INR,IT07,Juicer,24,2150.0,51600.0
+PO-10718,Bright Hearth Industries LLP,2026-08-12,INR,IT05,Hand blender,24,690.0,16560.0
+PO-10719,Sunbeam Kitchen Tech Pvt Ltd,2026-08-12,INR,IT05,Hand blender,36,690.0,24840.0
+PO-10720,Vaigai Electro Works Pvt Ltd,2026-08-13,INR,IT13,Coffee maker,36,1720.0,61920.0
+PO-10721,Redwood Home Products LLP,2026-08-13,INR,IT05,Hand blender,12,690.0,8280.0
+PO-10722,Coral Bay Electronics Pvt Ltd,2026-08-13,INR,IT08,Air fryer,24,3200.0,76800.0
+PO-10723,Monsoon Home Tech Pvt Ltd,2026-08-13,INR,IT06,Rice cooker,40,1340.0,53600.0
+PO-10724,Redwood Home Products LLP,2026-08-13,INR,IT06,Rice cooker,36,1340.0,48240.0
+PO-10725,Palmgrove Packaging,2026-08-13,INR,IT18,"Carton, medium",200,34.0,6800.0
+PO-10726,Northfield Domestic LLP,2026-08-14,INR,IT01,Mixer grinder,18,1850.0,33300.0
+PO-10727,Bluepeak Electricals Pvt Ltd,2026-08-14,INR,IT10,Egg boiler,40,310.0,12400.0
+PO-10728,Trident Cartons Pvt Ltd,2026-08-14,INR,IT20,"Carton, printed",300,58.0,17400.0
+PO-10729,Bluepeak Electricals Pvt Ltd,2026-08-14,INR,IT10,Egg boiler,15,310.0,4650.0
+PO-10730,Granite City Electricals Pvt Ltd,2026-08-21,INR,IT12,Food processor,12,3650.0,43800.0
+PO-10731,Bluepeak Electricals Pvt Ltd,2026-08-15,INR,IT01,Mixer grinder,18,1850.0,33300.0
+PO-10732,Vaigai Electro Works Pvt Ltd,2026-08-15,INR,IT10,Egg boiler,36,310.0,11160.0
+PO-10733,Morning Star Electricals,2026-08-15,INR,IT02,Electric kettle,18,620.0,11160.0
+PO-10734,Palmgrove Packaging,2026-08-15,INR,IT17,"Carton, large",300,42.0,12600.0
+PO-10735,Lotus Lane Kitchenware,2026-08-15,INR,IT14,Table fan,12,1150.0,13800.0
+PO-10736,Morning Star Electricals,2026-08-17,INR,IT02,Electric kettle,12,620.0,7440.0
+PO-10737,Redwood Home Products LLP,2026-08-17,INR,IT12,Food processor,18,3650.0,65700.0
+PO-10738,Kaveri Appliances Pvt Ltd,2026-08-17,INR,IT14,Table fan,24,1150.0,27600.0
+PO-10739,Coral Bay Electronics Pvt Ltd,2026-08-17,INR,IT16,Room heater,15,1280.0,19200.0
+PO-10740,Morning Star Electricals,2026-08-17,INR,IT10,Egg boiler,15,310.0,4650.0
+PO-10741,Vaigai Electro Works Pvt Ltd,2026-08-17,INR,IT12,Food processor,12,3650.0,43800.0
+PO-10742,Nandi Homeware LLP,2026-08-17,INR,IT01,Mixer grinder,12,1850.0,22200.0
+PO-10743,Boxwell Packaging LLP,2026-08-17,INR,IT17,"Carton, large",150,42.0,6300.0
+PO-10744,Kaveri Appliances Pvt Ltd,2026-08-17,INR,IT09,Sandwich maker,24,840.0,20160.0
+PO-10745,Silverline Domestic Goods,2026-08-17,INR,IT11,Steam iron,18,720.0,12960.0
+PO-10746,Coral Bay Electronics Pvt Ltd,2026-08-17,INR,IT13,Coffee maker,12,1720.0,20640.0
+PO-10747,Coral Bay Electronics Pvt Ltd,2026-08-18,INR,IT16,Room heater,15,1280.0,19200.0
+PO-10748,Kaveri Appliances Pvt Ltd,2026-08-18,INR,IT14,Table fan,36,1150.0,41400.0
+PO-10749,Copper Kettle Traders,2026-08-18,INR,IT11,Steam iron,40,720.0,28800.0
+PO-10750,Northfield Domestic LLP,2026-08-18,INR,IT07,Juicer,18,2150.0,38700.0
+PO-10751,Monsoon Home Tech Pvt Ltd,2026-08-18,INR,IT08,Air fryer,18,3200.0,57600.0
+PO-10752,Palmgrove Packaging,2026-08-19,INR,IT17,"Carton, large",150,42.0,6300.0
+PO-10753,Redwood Home Products LLP,2026-08-19,INR,IT12,Food processor,12,3650.0,43800.0
+PO-10754,Nandi Homeware LLP,2026-08-19,INR,IT07,Juicer,15,2150.0,32250.0
+PO-10755,Nandi Homeware LLP,2026-08-19,INR,IT08,Air fryer,40,3200.0,128000.0
+PO-10756,Eastern Ghat Appliances,2026-08-19,INR,IT11,Steam iron,24,720.0,17280.0
+PO-10757,Redwood Home Products LLP,2026-08-19,INR,IT07,Juicer,36,2150.0,77400.0
+PO-10758,Eastern Ghat Appliances,2026-08-20,INR,IT15,Electric chopper,12,560.0,6720.0
+PO-10759,Eastern Ghat Appliances,2026-08-20,INR,IT05,Hand blender,30,690.0,20700.0
+PO-10760,Kaveri Appliances Pvt Ltd,2026-08-20,INR,IT14,Table fan,40,1150.0,46000.0
+PO-10761,Palmgrove Packaging,2026-08-20,INR,IT20,"Carton, printed",300,58.0,17400.0
+PO-10762,Morning Star Electricals,2026-08-20,INR,IT10,Egg boiler,30,310.0,9300.0
+PO-10763,Redwood Home Products LLP,2026-08-21,INR,IT04,Toaster,15,780.0,11700.0
+PO-10764,Silverline Domestic Goods,2026-08-21,INR,IT03,Induction cooktop,15,1480.0,22200.0
+PO-10765,Morning Star Electricals,2026-08-21,INR,IT10,Egg boiler,12,310.0,3720.0
+PO-10766,Granite City Electricals Pvt Ltd,2026-08-21,INR,IT02,Electric kettle,40,620.0,24800.0
+PO-10767,Tungabhadra Homeware Pvt Ltd,2026-08-21,INR,IT02,Electric kettle,36,620.0,22320.0
+PO-10768,Tungabhadra Homeware Pvt Ltd,2026-08-22,INR,IT07,Juicer,40,2150.0,86000.0
+PO-10769,Kaveri Appliances Pvt Ltd,2026-08-22,INR,IT14,Table fan,18,1150.0,20700.0
+PO-10770,Trident Cartons Pvt Ltd,2026-08-22,INR,IT19,"Carton, small",300,26.0,7800.0
+PO-10771,Bluepeak Electricals Pvt Ltd,2026-08-22,INR,IT10,Egg boiler,36,310.0,11160.0
+PO-10772,Kaveri Appliances Pvt Ltd,2026-08-22,INR,IT04,Toaster,24,780.0,18720.0
+PO-10773,Bluepeak Electricals Pvt Ltd,2026-08-22,INR,IT06,Rice cooker,12,1340.0,16080.0
+PO-10774,Vaigai Electro Works Pvt Ltd,2026-08-24,INR,IT12,Food processor,15,3650.0,54750.0
+PO-10775,Sunbeam Kitchen Tech Pvt Ltd,2026-08-24,INR,IT15,Electric chopper,18,560.0,10080.0
+PO-10776,Sunbeam Kitchen Tech Pvt Ltd,2026-08-24,INR,IT13,Coffee maker,40,1720.0,68800.0
+PO-10777,Bluepeak Electricals Pvt Ltd,2026-08-24,INR,IT01,Mixer grinder,36,1850.0,66600.0
+PO-10778,Vaigai Electro Works Pvt Ltd,2026-08-24,INR,IT09,Sandwich maker,18,840.0,15120.0
+PO-10779,Palmgrove Packaging,2026-08-24,INR,IT17,"Carton, large",100,42.0,4200.0
+PO-10780,Morning Star Electricals,2026-08-24,INR,IT04,Toaster,30,780.0,23400.0
+PO-10781,Nandi Homeware LLP,2026-08-24,INR,IT01,Mixer grinder,24,1850.0,44400.0
+PO-10782,Northfield Domestic LLP,2026-08-24,INR,IT01,Mixer grinder,18,1850.0,33300.0
+PO-10783,Morning Star Electricals,2026-08-24,INR,IT08,Air fryer,36,3200.0,115200.0
+PO-10784,Copper Kettle Traders,2026-08-24,INR,IT01,Mixer grinder,40,1850.0,74000.0
+PO-10785,Peacock Appliances Pvt Ltd,2026-08-25,INR,IT01,Mixer grinder,12,1850.0,22200.0
+PO-10786,Eastern Ghat Appliances,2026-08-25,INR,IT15,Electric chopper,24,560.0,13440.0
+PO-10787,Lotus Lane Kitchenware,2026-08-25,INR,IT15,Electric chopper,12,560.0,6720.0
+PO-10788,Boxwell Packaging LLP,2026-08-25,INR,IT19,"Carton, small",250,26.0,6500.0
+PO-10789,Sunbeam Kitchen Tech Pvt Ltd,2026-08-25,INR,IT14,Table fan,36,1150.0,41400.0
+PO-10790,Sunbeam Kitchen Tech Pvt Ltd,2026-08-26,INR,IT13,Coffee maker,30,1720.0,51600.0
+PO-10791,Granite City Electricals Pvt Ltd,2026-08-26,INR,IT04,Toaster,18,780.0,14040.0
+PO-10792,Northfield Domestic LLP,2026-08-26,INR,IT13,Coffee maker,40,1720.0,68800.0
+PO-10793,Sunbeam Kitchen Tech Pvt Ltd,2026-08-26,INR,IT08,Air fryer,40,3200.0,128000.0
+PO-10794,Tungabhadra Homeware Pvt Ltd,2026-08-26,INR,IT03,Induction cooktop,36,1480.0,53280.0
+PO-10795,Kaveri Appliances Pvt Ltd,2026-08-27,INR,IT04,Toaster,18,780.0,14040.0
+PO-10796,Eastern Ghat Appliances,2026-08-27,INR,IT05,Hand blender,24,690.0,16560.0
+PO-10797,Palmgrove Packaging,2026-08-27,INR,IT19,"Carton, small",300,26.0,7800.0
+PO-10798,Granite City Electricals Pvt Ltd,2026-08-27,INR,IT02,Electric kettle,36,620.0,22320.0
+PO-10799,Sunbeam Kitchen Tech Pvt Ltd,2026-08-27,INR,IT08,Air fryer,36,3200.0,115200.0
+PO-10800,Vaigai Electro Works Pvt Ltd,2026-08-27,INR,IT12,Food processor,15,3650.0,54750.0
+PO-10801,Peacock Appliances Pvt Ltd,2026-08-28,INR,IT06,Rice cooker,30,1340.0,40200.0
+PO-10802,Peacock Appliances Pvt Ltd,2026-08-28,INR,IT12,Food processor,12,3650.0,43800.0
+PO-10803,Eastern Ghat Appliances,2026-08-28,INR,IT15,Electric chopper,30,560.0,16800.0
+PO-10804,Granite City Electricals Pvt Ltd,2026-08-28,INR,IT02,Electric kettle,12,620.0,7440.0
+PO-10805,Silverline Domestic Goods,2026-08-28,INR,IT14,Table fan,12,1150.0,13800.0
+PO-10806,Boxwell Packaging LLP,2026-08-29,INR,IT20,"Carton, printed",100,58.0,5800.0
+PO-10807,Kaveri Appliances Pvt Ltd,2026-08-29,INR,IT14,Table fan,12,1150.0,13800.0
+PO-10808,Kaveri Appliances Pvt Ltd,2026-08-29,INR,IT03,Induction cooktop,24,1480.0,35520.0
+PO-10809,Vaigai Electro Works Pvt Ltd,2026-08-29,INR,IT13,Coffee maker,36,1720.0,61920.0
+PO-10810,Nandi Homeware LLP,2026-08-29,INR,IT12,Food processor,30,3650.0,109500.0
+PO-10811,Redwood Home Products LLP,2026-08-31,INR,IT04,Toaster,30,780.0,23400.0
+PO-10812,Nandi Homeware LLP,2026-08-31,INR,IT01,Mixer grinder,24,1850.0,44400.0
+PO-10813,Northfield Domestic LLP,2026-08-31,INR,IT01,Mixer grinder,18,1850.0,33300.0
+PO-10814,Sunbeam Kitchen Tech Pvt Ltd,2026-08-31,INR,IT08,Air fryer,12,3200.0,38400.0
+PO-10815,Palmgrove Packaging,2026-08-31,INR,IT20,"Carton, printed",200,58.0,11600.0
+PO-10816,Eastern Ghat Appliances,2026-08-31,INR,IT11,Steam iron,18,720.0,12960.0
+PO-10817,Coral Bay Electronics Pvt Ltd,2026-08-31,INR,IT06,Rice cooker,12,1340.0,16080.0
+PO-10818,Sunbeam Kitchen Tech Pvt Ltd,2026-08-31,INR,IT01,Mixer grinder,18,1850.0,33300.0
+PO-10819,Kaveri Appliances Pvt Ltd,2026-08-31,INR,IT09,Sandwich maker,15,840.0,12600.0
+PO-10820,Silverline Domestic Goods,2026-08-31,INR,IT03,Induction cooktop,24,1480.0,35520.0
+PO-10821,Granite City Electricals Pvt Ltd,2026-08-31,INR,IT02,Electric kettle,18,620.0,11160.0
+PO-10822,Tungabhadra Homeware Pvt Ltd,2026-09-01,INR,IT02,Electric kettle,18,620.0,11160.0
+PO-10823,Sunbeam Kitchen Tech Pvt Ltd,2026-09-01,INR,IT15,Electric chopper,18,560.0,10080.0
+PO-10824,Boxwell Packaging LLP,2026-09-01,INR,IT17,"Carton, large",150,42.0,6300.0
+PO-10825,Monsoon Home Tech Pvt Ltd,2026-09-01,INR,IT05,Hand blender,24,690.0,16560.0
+PO-10826,Monsoon Home Tech Pvt Ltd,2026-09-01,INR,IT05,Hand blender,24,690.0,16560.0
+PO-10827,Coral Bay Electronics Pvt Ltd,2026-09-02,INR,IT07,Juicer,30,2150.0,64500.0
+PO-10828,Sunbeam Kitchen Tech Pvt Ltd,2026-09-02,INR,IT14,Table fan,15,1150.0,17250.0
+PO-10829,Bright Hearth Industries LLP,2026-09-02,INR,IT06,Rice cooker,18,1340.0,24120.0
+PO-10830,Vaigai Electro Works Pvt Ltd,2026-09-02,INR,IT12,Food processor,15,3650.0,54750.0
+PO-10831,Nandi Homeware LLP,2026-09-02,INR,IT03,Induction cooktop,15,1480.0,22200.0
+PO-10832,Tungabhadra Homeware Pvt Ltd,2026-09-02,INR,IT05,Hand blender,24,690.0,16560.0
+PO-10833,Trident Cartons Pvt Ltd,2026-09-03,INR,IT18,"Carton, medium",150,34.0,5100.0
+PO-10834,Sunbeam Kitchen Tech Pvt Ltd,2026-09-03,INR,IT13,Coffee maker,40,1720.0,68800.0
+PO-10835,Copper Kettle Traders,2026-09-03,INR,IT11,Steam iron,40,720.0,28800.0
+PO-10836,Coral Bay Electronics Pvt Ltd,2026-09-03,INR,IT16,Room heater,36,1280.0,46080.0
+PO-10837,Silverline Domestic Goods,2026-09-03,INR,IT04,Toaster,12,780.0,9360.0
+PO-10838,Coral Bay Electronics Pvt Ltd,2026-09-04,INR,IT06,Rice cooker,15,1340.0,20100.0
+PO-10839,Eastern Ghat Appliances,2026-09-04,INR,IT13,Coffee maker,12,1720.0,20640.0
+PO-10840,Nandi Homeware LLP,2026-09-04,INR,IT08,Air fryer,30,3200.0,96000.0
+PO-10841,Peacock Appliances Pvt Ltd,2026-09-04,INR,IT03,Induction cooktop,15,1480.0,22200.0
+PO-10842,Boxwell Packaging LLP,2026-09-04,INR,IT19,"Carton, small",200,26.0,5200.0
+PO-10843,Kaveri Appliances Pvt Ltd,2026-09-04,INR,IT09,Sandwich maker,30,840.0,25200.0
+PO-10844,Granite City Electricals Pvt Ltd,2026-09-05,INR,IT04,Toaster,12,780.0,9360.0
+PO-10845,Kaveri Appliances Pvt Ltd,2026-09-05,INR,IT10,Egg boiler,15,310.0,4650.0
+PO-10846,Peacock Appliances Pvt Ltd,2026-09-05,INR,IT01,Mixer grinder,18,1850.0,33300.0
+PO-10847,Morning Star Electricals,2026-09-05,INR,IT04,Toaster,18,780.0,14040.0
+PO-10848,Peacock Appliances Pvt Ltd,2026-09-05,INR,IT01,Mixer grinder,18,1850.0,33300.0
+PO-10849,Peacock Appliances Pvt Ltd,2026-09-07,INR,IT16,Room heater,36,1280.0,46080.0
+PO-10850,Coral Bay Electronics Pvt Ltd,2026-09-07,INR,IT13,Coffee maker,36,1720.0,61920.0
+PO-10851,Palmgrove Packaging,2026-09-07,INR,IT17,"Carton, large",100,42.0,4200.0
+PO-10852,Silverline Domestic Goods,2026-09-07,INR,IT11,Steam iron,18,720.0,12960.0
+PO-10853,Silverline Domestic Goods,2026-09-07,INR,IT03,Induction cooktop,18,1480.0,26640.0
+PO-10854,Nandi Homeware LLP,2026-09-07,INR,IT07,Juicer,15,2150.0,32250.0
+PO-10855,Granite City Electricals Pvt Ltd,2026-09-07,INR,IT07,Juicer,12,2150.0,25800.0
+PO-10856,Monsoon Home Tech Pvt Ltd,2026-09-07,INR,IT08,Air fryer,24,3200.0,76800.0
+PO-10857,Vaigai Electro Works Pvt Ltd,2026-09-07,INR,IT10,Egg boiler,40,310.0,12400.0
+PO-10858,Lotus Lane Kitchenware,2026-09-07,INR,IT06,Rice cooker,15,1340.0,20100.0
+PO-10859,Tungabhadra Homeware Pvt Ltd,2026-09-07,INR,IT02,Electric kettle,12,620.0,7440.0
+PO-10860,Boxwell Packaging LLP,2026-09-08,INR,IT19,"Carton, small",100,26.0,2600.0
+PO-10861,Nandi Homeware LLP,2026-09-08,INR,IT11,Steam iron,15,720.0,10800.0
+PO-10862,Kaveri Appliances Pvt Ltd,2026-09-08,INR,IT03,Induction cooktop,12,1480.0,17760.0
+PO-10863,Redwood Home Products LLP,2026-09-08,INR,IT10,Egg boiler,18,310.0,5580.0
+PO-10864,Redwood Home Products LLP,2026-09-08,INR,IT05,Hand blender,15,690.0,10350.0
+PO-10865,Granite City Electricals Pvt Ltd,2026-09-16,INR,IT12,Food processor,36,3650.0,131400.0
+PO-10866,Kaveri Appliances Pvt Ltd,2026-09-09,INR,IT04,Toaster,30,780.0,23400.0
+PO-10867,Coral Bay Electronics Pvt Ltd,2026-09-09,INR,IT01,Mixer grinder,24,1850.0,44400.0
+PO-10868,Eastern Ghat Appliances,2026-09-09,INR,IT05,Hand blender,12,690.0,8280.0
+PO-10869,Boxwell Packaging LLP,2026-09-09,INR,IT18,"Carton, medium",200,34.0,6800.0
+PO-10870,Coral Bay Electronics Pvt Ltd,2026-09-10,INR,IT07,Juicer,24,2150.0,51600.0
+PO-10871,Copper Kettle Traders,2026-09-10,INR,IT11,Steam iron,40,720.0,28800.0
+PO-10872,Eastern Ghat Appliances,2026-09-10,INR,IT15,Electric chopper,30,560.0,16800.0
+PO-10873,Redwood Home Products LLP,2026-09-10,INR,IT07,Juicer,24,2150.0,51600.0
+PO-10874,Sunbeam Kitchen Tech Pvt Ltd,2026-09-10,INR,IT01,Mixer grinder,12,1850.0,22200.0
+PO-10875,Monsoon Home Tech Pvt Ltd,2026-09-10,INR,IT06,Rice cooker,24,1340.0,32160.0
+PO-10876,Kaveri Appliances Pvt Ltd,2026-09-11,INR,IT03,Induction cooktop,15,1480.0,22200.0
+PO-10877,Redwood Home Products LLP,2026-09-11,INR,IT05,Hand blender,18,690.0,12420.0
+PO-10878,Nandi Homeware LLP,2026-09-11,INR,IT03,Induction cooktop,20,1480.0,29600.0
+PO-10879,Nandi Homeware LLP,2026-09-11,INR,IT07,Juicer,15,2150.0,32250.0
+PO-10880,Silverline Domestic Goods,2026-09-11,INR,IT11,Steam iron,12,720.0,8640.0
+PO-10881,Northfield Domestic LLP,2026-09-12,INR,IT08,Air fryer,15,3200.0,48000.0
+PO-10882,Northfield Domestic LLP,2026-09-12,INR,IT04,Toaster,15,780.0,11700.0
+PO-10883,Granite City Electricals Pvt Ltd,2026-09-12,INR,IT06,Rice cooker,12,1340.0,16080.0
+PO-10884,Granite City Electricals Pvt Ltd,2026-09-12,INR,IT03,Induction cooktop,15,1480.0,22200.0
+PO-10885,Tungabhadra Homeware Pvt Ltd,2026-09-12,INR,IT08,Air fryer,18,3200.0,57600.0
+PO-10886,Coral Bay Electronics Pvt Ltd,2026-09-14,INR,IT13,Coffee maker,15,1720.0,25800.0
+PO-10887,Palmgrove Packaging,2026-09-14,INR,IT19,"Carton, small",150,26.0,3900.0
+PO-10888,Northfield Domestic LLP,2026-09-14,INR,IT07,Juicer,30,2150.0,64500.0
+PO-10889,Peacock Appliances Pvt Ltd,2026-09-14,INR,IT06,Rice cooker,12,1340.0,16080.0
+PO-10890,Coral Bay Electronics Pvt Ltd,2026-09-14,INR,IT08,Air fryer,12,3200.0,38400.0
+PO-10891,Sunbeam Kitchen Tech Pvt Ltd,2026-09-14,INR,IT15,Electric chopper,18,560.0,10080.0
+PO-10892,Morning Star Electricals,2026-09-14,INR,IT02,Electric kettle,12,620.0,7440.0
+PO-10893,Morning Star Electricals,2026-09-14,INR,IT10,Egg boiler,24,310.0,7440.0
+PO-10894,Nandi Homeware LLP,2026-09-14,INR,IT07,Juicer,12,2150.0,25800.0
+PO-10895,Bluepeak Electricals Pvt Ltd,2026-09-14,INR,IT08,Air fryer,40,3200.0,128000.0
+PO-10896,Trident Cartons Pvt Ltd,2026-09-14,INR,IT19,"Carton, small",150,26.0,3900.0
+PO-10897,Nandi Homeware LLP,2026-09-15,INR,IT03,Induction cooktop,18,1480.0,26640.0
+PO-10898,Eastern Ghat Appliances,2026-09-15,INR,IT06,Rice cooker,18,1340.0,24120.0
+PO-10899,Coral Bay Electronics Pvt Ltd,2026-09-15,INR,IT13,Coffee maker,18,1720.0,30960.0
+PO-10900,Kaveri Appliances Pvt Ltd,2026-09-15,INR,IT02,Electric kettle,36,620.0,22320.0
+PO-10901,Peacock Appliances Pvt Ltd,2026-09-15,INR,IT06,Rice cooker,12,1340.0,16080.0
+PO-10902,Vaigai Electro Works Pvt Ltd,2026-09-15,INR,IT09,Sandwich maker,18,840.0,15120.0
+PO-10903,Peacock Appliances Pvt Ltd,2026-09-16,INR,IT12,Food processor,18,3650.0,65700.0
+PO-10904,Nandi Homeware LLP,2026-09-16,INR,IT03,Induction cooktop,15,1480.0,22200.0
+PO-10905,Trident Cartons Pvt Ltd,2026-09-16,INR,IT17,"Carton, large",300,42.0,12600.0
+PO-10906,Bluepeak Electricals Pvt Ltd,2026-09-16,INR,IT11,Steam iron,12,720.0,8640.0
+PO-10907,Lotus Lane Kitchenware,2026-09-16,INR,IT14,Table fan,24,1150.0,27600.0
+PO-10908,Redwood Home Products LLP,2026-09-17,INR,IT07,Juicer,36,2150.0,77400.0
+PO-10909,Tungabhadra Homeware Pvt Ltd,2026-09-17,INR,IT07,Juicer,30,2150.0,64500.0
+PO-10910,Peacock Appliances Pvt Ltd,2026-09-17,INR,IT10,Egg boiler,30,310.0,9300.0
+PO-10911,Nandi Homeware LLP,2026-09-17,INR,IT11,Steam iron,18,720.0,12960.0
+PO-10912,Bluepeak Electricals Pvt Ltd,2026-09-17,INR,IT06,Rice cooker,15,1340.0,20100.0
+PO-10913,Sunbeam Kitchen Tech Pvt Ltd,2026-09-18,INR,IT14,Table fan,15,1150.0,17250.0
+PO-10914,Boxwell Packaging LLP,2026-09-18,INR,IT19,"Carton, small",250,26.0,6500.0
+PO-10915,Sunbeam Kitchen Tech Pvt Ltd,2026-09-18,INR,IT14,Table fan,15,1150.0,17250.0
+PO-10916,Sunbeam Kitchen Tech Pvt Ltd,2026-09-18,INR,IT14,Table fan,36,1150.0,41400.0
+PO-10917,Nandi Homeware LLP,2026-09-18,INR,IT12,Food processor,18,3650.0,65700.0
+PO-10918,Kaveri Appliances Pvt Ltd,2026-09-18,INR,IT04,Toaster,24,780.0,18720.0
+PO-10919,Coral Bay Electronics Pvt Ltd,2026-09-19,INR,IT01,Mixer grinder,36,1850.0,66600.0
+PO-10920,Monsoon Home Tech Pvt Ltd,2026-09-19,INR,IT05,Hand blender,24,690.0,16560.0
+PO-10921,Copper Kettle Traders,2026-09-19,INR,IT14,Table fan,24,1150.0,27600.0
+PO-10922,Morning Star Electricals,2026-09-19,INR,IT08,Air fryer,40,3200.0,128000.0
+PO-10923,Palmgrove Packaging,2026-09-19,INR,IT20,"Carton, printed",250,58.0,14500.0
+PO-10924,Coral Bay Electronics Pvt Ltd,2026-09-21,INR,IT13,Coffee maker,18,1720.0,30960.0
+PO-10925,Redwood Home Products LLP,2026-09-21,INR,IT05,Hand blender,18,690.0,12420.0
+PO-10926,Granite City Electricals Pvt Ltd,2026-09-21,INR,IT07,Juicer,12,2150.0,25800.0
+PO-10927,Redwood Home Products LLP,2026-09-21,INR,IT04,Toaster,24,780.0,18720.0
+PO-10928,Lotus Lane Kitchenware,2026-09-21,INR,IT14,Table fan,12,1150.0,13800.0
+PO-10929,Coral Bay Electronics Pvt Ltd,2026-09-21,INR,IT07,Juicer,40,2150.0,86000.0
+PO-10930,Granite City Electricals Pvt Ltd,2026-09-21,INR,IT06,Rice cooker,15,1340.0,20100.0
+PO-10931,Tungabhadra Homeware Pvt Ltd,2026-09-21,INR,IT02,Electric kettle,24,620.0,14880.0
+PO-10932,Palmgrove Packaging,2026-09-21,INR,IT20,"Carton, printed",100,58.0,5800.0
+PO-10933,Nandi Homeware LLP,2026-09-21,INR,IT03,Induction cooktop,15,1480.0,22200.0
+PO-10934,Vaigai Electro Works Pvt Ltd,2026-09-21,INR,IT12,Food processor,12,3650.0,43800.0
+PO-10935,Coral Bay Electronics Pvt Ltd,2026-09-22,INR,IT07,Juicer,18,2150.0,38700.0
+PO-10936,Morning Star Electricals,2026-09-22,INR,IT07,Juicer,15,2150.0,32250.0
+PO-10937,Peacock Appliances Pvt Ltd,2026-09-22,INR,IT16,Room heater,40,1280.0,51200.0
+PO-10938,Silverline Domestic Goods,2026-09-22,INR,IT02,Electric kettle,18,620.0,11160.0
+PO-10939,Coral Bay Electronics Pvt Ltd,2026-09-22,INR,IT16,Room heater,15,1280.0,19200.0
+PO-10940,Redwood Home Products LLP,2026-09-23,INR,IT04,Toaster,40,780.0,31200.0
+PO-10941,Trident Cartons Pvt Ltd,2026-09-23,INR,IT18,"Carton, medium",300,34.0,10200.0
+PO-10942,Kaveri Appliances Pvt Ltd,2026-09-23,INR,IT14,Table fan,40,1150.0,46000.0
+PO-10943,Vaigai Electro Works Pvt Ltd,2026-09-23,INR,IT13,Coffee maker,36,1720.0,61920.0
+PO-10944,Granite City Electricals Pvt Ltd,2026-09-23,INR,IT07,Juicer,12,2150.0,25800.0
+PO-10945,Eastern Ghat Appliances,2026-09-24,INR,IT05,Hand blender,30,690.0,20700.0
+PO-10946,Nandi Homeware LLP,2026-09-24,INR,IT08,Air fryer,18,3200.0,57600.0
+PO-10947,Bluepeak Electricals Pvt Ltd,2026-09-24,INR,IT04,Toaster,12,780.0,9360.0
+PO-10948,Silverline Domestic Goods,2026-09-24,INR,IT02,Electric kettle,30,620.0,18600.0
+PO-10949,Lotus Lane Kitchenware,2026-09-24,INR,IT11,Steam iron,30,720.0,21600.0
+PO-10950,Trident Cartons Pvt Ltd,2026-09-24,INR,IT18,"Carton, medium",300,34.0,10200.0
+PO-10951,Nandi Homeware LLP,2026-09-25,INR,IT12,Food processor,24,3650.0,87600.0
+PO-10952,Eastern Ghat Appliances,2026-09-25,INR,IT13,Coffee maker,12,1720.0,20640.0
+PO-10953,Redwood Home Products LLP,2026-09-25,INR,IT05,Hand blender,36,690.0,24840.0
+PO-10954,Coral Bay Electronics Pvt Ltd,2026-09-25,INR,IT06,Rice cooker,18,1340.0,24120.0
+PO-10955,Kaveri Appliances Pvt Ltd,2026-09-25,INR,IT09,Sandwich maker,18,840.0,15120.0
+PO-10956,Nandi Homeware LLP,2026-09-26,INR,IT11,Steam iron,15,720.0,10800.0
+PO-10957,Granite City Electricals Pvt Ltd,2026-09-26,INR,IT06,Rice cooker,12,1340.0,16080.0
+PO-10958,Nandi Homeware LLP,2026-09-26,INR,IT03,Induction cooktop,12,1480.0,17760.0
+PO-10959,Palmgrove Packaging,2026-09-26,INR,IT19,"Carton, small",200,26.0,5200.0
+PO-10960,Granite City Electricals Pvt Ltd,2026-09-26,INR,IT12,Food processor,30,3650.0,109500.0
+PO-4001,Redwood Home Products LLP,2026-11-24,INR,IT11,Steam iron,40,720.0,28800.0
+PO-4002,Kaveri Appliances Pvt Ltd,2026-11-09,INR,IT01,Mixer grinder,20,1850.0,37000.0
+PO-4003,Vaigai Electro Works Pvt Ltd,2026-11-26,INR,IT06,Rice cooker,30,1340.0,40200.0
+PO-4004,Monsoon Home Tech Pvt Ltd,2026-11-27,INR,IT14,Table fan,50,1150.0,57500.0
+PO-4005,Nandi Homeware LLP,2026-12-02,INR,IT02,Electric kettle,60,620.0,37200.0

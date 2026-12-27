@@ -1,0 +1,2631 @@
+Reference,Customer,Amount
+SO-70001,Vivid Traders,10450.0
+SO-70002,Coastal Appliances,8200.0
+SO-70003,Star Home Mart,11340.0
+SO-70004,Greenfield Stores,6240.0
+SO-70005,Nilgiri Home Mart,12480.0
+SO-70006,Nilgiri Home Mart,7120.0
+SO-70007,Star Home Mart,3570.0
+SO-70008,Lakeview Electricals,30540.0
+SO-70009,Palani Traders,11950.0
+SO-70010,Orchid Electricals,8200.0
+SO-70011,Nilgiri Home Mart,17850.0
+SO-70012,Star Appliances,19080.0
+SO-70013,Harbour Household,7840.0
+SO-70014,Nilgiri Home Mart,44900.0
+SO-70015,Coastal Electricals,35920.0
+SO-70016,Star Home Mart,7170.0
+SO-70017,Pearl City Stores,14320.0
+SO-70018,Bharani Household,15600.0
+SO-70019,Garden City Stores,15270.0
+SO-70020,Blue Moon Electricals,4760.0
+SO-70021,Pearl City Appliances,20800.0
+SO-70022,Anbu Appliances,28680.0
+SO-70023,Harbour Electricals,7160.0
+SO-70024,Metro Appliances,3600.0
+SO-70025,Palani Appliances,44850.0
+SO-70026,Sunrise Electricals,7840.0
+SO-70027,Sunrise Household,5200.0
+SO-70028,Garden City Home Mart,9800.0
+SO-70029,Bharani Home Mart,8200.0
+SO-70030,Sri Lakshmi Electricals,15270.0
+SO-70031,Pearl City Stores,4900.0
+SO-70032,Vivid Household,3570.0
+SO-70033,Royal Stores,28680.0
+SO-70034,Blue Moon Traders,44850.0
+SO-70035,Coastal Traders,9540.0
+SO-70036,Coastal Electricals,12540.0
+SO-70037,Orchid Electricals,26000.0
+SO-70038,Star Traders,3560.0
+SO-70039,Metro Traders,9450.0
+SO-70040,Sunrise Household,14320.0
+SO-70041,Anbu Appliances,53880.0
+SO-70042,Royal Stores,28350.0
+SO-70043,Sri Lakshmi Household,15270.0
+SO-70044,Pearl City Traders,6270.0
+SO-70045,Star Stores,12480.0
+SO-70046,Sunrise Household,44900.0
+SO-70047,Palani Home Mart,22450.0
+SO-70048,Garden City Household,13000.0
+SO-70049,Royal Appliances,15120.0
+SO-70050,Lakeview Electricals,12540.0
+SO-70051,Orchid Electricals,6560.0
+SO-70052,Greenfield Electricals,8970.0
+SO-70053,Temple Town Electricals,16720.0
+SO-70054,Orchid Appliances,9560.0
+SO-70055,Sri Lakshmi Traders,5950.0
+SO-70056,Metro Stores,23900.0
+SO-70057,Hilltop Household,25450.0
+SO-70058,Harbour Traders,17900.0
+SO-70059,Lakeview Household,18900.0
+SO-70060,Orchid Electricals,7560.0
+SO-70061,Coastal Electricals,2460.0
+SO-70062,Sunrise Electricals,35920.0
+SO-70063,Anbu Traders,20900.0
+SO-70064,Orchid Stores,13440.0
+SO-70065,Star Traders,22450.0
+SO-70066,Hilltop Household,14340.0
+SO-70067,Garden City Stores,6750.0
+SO-70068,Hilltop Traders,25080.0
+SO-70069,Palani Home Mart,3120.0
+SO-70070,Greenfield Home Mart,5370.0
+SO-70071,Sri Lakshmi Traders,67350.0
+SO-70072,Lakeview Appliances,10400.0
+SO-70073,Greenfield Household,13000.0
+SO-70074,Pearl City Household,35880.0
+SO-70075,Star Home Mart,2700.0
+SO-70076,Garden City Household,5400.0
+SO-70077,Anbu Household,4160.0
+SO-70078,Harbour Home Mart,8950.0
+SO-70079,Nilgiri Home Mart,3920.0
+SO-70080,Royal Electricals,53880.0
+SO-70081,Sunrise Traders,5340.0
+SO-70082,Sri Lakshmi Electricals,6270.0
+SO-70083,Pearl City Stores,26850.0
+SO-70084,Nilgiri Traders,50900.0
+SO-70085,Sri Lakshmi Traders,5880.0
+SO-70086,Orchid Appliances,9520.0
+SO-70087,Sunrise Household,5340.0
+SO-70088,Nilgiri Appliances,9840.0
+SO-70089,Star Home Mart,11760.0
+SO-70090,Anbu Traders,15600.0
+SO-70091,Vivid Stores,8200.0
+SO-70092,Lakeview Electricals,7170.0
+SO-70093,Sunrise Home Mart,7800.0
+SO-70094,Lakeview Stores,5340.0
+SO-70095,Orchid Stores,9450.0
+SO-70096,Bharani Appliances,14950.0
+SO-70097,Bharani Electricals,7950.0
+SO-70098,Palani Household,13000.0
+SO-70099,Vivid Appliances,2940.0
+SO-70100,Bharani Home Mart,26940.0
+SO-70101,Metro Stores,8960.0
+SO-70102,Royal Appliances,11340.0
+SO-70103,Coastal Traders,8950.0
+SO-70104,Star Appliances,19080.0
+SO-70105,Star Stores,5880.0
+SO-70106,Sri Lakshmi Stores,6240.0
+SO-70107,Lakeview Stores,44900.0
+SO-70108,Orchid Appliances,28350.0
+SO-70109,Garden City Electricals,12480.0
+SO-70110,Royal Home Mart,4760.0
+SO-70111,Greenfield Appliances,8200.0
+SO-70112,Palani Stores,6360.0
+SO-70113,Palani Household,7950.0
+SO-70114,Metro Traders,28680.0
+SO-70115,Nilgiri Appliances,14950.0
+SO-70116,Lakeview Traders,15900.0
+SO-70117,Metro Stores,3360.0
+SO-70118,Temple Town Stores,16800.0
+SO-70119,Orchid Electricals,20800.0
+SO-70120,Greenfield Traders,28350.0
+SO-70121,Nilgiri Electricals,6240.0
+SO-70122,Metro Traders,14280.0
+SO-70123,Blue Moon Electricals,26850.0
+SO-70124,Vivid Home Mart,7560.0
+SO-70125,Pearl City Electricals,8950.0
+SO-70126,Blue Moon Household,10740.0
+SO-70127,Pearl City Electricals,12540.0
+SO-70128,Sunrise Household,26000.0
+SO-70129,Palani Electricals,20800.0
+SO-70130,Bharani Home Mart,13470.0
+SO-70131,Royal Appliances,9560.0
+SO-70132,Harbour Household,3360.0
+SO-70133,Sri Lakshmi Appliances,14700.0
+SO-70134,Harbour Home Mart,11950.0
+SO-70135,Temple Town Appliances,11950.0
+SO-70136,Star Traders,9520.0
+SO-70137,Hilltop Appliances,16800.0
+SO-70138,Blue Moon Electricals,40720.0
+SO-70139,Palani Home Mart,44900.0
+SO-70140,Pearl City Appliances,26940.0
+SO-70141,Anbu Stores,10680.0
+SO-70142,Blue Moon Traders,7160.0
+SO-70143,Bharani Electricals,35880.0
+SO-70144,Metro Traders,3280.0
+SO-70145,Lakeview Electricals,1800.0
+SO-70146,Blue Moon Electricals,8900.0
+SO-70147,Palani Appliances,3280.0
+SO-70148,Garden City Home Mart,26940.0
+SO-70149,Nilgiri Electricals,3600.0
+SO-70150,Palani Appliances,31200.0
+SO-70151,Harbour Traders,17940.0
+SO-70152,Lakeview Household,50900.0
+SO-70153,Palani Stores,19120.0
+SO-70154,Pearl City Traders,14950.0
+SO-70155,Garden City Stores,10400.0
+SO-70156,Star Stores,17960.0
+SO-70157,Garden City Home Mart,5600.0
+SO-70158,Pearl City Appliances,5670.0
+SO-70159,Blue Moon Traders,5600.0
+SO-70160,Royal Traders,17900.0
+SO-70161,Sunrise Household,5200.0
+SO-70162,Vivid Electricals,6750.0
+SO-70163,Blue Moon Electricals,44850.0
+SO-70164,Garden City Stores,22680.0
+SO-70165,Temple Town Electricals,5950.0
+SO-70166,Temple Town Traders,17900.0
+SO-70167,Greenfield Electricals,31200.0
+SO-70168,Temple Town Appliances,22450.0
+SO-70169,Hilltop Household,44900.0
+SO-70170,Bharani Stores,9840.0
+SO-70171,Hilltop Electricals,23850.0
+SO-70172,Royal Stores,9800.0
+SO-70173,Hilltop Household,13470.0
+SO-70174,Pearl City Household,12480.0
+SO-70175,Orchid Electricals,22450.0
+SO-70176,Sri Lakshmi Electricals,8360.0
+SO-70177,Pearl City Stores,8360.0
+SO-70178,Blue Moon Household,16720.0
+SO-70179,Greenfield Appliances,26850.0
+SO-70180,Palani Electricals,6270.0
+SO-70181,Greenfield Household,61080.0
+SO-70182,Temple Town Traders,4500.0
+SO-70183,Royal Traders,50900.0
+SO-70184,Star Stores,8950.0
+SO-70185,Palani Home Mart,11950.0
+SO-70186,Blue Moon Home Mart,6240.0
+SO-70187,Metro Stores,8950.0
+SO-70188,Garden City Household,8200.0
+SO-70189,Temple Town Electricals,20800.0
+SO-70190,Sri Lakshmi Stores,53880.0
+SO-70191,Hilltop Household,8200.0
+SO-70192,Vivid Traders,8320.0
+SO-70193,Vivid Home Mart,17960.0
+SO-70194,Garden City Stores,5340.0
+SO-70195,Lakeview Household,23920.0
+SO-70196,Harbour Traders,22680.0
+SO-70197,Coastal Stores,31350.0
+SO-70198,Orchid Electricals,10680.0
+SO-70199,Anbu Household,44850.0
+SO-70200,Garden City Stores,13470.0
+SO-70201,Lakeview Home Mart,17960.0
+SO-70202,Greenfield Stores,26850.0
+SO-70203,Lakeview Appliances,7950.0
+SO-70204,Garden City Stores,7560.0
+SO-70205,Blue Moon Traders,7840.0
+SO-70206,Temple Town Household,5370.0
+SO-70207,Sri Lakshmi Household,2700.0
+SO-70208,Temple Town Appliances,40720.0
+SO-70209,Metro Traders,8200.0
+SO-70210,Temple Town Traders,35850.0
+SO-70211,Palani Electricals,61080.0
+SO-70212,Vivid Stores,22450.0
+SO-70213,Palani Stores,25080.0
+SO-70214,Royal Electricals,5950.0
+SO-70215,Anbu Appliances,6270.0
+SO-70216,Star Traders,13000.0
+SO-70217,Blue Moon Household,8950.0
+SO-70218,Metro Electricals,26850.0
+SO-70219,Nilgiri Household,5400.0
+SO-70220,Lakeview Electricals,5950.0
+SO-70221,Star Appliances,13000.0
+SO-70222,Orchid Appliances,4450.0
+SO-70223,Orchid Electricals,26000.0
+SO-70224,Blue Moon Electricals,23850.0
+SO-70225,Lakeview Electricals,7170.0
+SO-70226,Blue Moon Traders,4160.0
+SO-70227,Anbu Home Mart,20360.0
+SO-70228,Sri Lakshmi Appliances,15600.0
+SO-70229,Greenfield Electricals,6270.0
+SO-70230,Blue Moon Electricals,23850.0
+SO-70231,Sri Lakshmi Home Mart,8960.0
+SO-70232,Nilgiri Household,9520.0
+SO-70233,Coastal Traders,26940.0
+SO-70234,Coastal Appliances,14340.0
+SO-70235,Royal Stores,44900.0
+SO-70236,Nilgiri Traders,12300.0
+SO-70237,Harbour Home Mart,28350.0
+SO-70238,Greenfield Household,4900.0
+SO-70239,Nilgiri Traders,7840.0
+SO-70240,Blue Moon Home Mart,7160.0
+SO-70241,Blue Moon Appliances,76350.0
+SO-70242,Blue Moon Traders,14700.0
+SO-70243,Greenfield Stores,8960.0
+SO-70244,Garden City Home Mart,2460.0
+SO-70245,Pearl City Household,6720.0
+SO-70246,Sunrise Electricals,9540.0
+SO-70247,Orchid Household,10400.0
+SO-70248,Anbu Appliances,15120.0
+SO-70249,Anbu Appliances,19120.0
+SO-70250,Metro Home Mart,4920.0
+SO-70251,Sri Lakshmi Traders,3120.0
+SO-70252,Sri Lakshmi Home Mart,6560.0
+SO-70253,Star Appliances,3560.0
+SO-70254,Anbu Appliances,5880.0
+SO-70255,Star Traders,16800.0
+SO-70256,Lakeview Stores,4760.0
+SO-70257,Coastal Appliances,53880.0
+SO-70258,Palani Household,15270.0
+SO-70259,Lakeview Electricals,14320.0
+SO-70260,Harbour Household,7170.0
+SO-70261,Vivid Appliances,12540.0
+SO-70262,Nilgiri Appliances,4920.0
+SO-70263,Temple Town Traders,7800.0
+SO-70264,Bharani Traders,6270.0
+SO-70265,Coastal Electricals,20900.0
+SO-70266,Orchid Electricals,4450.0
+SO-70267,Lakeview Stores,6560.0
+SO-70268,Garden City Stores,8200.0
+SO-70269,Garden City Electricals,4480.0
+SO-70270,Orchid Appliances,6750.0
+SO-70271,Vivid Traders,16720.0
+SO-70272,Blue Moon Traders,6560.0
+SO-70273,Blue Moon Traders,28350.0
+SO-70274,Temple Town Traders,9520.0
+SO-70275,Palani Electricals,7950.0
+SO-70276,Greenfield Electricals,17850.0
+SO-70277,Coastal Appliances,35920.0
+SO-70278,Temple Town Home Mart,6270.0
+SO-70279,Hilltop Appliances,7160.0
+SO-70280,Bharani Appliances,3920.0
+SO-70281,Royal Appliances,8960.0
+SO-70282,Royal Traders,5400.0
+SO-70283,Anbu Household,1800.0
+SO-70284,Hilltop Stores,3560.0
+SO-70285,Sri Lakshmi Stores,10680.0
+SO-70286,Temple Town Household,6240.0
+SO-70287,Sri Lakshmi Electricals,22450.0
+SO-70288,Anbu Home Mart,4160.0
+SO-70289,Lakeview Home Mart,12480.0
+SO-70290,Orchid Electricals,30540.0
+SO-70291,Greenfield Electricals,20800.0
+SO-70292,Greenfield Electricals,39000.0
+SO-70293,Temple Town Electricals,4100.0
+SO-70294,Lakeview Stores,1350.0
+SO-70295,Blue Moon Stores,19120.0
+SO-70296,Sunrise Traders,15600.0
+SO-70297,Orchid Appliances,17940.0
+SO-70298,Royal Appliances,28680.0
+SO-70299,Lakeview Electricals,3120.0
+SO-70300,Blue Moon Electricals,3360.0
+SO-70301,Sunrise Home Mart,35850.0
+SO-70302,Coastal Stores,8950.0
+SO-70303,Royal Stores,7140.0
+SO-70304,Temple Town Traders,16800.0
+SO-70305,Temple Town Electricals,19080.0
+SO-70306,Temple Town Electricals,50900.0
+SO-70307,Orchid Traders,44850.0
+SO-70308,Anbu Appliances,11760.0
+SO-70309,Lakeview Household,20360.0
+SO-70310,Royal Appliances,23900.0
+SO-70311,Metro Traders,20360.0
+SO-70312,Sunrise Traders,3120.0
+SO-70313,Sunrise Household,4900.0
+SO-70314,Anbu Household,5200.0
+SO-70315,Harbour Home Mart,10740.0
+SO-70316,Temple Town Traders,7170.0
+SO-70317,Greenfield Traders,6560.0
+SO-70318,Pearl City Stores,11200.0
+SO-70319,Lakeview Stores,30540.0
+SO-70320,Harbour Electricals,3920.0
+SO-70321,Harbour Stores,14950.0
+SO-70322,Orchid Stores,3560.0
+SO-70323,Greenfield Stores,2460.0
+SO-70324,Sri Lakshmi Stores,6270.0
+SO-70325,Metro Traders,15600.0
+SO-70326,Nilgiri Household,16800.0
+SO-70327,Coastal Stores,67350.0
+SO-70328,Vivid Home Mart,26000.0
+SO-70329,Coastal Home Mart,17960.0
+SO-70330,Hilltop Household,8950.0
+SO-70331,Bharani Appliances,10680.0
+SO-70332,Star Home Mart,15900.0
+SO-70333,Palani Home Mart,11900.0
+SO-70334,Vivid Electricals,15120.0
+SO-70335,Palani Stores,6750.0
+SO-70336,Sunrise Household,4920.0
+SO-70337,Pearl City Traders,3560.0
+SO-70338,Anbu Home Mart,3600.0
+SO-70339,Garden City Stores,23920.0
+SO-70340,Palani Appliances,4500.0
+SO-70341,Metro Appliances,39000.0
+SO-70342,Star Traders,17940.0
+SO-70343,Royal Appliances,9560.0
+SO-70344,Star Stores,31200.0
+SO-70345,Coastal Stores,5600.0
+SO-70346,Temple Town Electricals,20360.0
+SO-70347,Temple Town Traders,28680.0
+SO-70348,Temple Town Traders,11900.0
+SO-70349,Palani Home Mart,4480.0
+SO-70350,Lakeview Electricals,31200.0
+SO-70351,Hilltop Home Mart,7950.0
+SO-70352,Palani Electricals,2670.0
+SO-70353,Sri Lakshmi Home Mart,5370.0
+SO-70354,Blue Moon Home Mart,7560.0
+SO-70355,Harbour Traders,39000.0
+SO-70356,Sunrise Household,2460.0
+SO-70357,Star Stores,2670.0
+SO-70358,Royal Home Mart,4920.0
+SO-70359,Pearl City Traders,13000.0
+SO-70360,Nilgiri Stores,3920.0
+SO-70361,Sunrise Electricals,15600.0
+SO-70362,Greenfield Household,5950.0
+SO-70363,Temple Town Appliances,4760.0
+SO-70364,Garden City Stores,7950.0
+SO-70365,Palani Home Mart,4500.0
+SO-70366,Royal Appliances,10680.0
+SO-70367,Harbour Household,23850.0
+SO-70368,Orchid Electricals,5200.0
+SO-70369,Metro Home Mart,5340.0
+SO-70370,Bharani Home Mart,9520.0
+SO-70371,Coastal Traders,8360.0
+SO-70372,Pearl City Traders,3570.0
+SO-70373,Lakeview Electricals,23900.0
+SO-70374,Star Traders,9800.0
+SO-70375,Harbour Electricals,11340.0
+SO-70376,Vivid Traders,11900.0
+SO-70377,Bharani Home Mart,6560.0
+SO-70378,Coastal Traders,10400.0
+SO-70379,Garden City Stores,19120.0
+SO-70380,Star Traders,1800.0
+SO-70381,Metro Stores,8960.0
+SO-70382,Hilltop Household,6750.0
+SO-70383,Temple Town Appliances,35880.0
+SO-70384,Palani Electricals,39000.0
+SO-70385,Nilgiri Traders,26940.0
+SO-70386,Garden City Home Mart,29900.0
+SO-70387,Harbour Home Mart,8320.0
+SO-70388,Sri Lakshmi Home Mart,5880.0
+SO-70389,Nilgiri Appliances,1800.0
+SO-70390,Pearl City Stores,2250.0
+SO-70391,Harbour Stores,67350.0
+SO-70392,Temple Town Appliances,16800.0
+SO-70393,Blue Moon Home Mart,35920.0
+SO-70394,Nilgiri Home Mart,9800.0
+SO-70395,Star Stores,8900.0
+SO-70396,Garden City Home Mart,3570.0
+SO-70397,Harbour Electricals,2700.0
+SO-70398,Pearl City Stores,3600.0
+SO-70399,Bharani Home Mart,8970.0
+SO-70400,Palani Appliances,4770.0
+SO-70401,Anbu Electricals,21480.0
+SO-70402,Pearl City Household,23920.0
+SO-70403,Blue Moon Traders,4480.0
+SO-70404,Blue Moon Electricals,25080.0
+SO-70405,Anbu Appliances,10400.0
+SO-70406,Star Stores,7560.0
+SO-70407,Palani Electricals,9800.0
+SO-70408,Greenfield Household,12300.0
+SO-70409,Star Traders,6720.0
+SO-70410,Anbu Appliances,17850.0
+SO-70411,Star Home Mart,16800.0
+SO-70412,Greenfield Electricals,8970.0
+SO-70413,Anbu Stores,3920.0
+SO-70414,Nilgiri Electricals,8950.0
+SO-70415,Nilgiri Household,9800.0
+SO-70416,Garden City Stores,40720.0
+SO-70417,Hilltop Home Mart,4770.0
+SO-70418,Lakeview Appliances,44850.0
+SO-70419,Sunrise Household,2940.0
+SO-70420,Sri Lakshmi Traders,3920.0
+SO-70421,Nilgiri Traders,1350.0
+SO-70422,Royal Appliances,8200.0
+SO-70423,Hilltop Appliances,19080.0
+SO-70424,Coastal Electricals,5950.0
+SO-70425,Garden City Home Mart,44850.0
+SO-70426,Blue Moon Traders,13470.0
+SO-70427,Royal Stores,76350.0
+SO-70428,Vivid Stores,19080.0
+SO-70429,Royal Appliances,11900.0
+SO-70430,Anbu Appliances,9840.0
+SO-70431,Vivid Appliances,67350.0
+SO-70432,Metro Home Mart,13440.0
+SO-70433,Pearl City Household,28350.0
+SO-70434,Blue Moon Appliances,4920.0
+SO-70435,Anbu Stores,14950.0
+SO-70436,Garden City Traders,53880.0
+SO-70437,Metro Traders,8960.0
+SO-70438,Pearl City Appliances,11200.0
+SO-70439,Harbour Traders,13350.0
+SO-70440,Orchid Home Mart,2460.0
+SO-70441,Anbu Appliances,4920.0
+SO-70442,Lakeview Traders,14280.0
+SO-70443,Garden City Traders,6240.0
+SO-70444,Sunrise Traders,8970.0
+SO-70445,Vivid Home Mart,4770.0
+SO-70446,Pearl City Home Mart,10450.0
+SO-70447,Anbu Appliances,5950.0
+SO-70448,Sri Lakshmi Household,17900.0
+SO-70449,Bharani Electricals,25080.0
+SO-70450,Harbour Household,12480.0
+SO-70451,Star Stores,25450.0
+SO-70452,Orchid Electricals,22680.0
+SO-70453,Palani Electricals,26940.0
+SO-70454,Coastal Electricals,7160.0
+SO-70455,Coastal Stores,31350.0
+SO-70456,Orchid Electricals,11760.0
+SO-70457,Coastal Household,12300.0
+SO-70458,Harbour Traders,3570.0
+SO-70459,Orchid Stores,5600.0
+SO-70460,Sunrise Traders,1800.0
+SO-70461,Hilltop Stores,21480.0
+SO-70462,Royal Traders,13440.0
+SO-70463,Nilgiri Household,31200.0
+SO-70464,Sunrise Household,15270.0
+SO-70465,Garden City Traders,2700.0
+SO-70466,Pearl City Stores,61080.0
+SO-70467,Sri Lakshmi Home Mart,6750.0
+SO-70468,Palani Household,28350.0
+SO-70469,Lakeview Household,11340.0
+SO-70470,Blue Moon Electricals,7160.0
+SO-70471,Garden City Stores,4770.0
+SO-70472,Temple Town Traders,12480.0
+SO-70473,Anbu Appliances,11760.0
+SO-70474,Pearl City Traders,12300.0
+SO-70475,Anbu Household,14700.0
+SO-70476,Star Appliances,8200.0
+SO-70477,Sri Lakshmi Electricals,1800.0
+SO-70478,Star Stores,53880.0
+SO-70479,Lakeview Stores,4770.0
+SO-70480,Temple Town Stores,8200.0
+SO-70481,Temple Town Electricals,25450.0
+SO-70482,Pearl City Appliances,3560.0
+SO-70483,Blue Moon Electricals,9540.0
+SO-70484,Harbour Home Mart,9520.0
+SO-70485,Sunrise Stores,3560.0
+SO-70486,Nilgiri Home Mart,9450.0
+SO-70487,Orchid Stores,19080.0
+SO-70488,Orchid Electricals,31350.0
+SO-70489,Bharani Stores,14340.0
+SO-70490,Anbu Appliances,19080.0
+SO-70491,Palani Traders,13000.0
+SO-70492,Hilltop Appliances,9540.0
+SO-70493,Pearl City Appliances,11340.0
+SO-70494,Lakeview Appliances,5600.0
+SO-70495,Pearl City Appliances,16720.0
+SO-70496,Bharani Electricals,6720.0
+SO-70497,Pearl City Traders,31350.0
+SO-70498,Star Traders,7140.0
+SO-70499,Bharani Electricals,5370.0
+SO-70500,Sri Lakshmi Household,15120.0
+SO-70501,Sri Lakshmi Stores,12720.0
+SO-70502,Greenfield Home Mart,7840.0
+SO-70503,Star Traders,11200.0
+SO-70504,Sunrise Household,1800.0
+SO-70505,Anbu Home Mart,7840.0
+SO-70506,Lakeview Traders,3120.0
+SO-70507,Sri Lakshmi Traders,10450.0
+SO-70508,Harbour Household,4160.0
+SO-70509,Hilltop Stores,26000.0
+SO-70510,Nilgiri Home Mart,8960.0
+SO-70511,Vivid Household,1800.0
+SO-70512,Lakeview Appliances,19120.0
+SO-70513,Metro Appliances,13470.0
+SO-70514,Harbour Traders,9560.0
+SO-70515,Palani Home Mart,10400.0
+SO-70516,Royal Electricals,10740.0
+SO-70517,Nilgiri Appliances,3360.0
+SO-70518,Palani Stores,7950.0
+SO-70519,Vivid Traders,31350.0
+SO-70520,Metro Appliances,7120.0
+SO-70521,Orchid Electricals,20360.0
+SO-70522,Pearl City Household,7170.0
+SO-70523,Star Appliances,29900.0
+SO-70524,Anbu Appliances,4450.0
+SO-70525,Vivid Traders,13350.0
+SO-70526,Vivid Traders,3920.0
+SO-70527,Pearl City Household,26000.0
+SO-70528,Palani Stores,44900.0
+SO-70529,Sri Lakshmi Home Mart,18900.0
+SO-70530,Star Stores,15600.0
+SO-70531,Nilgiri Home Mart,8320.0
+SO-70532,Palani Electricals,5600.0
+SO-70533,Anbu Traders,2700.0
+SO-70534,Metro Traders,4920.0
+SO-70535,Harbour Electricals,17940.0
+SO-70536,Palani Traders,19080.0
+SO-70537,Metro Electricals,17900.0
+SO-70538,Anbu Household,15600.0
+SO-70539,Coastal Electricals,44850.0
+SO-70540,Temple Town Electricals,16800.0
+SO-70541,Pearl City Stores,2700.0
+SO-70542,Blue Moon Electricals,19080.0
+SO-70543,Harbour Electricals,10740.0
+SO-70544,Harbour Electricals,4760.0
+SO-70545,Hilltop Household,6560.0
+SO-70546,Metro Stores,7140.0
+SO-70547,Coastal Electricals,9560.0
+SO-70548,Pearl City Traders,7840.0
+SO-70549,Sunrise Traders,4900.0
+SO-70550,Royal Appliances,5400.0
+SO-70551,Sri Lakshmi Traders,20900.0
+SO-70552,Royal Appliances,20360.0
+SO-70553,Anbu Traders,19120.0
+SO-70554,Lakeview Traders,7140.0
+SO-70555,Nilgiri Traders,14280.0
+SO-70556,Temple Town Appliances,10680.0
+SO-70557,Bharani Appliances,14280.0
+SO-70558,Star Stores,3560.0
+SO-70559,Vivid Electricals,10450.0
+SO-70560,Star Stores,25450.0
+SO-70561,Orchid Appliances,3120.0
+SO-70562,Garden City Home Mart,2460.0
+SO-70563,Pearl City Traders,17940.0
+SO-70564,Coastal Household,8950.0
+SO-70565,Garden City Appliances,8320.0
+SO-70566,Vivid Traders,17960.0
+SO-70567,Royal Home Mart,10400.0
+SO-70568,Sunrise Home Mart,13440.0
+SO-70569,Pearl City Traders,35850.0
+SO-70570,Vivid Stores,4770.0
+SO-70571,Orchid Household,8900.0
+SO-70572,Sunrise Household,9520.0
+SO-70573,Anbu Traders,8200.0
+SO-70574,Anbu Home Mart,31350.0
+SO-70575,Royal Household,4920.0
+SO-70576,Orchid Electricals,11760.0
+SO-70577,Anbu Household,7160.0
+SO-70578,Coastal Electricals,12480.0
+SO-70579,Sri Lakshmi Home Mart,40720.0
+SO-70580,Hilltop Appliances,9520.0
+SO-70581,Temple Town Electricals,17850.0
+SO-70582,Star Home Mart,8970.0
+SO-70583,Pearl City Home Mart,22450.0
+SO-70584,Star Traders,13440.0
+SO-70585,Sri Lakshmi Traders,8320.0
+SO-70586,Palani Appliances,4770.0
+SO-70587,Orchid Stores,3360.0
+SO-70588,Pearl City Household,15120.0
+SO-70589,Palani Household,5670.0
+SO-70590,Palani Stores,23920.0
+SO-70591,Bharani Traders,4500.0
+SO-70592,Anbu Household,21480.0
+SO-70593,Royal Stores,17900.0
+SO-70594,Pearl City Stores,11340.0
+SO-70595,Harbour Traders,17900.0
+SO-70596,Vivid Household,6360.0
+SO-70597,Greenfield Stores,8360.0
+SO-70598,Garden City Household,7560.0
+SO-70599,Harbour Appliances,10400.0
+SO-70600,Royal Traders,7170.0
+SO-70601,Garden City Household,23850.0
+SO-70602,Vivid Household,39000.0
+SO-70603,Orchid Electricals,11900.0
+SO-70604,Blue Moon Electricals,31350.0
+SO-70605,Sri Lakshmi Traders,9560.0
+SO-70606,Greenfield Electricals,14700.0
+SO-70607,Vivid Electricals,17900.0
+SO-70608,Star Home Mart,26850.0
+SO-70609,Greenfield Traders,17850.0
+SO-70610,Orchid Home Mart,2250.0
+SO-70611,Blue Moon Electricals,5670.0
+SO-70612,Anbu Home Mart,5880.0
+SO-70613,Orchid Stores,7120.0
+SO-70614,Vivid Electricals,15900.0
+SO-70615,Palani Appliances,2250.0
+SO-70616,Lakeview Electricals,5600.0
+SO-70617,Anbu Traders,17940.0
+SO-70618,Orchid Traders,2460.0
+SO-70619,Temple Town Electricals,11760.0
+SO-70620,Anbu Appliances,31350.0
+SO-70621,Vivid Appliances,13000.0
+SO-70622,Sunrise Traders,2670.0
+SO-70623,Harbour Electricals,8320.0
+SO-70624,Anbu Household,44850.0
+SO-70625,Sri Lakshmi Household,22680.0
+SO-70626,Orchid Home Mart,44900.0
+SO-70627,Anbu Household,10680.0
+SO-70628,Star Stores,50900.0
+SO-70629,Orchid Electricals,14320.0
+SO-70630,Sri Lakshmi Stores,26850.0
+SO-70631,Palani Electricals,12720.0
+SO-70632,Temple Town Appliances,15120.0
+SO-70633,Sunrise Home Mart,20800.0
+SO-70634,Sunrise Electricals,23920.0
+SO-70635,Royal Home Mart,8200.0
+SO-70636,Orchid Traders,17940.0
+SO-70637,Palani Electricals,9450.0
+SO-70638,Nilgiri Stores,15270.0
+SO-70639,Temple Town Traders,4770.0
+SO-70640,Vivid Household,22450.0
+SO-70641,Garden City Stores,3600.0
+SO-70642,Sri Lakshmi Home Mart,14320.0
+SO-70643,Lakeview Household,2940.0
+SO-70644,Vivid Traders,4920.0
+SO-70645,Garden City Household,5880.0
+SO-70646,Nilgiri Appliances,10400.0
+SO-70647,Pearl City Household,2940.0
+SO-70648,Royal Electricals,13000.0
+SO-70649,Palani Traders,5400.0
+SO-70650,Nilgiri Household,14340.0
+SO-70651,Orchid Electricals,4770.0
+SO-70652,Palani Home Mart,9450.0
+SO-70653,Bharani Appliances,12720.0
+SO-70654,Pearl City Household,19120.0
+SO-70655,Metro Household,25450.0
+SO-70656,Nilgiri Home Mart,2940.0
+SO-70657,Lakeview Stores,5340.0
+SO-70658,Sri Lakshmi Home Mart,3120.0
+SO-70659,Temple Town Appliances,16720.0
+SO-70660,Star Traders,7950.0
+SO-70661,Anbu Household,4760.0
+SO-70662,Temple Town Traders,35920.0
+SO-70663,Sri Lakshmi Electricals,8970.0
+SO-70664,Royal Stores,8970.0
+SO-70665,Orchid Appliances,6270.0
+SO-70666,Greenfield Household,35850.0
+SO-70667,Bharani Home Mart,26850.0
+SO-70668,Blue Moon Electricals,9840.0
+SO-70669,Orchid Electricals,17900.0
+SO-70670,Sri Lakshmi Electricals,26850.0
+SO-70671,Vivid Traders,14950.0
+SO-70672,Bharani Appliances,28680.0
+SO-70673,Hilltop Household,19080.0
+SO-70674,Palani Appliances,10400.0
+SO-70675,Palani Home Mart,4480.0
+SO-70676,Anbu Electricals,19120.0
+SO-70677,Anbu Home Mart,31350.0
+SO-70678,Harbour Household,11950.0
+SO-70679,Temple Town Traders,3360.0
+SO-70680,Nilgiri Appliances,4900.0
+SO-70681,Star Stores,39000.0
+SO-70682,Lakeview Stores,11950.0
+SO-70683,Lakeview Appliances,4920.0
+SO-70684,Hilltop Appliances,3280.0
+SO-70685,Hilltop Appliances,11200.0
+SO-70686,Vivid Stores,10740.0
+SO-70687,Star Home Mart,26850.0
+SO-70688,Orchid Electricals,3360.0
+SO-70689,Sunrise Household,26940.0
+SO-70690,Bharani Stores,25450.0
+SO-70691,Lakeview Appliances,50900.0
+SO-70692,Orchid Traders,13440.0
+SO-70693,Royal Appliances,44850.0
+SO-70694,Orchid Electricals,6270.0
+SO-70695,Harbour Traders,5400.0
+SO-70696,Anbu Home Mart,25450.0
+SO-70697,Sunrise Household,14280.0
+SO-70698,Orchid Appliances,26850.0
+SO-70699,Star Traders,35880.0
+SO-70700,Anbu Stores,15900.0
+SO-70701,Temple Town Appliances,39000.0
+SO-70702,Harbour Traders,5600.0
+SO-70703,Nilgiri Traders,4770.0
+SO-70704,Bharani Appliances,9520.0
+SO-70705,Blue Moon Home Mart,4100.0
+SO-70706,Star Household,67350.0
+SO-70707,Metro Home Mart,19120.0
+SO-70708,Blue Moon Electricals,6560.0
+SO-70709,Greenfield Home Mart,6560.0
+SO-70710,Temple Town Stores,11950.0
+SO-70711,Garden City Stores,16720.0
+SO-70712,Temple Town Electricals,44900.0
+SO-70713,Lakeview Stores,5950.0
+SO-70714,Palani Household,76350.0
+SO-70715,Greenfield Electricals,29900.0
+SO-70716,Palani Appliances,35850.0
+SO-70717,Hilltop Electricals,8360.0
+SO-70718,Sri Lakshmi Electricals,3120.0
+SO-70719,Star Traders,8900.0
+SO-70720,Star Stores,26850.0
+SO-70721,Harbour Traders,11340.0
+SO-70722,Harbour Electricals,39000.0
+SO-70723,Harbour Appliances,13470.0
+SO-70724,Palani Electricals,2700.0
+SO-70725,Hilltop Household,10740.0
+SO-70726,Sunrise Traders,8970.0
+SO-70727,Orchid Stores,7560.0
+SO-70728,Temple Town Appliances,7140.0
+SO-70729,Hilltop Electricals,3280.0
+SO-70730,Temple Town Electricals,61080.0
+SO-70731,Lakeview Stores,7560.0
+SO-70732,Greenfield Household,4100.0
+SO-70733,Nilgiri Home Mart,11960.0
+SO-70734,Lakeview Household,5950.0
+SO-70735,Harbour Electricals,6720.0
+SO-70736,Vivid Home Mart,15270.0
+SO-70737,Temple Town Electricals,20900.0
+SO-70738,Pearl City Traders,4900.0
+SO-70739,Lakeview Stores,15600.0
+SO-70740,Garden City Electricals,12300.0
+SO-70741,Garden City Home Mart,3570.0
+SO-70742,Harbour Electricals,9560.0
+SO-70743,Sri Lakshmi Stores,14320.0
+SO-70744,Anbu Household,28350.0
+SO-70745,Metro Stores,14280.0
+SO-70746,Blue Moon Electricals,17900.0
+SO-70747,Temple Town Appliances,4500.0
+SO-70748,Metro Home Mart,25080.0
+SO-70749,Temple Town Appliances,76350.0
+SO-70750,Palani Household,5670.0
+SO-70751,Orchid Electricals,4160.0
+SO-70752,Temple Town Traders,2700.0
+SO-70753,Nilgiri Traders,12540.0
+SO-70754,Pearl City Traders,13000.0
+SO-70755,Lakeview Household,7840.0
+SO-70756,Metro Stores,3560.0
+SO-70757,Metro Traders,44900.0
+SO-70758,Temple Town Electricals,7120.0
+SO-70759,Bharani Appliances,7840.0
+SO-70760,Anbu Household,44900.0
+SO-70761,Vivid Traders,15600.0
+SO-70762,Harbour Electricals,11900.0
+SO-70763,Vivid Home Mart,44850.0
+SO-70764,Vivid Traders,15900.0
+SO-70765,Temple Town Household,10400.0
+SO-70766,Vivid Home Mart,2250.0
+SO-70767,Garden City Home Mart,28350.0
+SO-70768,Palani Electricals,28350.0
+SO-70769,Star Home Mart,6720.0
+SO-70770,Coastal Electricals,20800.0
+SO-70771,Greenfield Home Mart,4450.0
+SO-70772,Hilltop Household,6270.0
+SO-70773,Sunrise Appliances,5400.0
+SO-70774,Nilgiri Home Mart,3280.0
+SO-70775,Anbu Home Mart,26940.0
+SO-70776,Anbu Appliances,12540.0
+SO-70777,Palani Stores,17850.0
+SO-70778,Palani Traders,29900.0
+SO-70779,Sri Lakshmi Electricals,9560.0
+SO-70780,Sunrise Household,4900.0
+SO-70781,Vivid Stores,17940.0
+SO-70782,Garden City Household,15120.0
+SO-70783,Coastal Electricals,22450.0
+SO-70784,Sri Lakshmi Home Mart,15600.0
+SO-70785,Garden City Home Mart,4450.0
+SO-70786,Palani Home Mart,18900.0
+SO-70787,Star Home Mart,17850.0
+SO-70788,Sri Lakshmi Traders,28680.0
+SO-70789,Palani Electricals,22680.0
+SO-70790,Anbu Appliances,7170.0
+SO-70791,Lakeview Traders,23850.0
+SO-70792,Sri Lakshmi Electricals,11200.0
+SO-70793,Coastal Electricals,11950.0
+SO-70794,Garden City Household,6750.0
+SO-70795,Lakeview Appliances,10450.0
+SO-70796,Garden City Stores,2700.0
+SO-70797,Hilltop Household,10680.0
+SO-70798,Garden City Appliances,11900.0
+SO-70799,Temple Town Stores,6750.0
+SO-70800,Orchid Electricals,6360.0
+SO-70801,Palani Appliances,35920.0
+SO-70802,Greenfield Household,10450.0
+SO-70803,Coastal Household,8970.0
+SO-70804,Star Traders,35920.0
+SO-70805,Lakeview Stores,6240.0
+SO-70806,Sri Lakshmi Home Mart,3280.0
+SO-70807,Palani Household,25450.0
+SO-70808,Lakeview Appliances,10400.0
+SO-70809,Orchid Stores,3600.0
+SO-70810,Sri Lakshmi Household,6750.0
+SO-70811,Sunrise Traders,14280.0
+SO-70812,Lakeview Stores,22450.0
+SO-70813,Hilltop Appliances,12720.0
+SO-70814,Metro Traders,10740.0
+SO-70815,Nilgiri Home Mart,31350.0
+SO-70816,Sri Lakshmi Traders,2250.0
+SO-70817,Metro Household,39000.0
+SO-70818,Vivid Household,15600.0
+SO-70819,Garden City Appliances,9840.0
+SO-70820,Vivid Household,1350.0
+SO-70821,Harbour Stores,12300.0
+SO-70822,Orchid Appliances,50900.0
+SO-70823,Sunrise Household,15600.0
+SO-70824,Royal Traders,14340.0
+SO-70825,Hilltop Appliances,30540.0
+SO-70826,Pearl City Household,3920.0
+SO-70827,Metro Traders,8360.0
+SO-70828,Greenfield Household,22450.0
+SO-70829,Star Home Mart,76350.0
+SO-70830,Royal Stores,26940.0
+SO-70831,Sri Lakshmi Electricals,7840.0
+SO-70832,Lakeview Electricals,8200.0
+SO-70833,Hilltop Home Mart,40720.0
+SO-70834,Palani Stores,50900.0
+SO-70835,Nilgiri Traders,4900.0
+SO-70836,Hilltop Traders,7560.0
+SO-70837,Anbu Appliances,22450.0
+SO-70838,Temple Town Electricals,2250.0
+SO-70839,Nilgiri Traders,17850.0
+SO-70840,Nilgiri Electricals,9840.0
+SO-70841,Metro Traders,25080.0
+SO-70842,Harbour Stores,7160.0
+SO-70843,Harbour Electricals,39000.0
+SO-70844,Garden City Appliances,5340.0
+SO-70845,Harbour Traders,6360.0
+SO-70846,Palani Appliances,1800.0
+SO-70847,Lakeview Traders,9520.0
+SO-70848,Metro Traders,13350.0
+SO-70849,Blue Moon Appliances,35850.0
+SO-70850,Garden City Stores,8950.0
+SO-70851,Sunrise Home Mart,44900.0
+SO-70852,Nilgiri Electricals,1800.0
+SO-70853,Temple Town Electricals,44850.0
+SO-70854,Nilgiri Traders,76350.0
+SO-70855,Pearl City Stores,6720.0
+SO-70856,Coastal Stores,17960.0
+SO-70857,Royal Appliances,5950.0
+SO-70858,Star Home Mart,7120.0
+SO-70859,Temple Town Household,19120.0
+SO-70860,Royal Stores,4100.0
+SO-70861,Orchid Appliances,5880.0
+SO-70862,Garden City Home Mart,11900.0
+SO-70863,Pearl City Traders,8960.0
+SO-70864,Orchid Electricals,6360.0
+SO-70865,Temple Town Electricals,25450.0
+SO-70866,Star Stores,53880.0
+SO-70867,Nilgiri Traders,6360.0
+SO-70868,Hilltop Appliances,5400.0
+SO-70869,Coastal Stores,9540.0
+SO-70870,Temple Town Appliances,9520.0
+SO-70871,Palani Home Mart,15600.0
+SO-70872,Sri Lakshmi Appliances,3570.0
+SO-70873,Sri Lakshmi Stores,6750.0
+SO-70874,Temple Town Traders,6750.0
+SO-70875,Royal Home Mart,40720.0
+SO-70876,Lakeview Stores,16720.0
+SO-70877,Blue Moon Traders,9560.0
+SO-70878,Metro Electricals,26000.0
+SO-70879,Hilltop Home Mart,17940.0
+SO-70880,Vivid Traders,9450.0
+SO-70881,Vivid Household,26000.0
+SO-70882,Sunrise Home Mart,21480.0
+SO-70883,Royal Appliances,6560.0
+SO-70884,Coastal Electricals,6270.0
+SO-70885,Sunrise Traders,20800.0
+SO-70886,Palani Stores,26000.0
+SO-70887,Sri Lakshmi Home Mart,11900.0
+SO-70888,Blue Moon Home Mart,12480.0
+SO-70889,Star Traders,7800.0
+SO-70890,Metro Stores,7950.0
+SO-70891,Royal Home Mart,5880.0
+SO-70892,Bharani Home Mart,22450.0
+SO-70893,Sunrise Household,4500.0
+SO-70894,Hilltop Appliances,25080.0
+SO-70895,Sri Lakshmi Appliances,14320.0
+SO-70896,Orchid Electricals,40720.0
+SO-70897,Metro Household,1800.0
+SO-70898,Metro Stores,19120.0
+SO-70899,Orchid Stores,7120.0
+SO-70900,Royal Household,16720.0
+SO-70901,Hilltop Household,6240.0
+SO-70902,Lakeview Household,9540.0
+SO-70903,Orchid Household,11340.0
+SO-70904,Sri Lakshmi Electricals,11760.0
+SO-70905,Harbour Traders,14700.0
+SO-70906,Sunrise Household,11950.0
+SO-70907,Royal Appliances,4100.0
+SO-70908,Anbu Electricals,9450.0
+SO-70909,Sunrise Stores,6560.0
+SO-70910,Anbu Electricals,20800.0
+SO-70911,Temple Town Electricals,20360.0
+SO-70912,Royal Home Mart,3280.0
+SO-70913,Metro Stores,13350.0
+SO-70914,Royal Appliances,67350.0
+SO-70915,Harbour Home Mart,2250.0
+SO-70916,Bharani Electricals,3570.0
+SO-70917,Harbour Stores,26850.0
+SO-70918,Bharani Stores,3120.0
+SO-70919,Palani Electricals,61080.0
+SO-70920,Lakeview Electricals,3560.0
+SO-70921,Garden City Stores,20900.0
+SO-70922,Star Stores,7950.0
+SO-70923,Star Stores,4500.0
+SO-70924,Orchid Traders,15900.0
+SO-70925,Palani Electricals,20800.0
+SO-70926,Royal Appliances,17940.0
+SO-70927,Garden City Stores,4770.0
+SO-70928,Nilgiri Appliances,10400.0
+SO-70929,Metro Household,17940.0
+SO-70930,Harbour Appliances,5880.0
+SO-70931,Garden City Home Mart,17900.0
+SO-70932,Lakeview Electricals,9560.0
+SO-70933,Star Home Mart,14320.0
+SO-70934,Royal Home Mart,5340.0
+SO-70935,Bharani Appliances,11960.0
+SO-70936,Garden City Traders,4770.0
+SO-70937,Garden City Electricals,8360.0
+SO-70938,Palani Electricals,6720.0
+SO-70939,Metro Stores,11760.0
+SO-70940,Royal Stores,18900.0
+SO-70941,Pearl City Traders,5370.0
+SO-70942,Garden City Household,35920.0
+SO-70943,Temple Town Electricals,5340.0
+SO-70944,Vivid Appliances,11340.0
+SO-70945,Sunrise Home Mart,16800.0
+SO-70946,Orchid Household,2460.0
+SO-70947,Harbour Traders,7120.0
+SO-70948,Hilltop Household,19080.0
+SO-70949,Coastal Electricals,17960.0
+SO-70950,Nilgiri Appliances,26000.0
+SO-70951,Blue Moon Electricals,35880.0
+SO-70952,Coastal Electricals,28680.0
+SO-70953,Blue Moon Appliances,8320.0
+SO-70954,Royal Electricals,35880.0
+SO-70955,Vivid Appliances,5880.0
+SO-70956,Pearl City Traders,12540.0
+SO-70957,Hilltop Traders,8200.0
+SO-70958,Metro Traders,4450.0
+SO-70959,Sunrise Stores,3920.0
+SO-70960,Lakeview Appliances,4450.0
+SO-70961,Lakeview Home Mart,15270.0
+SO-70962,Sri Lakshmi Stores,7800.0
+SO-70963,Palani Electricals,16800.0
+SO-70964,Lakeview Stores,6560.0
+SO-70965,Nilgiri Appliances,2940.0
+SO-70966,Temple Town Appliances,10400.0
+SO-70967,Vivid Household,20900.0
+SO-70968,Star Traders,7160.0
+SO-70969,Hilltop Stores,9840.0
+SO-70970,Star Electricals,4920.0
+SO-70971,Blue Moon Traders,2700.0
+SO-70972,Blue Moon Appliances,10400.0
+SO-70973,Royal Appliances,5880.0
+SO-70974,Harbour Electricals,7840.0
+SO-70975,Anbu Appliances,31200.0
+SO-70976,Palani Electricals,17960.0
+SO-70977,Orchid Appliances,7140.0
+SO-70978,Sunrise Household,12480.0
+SO-70979,Coastal Traders,10400.0
+SO-70980,Sri Lakshmi Traders,35850.0
+SO-70981,Vivid Traders,4480.0
+SO-70982,Nilgiri Home Mart,8970.0
+SO-70983,Lakeview Stores,53880.0
+SO-70984,Star Home Mart,4450.0
+SO-70985,Palani Appliances,2670.0
+SO-70986,Sri Lakshmi Home Mart,30540.0
+SO-70987,Sri Lakshmi Household,30540.0
+SO-70988,Garden City Stores,31200.0
+SO-70989,Nilgiri Stores,5670.0
+SO-70990,Harbour Traders,44900.0
+SO-70991,Star Household,16800.0
+SO-70992,Pearl City Traders,5340.0
+SO-70993,Sunrise Electricals,9520.0
+SO-70994,Sunrise Household,11960.0
+SO-70995,Blue Moon Electricals,6750.0
+SO-70996,Temple Town Electricals,5200.0
+SO-70997,Garden City Home Mart,17850.0
+SO-70998,Star Home Mart,3920.0
+SO-70999,Star Home Mart,10740.0
+SO-71000,Star Home Mart,20900.0
+SO-71001,Temple Town Electricals,53880.0
+SO-71002,Royal Stores,13440.0
+SO-71003,Bharani Electricals,8360.0
+SO-71004,Pearl City Stores,4770.0
+SO-71005,Hilltop Household,9840.0
+SO-71006,Star Appliances,17850.0
+SO-71007,Blue Moon Appliances,9560.0
+SO-71008,Royal Stores,23850.0
+SO-71009,Vivid Traders,13000.0
+SO-71010,Anbu Appliances,15600.0
+SO-71011,Blue Moon Household,7140.0
+SO-71012,Palani Traders,8950.0
+SO-71013,Palani Household,12720.0
+SO-71014,Garden City Stores,10740.0
+SO-71015,Palani Home Mart,11340.0
+SO-71016,Garden City Household,15120.0
+SO-71017,Blue Moon Appliances,11950.0
+SO-71018,Pearl City Home Mart,22450.0
+SO-71019,Metro Home Mart,19120.0
+SO-71020,Sri Lakshmi Home Mart,21480.0
+SO-71021,Metro Traders,9450.0
+SO-71022,Royal Home Mart,5600.0
+SO-71023,Blue Moon Electricals,35880.0
+SO-71024,Pearl City Stores,15600.0
+SO-71025,Pearl City Stores,31350.0
+SO-71026,Hilltop Household,44850.0
+SO-71027,Sunrise Stores,44900.0
+SO-71028,Lakeview Household,7950.0
+SO-71029,Blue Moon Traders,1800.0
+SO-71030,Temple Town Home Mart,12720.0
+SO-71031,Orchid Household,31350.0
+SO-71032,Blue Moon Electricals,5200.0
+SO-71033,Garden City Electricals,1800.0
+SO-71034,Palani Stores,29900.0
+SO-71035,Metro Home Mart,12480.0
+SO-71036,Metro Traders,10400.0
+SO-71037,Bharani Electricals,39000.0
+SO-71038,Temple Town Traders,8970.0
+SO-71039,Blue Moon Household,4160.0
+SO-71040,Hilltop Electricals,13470.0
+SO-71041,Orchid Appliances,4900.0
+SO-71042,Temple Town Electricals,5370.0
+SO-71043,Metro Appliances,5340.0
+SO-71044,Greenfield Household,7800.0
+SO-71045,Sunrise Traders,4100.0
+SO-71046,Vivid Traders,29900.0
+SO-71047,Nilgiri Appliances,10740.0
+SO-71048,Royal Stores,3600.0
+SO-71049,Bharani Traders,35850.0
+SO-71050,Palani Traders,10680.0
+SO-71051,Lakeview Appliances,15900.0
+SO-71052,Harbour Electricals,23850.0
+SO-71053,Harbour Traders,11760.0
+SO-71054,Anbu Traders,9520.0
+SO-71055,Harbour Stores,4100.0
+SO-71056,Pearl City Appliances,11900.0
+SO-71057,Royal Electricals,4760.0
+SO-71058,Star Household,5400.0
+SO-71059,Hilltop Household,11760.0
+SO-71060,Star Home Mart,15270.0
+SO-71061,Greenfield Home Mart,6560.0
+SO-71062,Bharani Stores,14340.0
+SO-71063,Royal Stores,7120.0
+SO-71064,Hilltop Stores,35880.0
+SO-71065,Greenfield Traders,12300.0
+SO-71066,Pearl City Traders,3600.0
+SO-71067,Orchid Electricals,5340.0
+SO-71068,Royal Stores,3120.0
+SO-71069,Palani Electricals,17940.0
+SO-71070,Hilltop Home Mart,17850.0
+SO-71071,Sunrise Electricals,15900.0
+SO-71072,Star Home Mart,30540.0
+SO-71073,Sunrise Traders,26940.0
+SO-71074,Sunrise Appliances,7950.0
+SO-71075,Anbu Appliances,7140.0
+SO-71076,Star Electricals,5340.0
+SO-71077,Sunrise Electricals,5340.0
+SO-71078,Vivid Appliances,67350.0
+SO-71079,Pearl City Household,2250.0
+SO-71080,Garden City Home Mart,4920.0
+SO-71081,Star Traders,11950.0
+SO-71082,Star Household,6360.0
+SO-71083,Star Stores,5600.0
+SO-71084,Pearl City Traders,3360.0
+SO-71085,Greenfield Household,76350.0
+SO-71086,Orchid Stores,15270.0
+SO-71087,Sunrise Traders,76350.0
+SO-71088,Hilltop Traders,26000.0
+SO-71089,Garden City Stores,5200.0
+SO-71090,Sunrise Traders,4100.0
+SO-71091,Star Household,22680.0
+SO-71092,Orchid Stores,3600.0
+SO-71093,Lakeview Stores,25080.0
+SO-71094,Harbour Electricals,15120.0
+SO-71095,Palani Household,17960.0
+SO-71096,Anbu Appliances,5950.0
+SO-71097,Star Traders,20360.0
+SO-71098,Pearl City Stores,10400.0
+SO-71099,Vivid Traders,8320.0
+SO-71100,Hilltop Stores,53880.0
+SO-71101,Greenfield Electricals,5400.0
+SO-71102,Anbu Household,35850.0
+SO-71103,Pearl City Electricals,39000.0
+SO-71104,Anbu Electricals,4920.0
+SO-71105,Palani Household,18900.0
+SO-71106,Anbu Electricals,1800.0
+SO-71107,Lakeview Electricals,14950.0
+SO-71108,Sunrise Appliances,3120.0
+SO-71109,Sri Lakshmi Appliances,6720.0
+SO-71110,Royal Stores,31200.0
+SO-71111,Star Traders,3120.0
+SO-71112,Royal Home Mart,3560.0
+SO-71113,Blue Moon Electricals,17850.0
+SO-71114,Metro Household,14320.0
+SO-71115,Harbour Electricals,8320.0
+SO-71116,Nilgiri Appliances,22680.0
+SO-71117,Royal Household,22680.0
+SO-71118,Palani Home Mart,4480.0
+SO-71119,Sunrise Home Mart,8960.0
+SO-71120,Bharani Stores,29900.0
+SO-71121,Sunrise Traders,14340.0
+SO-71122,Nilgiri Home Mart,15120.0
+SO-71123,Sri Lakshmi Home Mart,35920.0
+SO-71124,Coastal Home Mart,3600.0
+SO-71125,Sunrise Stores,44900.0
+SO-71126,Metro Home Mart,23900.0
+SO-71127,Metro Electricals,4100.0
+SO-71128,Sri Lakshmi Traders,14950.0
+SO-71129,Hilltop Appliances,13350.0
+SO-71130,Garden City Appliances,11950.0
+SO-71131,Lakeview Appliances,3600.0
+SO-71132,Vivid Appliances,20360.0
+SO-71133,Temple Town Electricals,15900.0
+SO-71134,Bharani Stores,17850.0
+SO-71135,Orchid Stores,7160.0
+SO-71136,Blue Moon Traders,2250.0
+SO-71137,Pearl City Traders,7120.0
+SO-71138,Bharani Appliances,4100.0
+SO-71139,Vivid Appliances,4160.0
+SO-71140,Harbour Stores,14700.0
+SO-71141,Metro Household,30540.0
+SO-71142,Hilltop Stores,67350.0
+SO-71143,Sunrise Household,2460.0
+SO-71144,Harbour Traders,9450.0
+SO-71145,Nilgiri Appliances,12720.0
+SO-71146,Pearl City Stores,39000.0
+SO-71147,Sri Lakshmi Household,14320.0
+SO-71148,Coastal Stores,11760.0
+SO-71149,Anbu Appliances,26000.0
+SO-71150,Bharani Electricals,7800.0
+SO-71151,Orchid Appliances,6750.0
+SO-71152,Sri Lakshmi Traders,6360.0
+SO-71153,Coastal Electricals,1350.0
+SO-71154,Hilltop Electricals,6270.0
+SO-71155,Greenfield Electricals,8200.0
+SO-71156,Vivid Electricals,3920.0
+SO-71157,Palani Household,16800.0
+SO-71158,Bharani Traders,13000.0
+SO-71159,Lakeview Appliances,17900.0
+SO-71160,Pearl City Home Mart,9540.0
+SO-71161,Nilgiri Electricals,39000.0
+SO-71162,Garden City Home Mart,23850.0
+SO-71163,Nilgiri Household,4900.0
+SO-71164,Palani Home Mart,13000.0
+SO-71165,Harbour Home Mart,8950.0
+SO-71166,Hilltop Traders,28680.0
+SO-71167,Coastal Traders,61080.0
+SO-71168,Lakeview Household,44850.0
+SO-71169,Lakeview Appliances,39000.0
+SO-71170,Royal Stores,11900.0
+SO-71171,Harbour Traders,25080.0
+SO-71172,Lakeview Electricals,13350.0
+SO-71173,Star Traders,15600.0
+SO-71174,Orchid Traders,11760.0
+SO-71175,Orchid Traders,5200.0
+SO-71176,Sri Lakshmi Home Mart,9540.0
+SO-71177,Harbour Stores,5880.0
+SO-71178,Palani Household,8950.0
+SO-71179,Temple Town Appliances,6560.0
+SO-71180,Metro Traders,2460.0
+SO-71181,Garden City Home Mart,19120.0
+SO-71182,Royal Home Mart,11960.0
+SO-71183,Palani Stores,5880.0
+SO-71184,Hilltop Appliances,50900.0
+SO-71185,Anbu Household,11200.0
+SO-71186,Palani Household,3360.0
+SO-71187,Coastal Stores,17850.0
+SO-71188,Palani Home Mart,1800.0
+SO-71189,Sunrise Home Mart,10400.0
+SO-71190,Harbour Appliances,26000.0
+SO-71191,Bharani Traders,15600.0
+SO-71192,Sunrise Household,14320.0
+SO-71193,Star Traders,6750.0
+SO-71194,Garden City Traders,19120.0
+SO-71195,Hilltop Stores,7560.0
+SO-71196,Garden City Electricals,3360.0
+SO-71197,Temple Town Appliances,4500.0
+SO-71198,Lakeview Electricals,1800.0
+SO-71199,Sri Lakshmi Home Mart,12540.0
+SO-71200,Garden City Home Mart,8360.0
+SO-71201,Orchid Traders,1350.0
+SO-71202,Temple Town Traders,14280.0
+SO-71203,Lakeview Household,31350.0
+SO-71204,Harbour Appliances,10450.0
+SO-71205,Greenfield Household,7170.0
+SO-71206,Pearl City Home Mart,28350.0
+SO-71207,Pearl City Stores,6270.0
+SO-71208,Harbour Electricals,35880.0
+SO-71209,Vivid Traders,16800.0
+SO-71210,Nilgiri Stores,15900.0
+SO-71211,Greenfield Household,5600.0
+SO-71212,Sri Lakshmi Stores,28680.0
+SO-71213,Vivid Appliances,1800.0
+SO-71214,Nilgiri Stores,6560.0
+SO-71215,Greenfield Stores,5950.0
+SO-71216,Lakeview Stores,9450.0
+SO-71217,Royal Electricals,7950.0
+SO-71218,Orchid Appliances,19080.0
+SO-71219,Bharani Household,26940.0
+SO-71220,Orchid Electricals,40720.0
+SO-71221,Palani Stores,3280.0
+SO-71222,Metro Stores,17900.0
+SO-71223,Greenfield Household,3570.0
+SO-71224,Hilltop Household,4480.0
+SO-71225,Sunrise Stores,10680.0
+SO-71226,Coastal Electricals,14320.0
+SO-71227,Temple Town Appliances,44900.0
+SO-71228,Anbu Household,35850.0
+SO-71229,Blue Moon Traders,9540.0
+SO-71230,Sri Lakshmi Stores,4480.0
+SO-71231,Nilgiri Appliances,17960.0
+SO-71232,Nilgiri Appliances,14700.0
+SO-71233,Sri Lakshmi Traders,12300.0
+SO-71234,Star Household,5370.0
+SO-71235,Sunrise Traders,5950.0
+SO-71236,Sri Lakshmi Electricals,3360.0
+SO-71237,Sunrise Appliances,9560.0
+SO-71238,Vivid Traders,11200.0
+SO-71239,Greenfield Electricals,14340.0
+SO-71240,Greenfield Household,17960.0
+SO-71241,Garden City Traders,7160.0
+SO-71242,Coastal Electricals,9840.0
+SO-71243,Royal Traders,5200.0
+SO-71244,Sri Lakshmi Traders,53880.0
+SO-71245,Lakeview Household,12480.0
+SO-71246,Temple Town Traders,4760.0
+SO-71247,Temple Town Appliances,26850.0
+SO-71248,Sri Lakshmi Stores,14320.0
+SO-71249,Anbu Home Mart,17940.0
+SO-71250,Palani Traders,10400.0
+SO-71251,Temple Town Traders,5670.0
+SO-71252,Temple Town Appliances,25450.0
+SO-71253,Royal Traders,9560.0
+SO-71254,Lakeview Household,40720.0
+SO-71255,Greenfield Home Mart,76350.0
+SO-71256,Palani Appliances,23850.0
+SO-71257,Sunrise Traders,19120.0
+SO-71258,Palani Stores,35880.0
+SO-71259,Garden City Home Mart,18900.0
+SO-71260,Royal Traders,14950.0
+SO-71261,Bharani Household,4920.0
+SO-71262,Blue Moon Traders,13440.0
+SO-71263,Sri Lakshmi Appliances,20800.0
+SO-71264,Vivid Traders,13470.0
+SO-71265,Temple Town Appliances,4480.0
+SO-71266,Harbour Stores,11340.0
+SO-71267,Star Household,50900.0
+SO-71268,Vivid Traders,9520.0
+SO-71269,Sri Lakshmi Household,3360.0
+SO-71270,Pearl City Appliances,40720.0
+SO-71271,Star Stores,13440.0
+SO-71272,Harbour Home Mart,5600.0
+SO-71273,Bharani Electricals,9450.0
+SO-71274,Hilltop Electricals,50900.0
+SO-71275,Lakeview Stores,20900.0
+SO-71276,Star Traders,2250.0
+SO-71277,Sri Lakshmi Household,17900.0
+SO-71278,Royal Stores,19120.0
+SO-71279,Nilgiri Traders,10680.0
+SO-71280,Garden City Home Mart,29900.0
+SO-71281,Greenfield Appliances,5600.0
+SO-71282,Anbu Electricals,23900.0
+SO-71283,Blue Moon Home Mart,11760.0
+SO-71284,Bharani Appliances,11960.0
+SO-71285,Vivid Traders,4760.0
+SO-71286,Sunrise Appliances,8960.0
+SO-71287,Coastal Home Mart,17940.0
+SO-71288,Palani Household,17850.0
+SO-71289,Coastal Traders,40720.0
+SO-71290,Sri Lakshmi Traders,22450.0
+SO-71291,Greenfield Household,5400.0
+SO-71292,Greenfield Home Mart,7950.0
+SO-71293,Vivid Appliances,20800.0
+SO-71294,Greenfield Appliances,2250.0
+SO-71295,Pearl City Stores,29900.0
+SO-71296,Lakeview Stores,3600.0
+SO-71297,Palani Home Mart,17850.0
+SO-71298,Royal Appliances,5400.0
+SO-71299,Palani Household,26850.0
+SO-71300,Temple Town Stores,3360.0
+SO-71301,Star Stores,15270.0
+SO-71302,Sunrise Household,35920.0
+SO-71303,Pearl City Traders,4450.0
+SO-71304,Orchid Electricals,6750.0
+SO-71305,Greenfield Traders,67350.0
+SO-71306,Metro Home Mart,14340.0
+SO-71307,Vivid Appliances,10400.0
+SO-71308,Anbu Appliances,12540.0
+SO-71309,Palani Traders,22450.0
+SO-71310,Nilgiri Electricals,31350.0
+SO-71311,Hilltop Appliances,5950.0
+SO-71312,Nilgiri Traders,10450.0
+SO-71313,Sri Lakshmi Stores,12540.0
+SO-71314,Star Stores,2670.0
+SO-71315,Vivid Traders,23900.0
+SO-71316,Vivid Home Mart,7170.0
+SO-71317,Blue Moon Home Mart,5200.0
+SO-71318,Orchid Appliances,11200.0
+SO-71319,Orchid Traders,16720.0
+SO-71320,Temple Town Appliances,10680.0
+SO-71321,Palani Household,44850.0
+SO-71322,Greenfield Stores,4920.0
+SO-71323,Star Electricals,6560.0
+SO-71324,Sri Lakshmi Traders,8320.0
+SO-71325,Lakeview Household,31200.0
+SO-71326,Palani Traders,13000.0
+SO-71327,Vivid Household,5670.0
+SO-71328,Coastal Appliances,76350.0
+SO-71329,Nilgiri Appliances,19080.0
+SO-71330,Pearl City Household,10680.0
+SO-71331,Coastal Traders,4450.0
+SO-71332,Palani Appliances,26940.0
+SO-71333,Anbu Appliances,7800.0
+SO-71334,Garden City Stores,7950.0
+SO-71335,Pearl City Household,13470.0
+SO-71336,Greenfield Household,23850.0
+SO-71337,Sri Lakshmi Home Mart,4760.0
+SO-71338,Temple Town Stores,5670.0
+SO-71339,Metro Electricals,3280.0
+SO-71340,Lakeview Traders,16720.0
+SO-71341,Hilltop Stores,7800.0
+SO-71342,Orchid Electricals,15120.0
+SO-71343,Bharani Stores,4900.0
+SO-71344,Sri Lakshmi Electricals,6750.0
+SO-71345,Temple Town Traders,13350.0
+SO-71346,Greenfield Household,2460.0
+SO-71347,Garden City Appliances,7950.0
+SO-71348,Blue Moon Household,6270.0
+SO-71349,Star Appliances,28350.0
+SO-71350,Lakeview Appliances,13000.0
+SO-71351,Blue Moon Electricals,7560.0
+SO-71352,Palani Home Mart,11200.0
+SO-71353,Sri Lakshmi Electricals,10450.0
+SO-71354,Vivid Appliances,25080.0
+SO-71355,Harbour Electricals,7140.0
+SO-71356,Garden City Household,50900.0
+SO-71357,Temple Town Electricals,7140.0
+SO-71358,Sunrise Household,4160.0
+SO-71359,Lakeview Appliances,15600.0
+SO-71360,Nilgiri Home Mart,14700.0
+SO-71361,Blue Moon Electricals,15600.0
+SO-71362,Star Appliances,2670.0
+SO-71363,Sri Lakshmi Electricals,5950.0
+SO-71364,Pearl City Household,5200.0
+SO-71365,Blue Moon Electricals,15270.0
+SO-71366,Garden City Home Mart,7950.0
+SO-71367,Harbour Home Mart,5950.0
+SO-71368,Blue Moon Home Mart,26850.0
+SO-71369,Hilltop Stores,12480.0
+SO-71370,Sunrise Home Mart,12720.0
+SO-71371,Blue Moon Electricals,10680.0
+SO-71372,Garden City Home Mart,6360.0
+SO-71373,Nilgiri Traders,18900.0
+SO-71374,Lakeview Electricals,11900.0
+SO-71375,Pearl City Stores,2460.0
+SO-71376,Bharani Home Mart,53880.0
+SO-71377,Temple Town Appliances,15120.0
+SO-71378,Garden City Home Mart,3560.0
+SO-71379,Hilltop Appliances,8960.0
+SO-71380,Star Home Mart,8960.0
+SO-71381,Temple Town Appliances,8320.0
+SO-71382,Temple Town Household,11900.0
+SO-71383,Star Home Mart,2700.0
+SO-71384,Nilgiri Home Mart,14320.0
+SO-71385,Hilltop Household,6270.0
+SO-71386,Temple Town Traders,22680.0
+SO-71387,Nilgiri Household,5370.0
+SO-71388,Sri Lakshmi Electricals,3360.0
+SO-71389,Star Traders,10740.0
+SO-71390,Nilgiri Traders,5600.0
+SO-71391,Metro Stores,11200.0
+SO-71392,Hilltop Home Mart,11340.0
+SO-71393,Sri Lakshmi Electricals,44900.0
+SO-71394,Pearl City Stores,17940.0
+SO-71395,Sri Lakshmi Household,15270.0
+SO-71396,Sri Lakshmi Appliances,15270.0
+SO-71397,Temple Town Electricals,25080.0
+SO-71398,Garden City Stores,26000.0
+SO-71399,Palani Electricals,20360.0
+SO-71400,Sri Lakshmi Stores,2940.0
+SO-71401,Lakeview Household,7950.0
+SO-71402,Palani Electricals,12720.0
+SO-71403,Anbu Traders,10680.0
+SO-71404,Vivid Electricals,4500.0
+SO-71405,Orchid Household,14950.0
+SO-71406,Sri Lakshmi Electricals,4920.0
+SO-71407,Pearl City Stores,1800.0
+SO-71408,Sunrise Electricals,11340.0
+SO-71409,Greenfield Stores,16720.0
+SO-71410,Hilltop Home Mart,16800.0
+SO-71411,Temple Town Household,19080.0
+SO-71412,Palani Home Mart,8200.0
+SO-71413,Orchid Stores,20800.0
+SO-71414,Blue Moon Electricals,13000.0
+SO-71415,Pearl City Home Mart,13000.0
+SO-71416,Temple Town Electricals,9800.0
+SO-71417,Bharani Appliances,13470.0
+SO-71418,Harbour Home Mart,9540.0
+SO-71419,Garden City Electricals,4100.0
+SO-71420,Temple Town Appliances,4900.0
+SO-71421,Lakeview Stores,44850.0
+SO-71422,Coastal Electricals,12480.0
+SO-71423,Harbour Traders,17940.0
+SO-71424,Temple Town Traders,10740.0
+SO-71425,Palani Stores,11760.0
+SO-71426,Sri Lakshmi Stores,9800.0
+SO-71427,Blue Moon Home Mart,8320.0
+SO-71428,Harbour Household,15600.0
+SO-71429,Bharani Appliances,4900.0
+SO-71430,Lakeview Household,28680.0
+SO-71431,Royal Stores,7140.0
+SO-71432,Harbour Home Mart,8950.0
+SO-71433,Royal Stores,8320.0
+SO-71434,Pearl City Traders,11340.0
+SO-71435,Vivid Traders,8320.0
+SO-71436,Pearl City Traders,1350.0
+SO-71437,Sunrise Household,12540.0
+SO-71438,Star Appliances,3920.0
+SO-71439,Palani Electricals,20900.0
+SO-71440,Lakeview Household,11340.0
+SO-71441,Nilgiri Household,7170.0
+SO-71442,Lakeview Electricals,20900.0
+SO-71443,Sunrise Household,4760.0
+SO-71444,Garden City Home Mart,8950.0
+SO-71445,Pearl City Electricals,4760.0
+SO-71446,Temple Town Appliances,7950.0
+SO-71447,Orchid Electricals,10680.0
+SO-71448,Bharani Appliances,6750.0
+SO-71449,Star Stores,5200.0
+SO-71450,Vivid Stores,19120.0
+SO-71451,Bharani Appliances,10680.0
+SO-71452,Pearl City Household,19120.0
+SO-71453,Pearl City Electricals,13350.0
+SO-71454,Temple Town Electricals,5200.0
+SO-71455,Pearl City Stores,19120.0
+SO-71456,Palani Home Mart,5670.0
+SO-71457,Sunrise Household,15120.0
+SO-71458,Temple Town Traders,4100.0
+SO-71459,Nilgiri Home Mart,9840.0
+SO-71460,Star Home Mart,11960.0
+SO-71461,Bharani Household,6240.0
+SO-71462,Sunrise Home Mart,25080.0
+SO-71463,Star Home Mart,9520.0
+SO-71464,Bharani Traders,14700.0
+SO-71465,Orchid Appliances,7560.0
+SO-71466,Blue Moon Traders,8200.0
+SO-71467,Greenfield Household,3280.0
+SO-71468,Blue Moon Traders,53880.0
+SO-71469,Vivid Appliances,4500.0
+SO-71470,Pearl City Traders,35920.0
+SO-71471,Greenfield Home Mart,22450.0
+SO-71472,Sri Lakshmi Stores,10740.0
+SO-71473,Vivid Stores,11950.0
+SO-71474,Lakeview Electricals,13470.0
+SO-71475,Sri Lakshmi Traders,29900.0
+SO-71476,Lakeview Appliances,15270.0
+SO-71477,Anbu Appliances,11950.0
+SO-71478,Star Home Mart,4160.0
+SO-71479,Temple Town Traders,2940.0
+SO-71480,Royal Stores,15600.0
+SO-71481,Sunrise Traders,11340.0
+SO-71482,Royal Electricals,12480.0
+SO-71483,Anbu Traders,4770.0
+SO-71484,Pearl City Stores,26850.0
+SO-71485,Nilgiri Home Mart,4920.0
+SO-71486,Pearl City Appliances,2940.0
+SO-71487,Pearl City Stores,6560.0
+SO-71488,Sri Lakshmi Appliances,8970.0
+SO-71489,Bharani Home Mart,8900.0
+SO-71490,Sri Lakshmi Home Mart,22450.0
+SO-71491,Orchid Household,23920.0
+SO-71492,Coastal Stores,4160.0
+SO-71493,Orchid Appliances,21480.0
+SO-71494,Harbour Stores,1350.0
+SO-71495,Pearl City Electricals,15120.0
+SO-71496,Blue Moon Electricals,10680.0
+SO-71497,Vivid Appliances,5200.0
+SO-71498,Harbour Appliances,14950.0
+SO-71499,Royal Home Mart,4480.0
+SO-71500,Orchid Traders,3920.0
+SO-71501,Vivid Traders,20800.0
+SO-71502,Star Home Mart,11950.0
+SO-71503,Harbour Traders,7140.0
+SO-71504,Blue Moon Home Mart,5400.0
+SO-71505,Greenfield Home Mart,28680.0
+SO-71506,Bharani Appliances,30540.0
+SO-71507,Royal Home Mart,35920.0
+SO-71508,Hilltop Home Mart,8970.0
+SO-71509,Temple Town Traders,10740.0
+SO-71510,Temple Town Appliances,12480.0
+SO-71511,Temple Town Appliances,14340.0
+SO-71512,Royal Electricals,8960.0
+SO-71513,Temple Town Home Mart,76350.0
+SO-71514,Bharani Household,2940.0
+SO-71515,Orchid Home Mart,23850.0
+SO-71516,Anbu Electricals,23920.0
+SO-71517,Royal Stores,19080.0
+SO-71518,Garden City Home Mart,6270.0
+SO-71519,Star Stores,12720.0
+SO-71520,Anbu Electricals,17960.0
+SO-71521,Anbu Traders,2670.0
+SO-71522,Coastal Household,19080.0
+SO-71523,Sunrise Appliances,19080.0
+SO-71524,Hilltop Appliances,11200.0
+SO-71525,Vivid Home Mart,11340.0
+SO-71526,Palani Electricals,8950.0
+SO-71527,Anbu Appliances,8360.0
+SO-71528,Sri Lakshmi Stores,4760.0
+SO-71529,Lakeview Electricals,7560.0
+SO-71530,Harbour Stores,25080.0
+SO-71531,Orchid Household,6750.0
+SO-71532,Orchid Electricals,4450.0
+SO-71533,Royal Stores,20800.0
+SO-71534,Bharani Home Mart,21480.0
+SO-71535,Sri Lakshmi Home Mart,22450.0
+SO-71536,Temple Town Electricals,17940.0
+SO-71537,Sri Lakshmi Electricals,8200.0
+SO-71538,Vivid Electricals,10400.0
+SO-71539,Vivid Home Mart,11950.0
+SO-71540,Royal Appliances,40720.0
+SO-71541,Coastal Electricals,12480.0
+SO-71542,Greenfield Stores,11200.0
+SO-71543,Greenfield Stores,22680.0
+SO-71544,Orchid Stores,5200.0
+SO-71545,Star Traders,14280.0
+SO-71546,Greenfield Traders,10450.0
+SO-71547,Blue Moon Electricals,31200.0
+SO-71548,Sri Lakshmi Electricals,11760.0
+SO-71549,Palani Electricals,3120.0
+SO-71550,Blue Moon Home Mart,11760.0
+SO-71551,Sri Lakshmi Traders,9520.0
+SO-71552,Temple Town Appliances,12480.0
+SO-71553,Harbour Stores,21480.0
+SO-71554,Metro Household,14280.0
+SO-71555,Orchid Household,26000.0
+SO-71556,Harbour Electricals,17850.0
+SO-71557,Royal Traders,31350.0
+SO-71558,Bharani Electricals,2700.0
+SO-71559,Pearl City Stores,19080.0
+SO-71560,Harbour Home Mart,26940.0
+SO-71561,Metro Traders,7140.0
+SO-71562,Metro Household,20900.0
+SO-71563,Pearl City Traders,14950.0
+SO-71564,Nilgiri Appliances,7120.0
+SO-71565,Sunrise Household,17900.0
+SO-71566,Blue Moon Traders,17900.0
+SO-71567,Temple Town Traders,11960.0
+SO-71568,Lakeview Electricals,8320.0
+SO-71569,Blue Moon Appliances,11760.0
+SO-71570,Orchid Household,1800.0
+SO-71571,Coastal Appliances,30540.0
+SO-71572,Lakeview Appliances,53880.0
+SO-71573,Star Appliances,53880.0
+SO-71574,Orchid Electricals,28350.0
+SO-71575,Metro Stores,5950.0
+SO-71576,Blue Moon Stores,8360.0
+SO-71577,Coastal Home Mart,6360.0
+SO-71578,Nilgiri Home Mart,10450.0
+SO-71579,Coastal Appliances,1350.0
+SO-71580,Star Traders,76350.0
+SO-71581,Bharani Stores,40720.0
+SO-71582,Royal Appliances,7170.0
+SO-71583,Garden City Appliances,7170.0
+SO-71584,Anbu Home Mart,14950.0
+SO-71585,Blue Moon Traders,23920.0
+SO-71586,Metro Household,35920.0
+SO-71587,Harbour Electricals,14950.0
+SO-71588,Pearl City Traders,13470.0
+SO-71589,Pearl City Household,15600.0
+SO-71590,Pearl City Household,28680.0
+SO-71591,Temple Town Household,8360.0
+SO-71592,Palani Household,6750.0
+SO-71593,Palani Traders,1350.0
+SO-71594,Royal Household,13000.0
+SO-71595,Sri Lakshmi Electricals,9450.0
+SO-71596,Vivid Household,13440.0
+SO-71597,Sri Lakshmi Traders,31200.0
+SO-71598,Garden City Appliances,3600.0
+SO-71599,Greenfield Electricals,14700.0
+SO-71600,Harbour Home Mart,4760.0
+SO-71601,Royal Traders,14950.0
+SO-71602,Orchid Electricals,7840.0
+SO-71603,Royal Home Mart,4760.0
+SO-71604,Temple Town Household,18900.0
+SO-71605,Greenfield Stores,29900.0
+SO-71606,Sri Lakshmi Household,2940.0
+SO-71607,Orchid Electricals,8900.0
+SO-71608,Blue Moon Stores,3920.0
+SO-71609,Anbu Home Mart,23920.0
+SO-71610,Greenfield Appliances,4450.0
+SO-71611,Harbour Traders,20360.0
+SO-71612,Sunrise Electricals,35880.0
+SO-71613,Sunrise Electricals,14950.0
+SO-71614,Vivid Electricals,15600.0
+SO-71615,Pearl City Household,13440.0
+SO-71616,Orchid Traders,23850.0
+SO-71617,Palani Stores,3280.0
+SO-71618,Sunrise Appliances,15600.0
+SO-71619,Coastal Stores,6560.0
+SO-71620,Pearl City Household,6240.0
+SO-71621,Royal Stores,3570.0
+SO-71622,Bharani Appliances,9840.0
+SO-71623,Temple Town Household,12300.0
+SO-71624,Sri Lakshmi Household,5400.0
+SO-71625,Lakeview Appliances,44900.0
+SO-71626,Lakeview Electricals,5400.0
+SO-71627,Sunrise Electricals,28350.0
+SO-71628,Harbour Electricals,5400.0
+SO-71629,Palani Electricals,6270.0
+SO-71630,Metro Household,26940.0
+SO-71631,Royal Appliances,2940.0
+SO-71632,Sri Lakshmi Home Mart,40720.0
+SO-71633,Coastal Electricals,15600.0
+SO-71634,Lakeview Household,8360.0
+SO-71635,Star Stores,20900.0
+SO-71636,Lakeview Home Mart,17850.0
+SO-71637,Sunrise Home Mart,12720.0
+SO-71638,Orchid Electricals,31200.0
+SO-71639,Temple Town Home Mart,44850.0
+SO-71640,Greenfield Electricals,23900.0
+SO-71641,Coastal Appliances,10740.0
+SO-71642,Blue Moon Home Mart,14950.0
+SO-71643,Greenfield Home Mart,6720.0
+SO-71644,Pearl City Household,3560.0
+SO-71645,Royal Stores,11950.0
+SO-71646,Temple Town Electricals,28350.0
+SO-71647,Sunrise Traders,76350.0
+SO-71648,Nilgiri Stores,12540.0
+SO-71649,Sri Lakshmi Stores,3920.0
+SO-71650,Vivid Appliances,1350.0
+SO-71651,Hilltop Household,3600.0
+SO-71652,Harbour Electricals,35850.0
+SO-71653,Pearl City Electricals,13350.0
+SO-71654,Orchid Home Mart,7160.0
+SO-71655,Harbour Stores,25080.0
+SO-71656,Coastal Electricals,6750.0
+SO-71657,Lakeview Home Mart,6720.0
+SO-71658,Blue Moon Home Mart,5400.0
+SO-71659,Star Electricals,2700.0
+SO-71660,Temple Town Stores,8320.0
+SO-71661,Temple Town Stores,5200.0
+SO-71662,Sri Lakshmi Appliances,39000.0
+SO-71663,Lakeview Electricals,5670.0
+SO-71664,Star Stores,16800.0
+SO-71665,Star Appliances,5200.0
+SO-71666,Hilltop Traders,22450.0
+SO-71667,Sri Lakshmi Traders,7160.0
+SO-71668,Vivid Household,7120.0
+SO-71669,Blue Moon Electricals,9540.0
+SO-71670,Royal Appliances,21480.0
+SO-71671,Metro Traders,12480.0
+SO-71672,Temple Town Electricals,20800.0
+SO-71673,Pearl City Traders,15600.0
+SO-71674,Palani Household,11200.0
+SO-71675,Coastal Stores,61080.0
+SO-71676,Bharani Traders,12480.0
+SO-71677,Vivid Household,29900.0
+SO-71678,Bharani Appliances,8960.0
+SO-71679,Anbu Appliances,13000.0
+SO-71680,Anbu Electricals,5370.0
+SO-71681,Metro Stores,6720.0
+SO-71682,Harbour Electricals,12720.0
+SO-71683,Blue Moon Home Mart,44900.0
+SO-71684,Harbour Electricals,13350.0
+SO-71685,Bharani Appliances,9840.0
+SO-71686,Lakeview Appliances,11960.0
+SO-71687,Lakeview Electricals,5200.0
+SO-71688,Coastal Electricals,8970.0
+SO-71689,Sri Lakshmi Electricals,8200.0
+SO-71690,Temple Town Home Mart,13350.0
+SO-71691,Sunrise Electricals,9540.0
+SO-71692,Anbu Traders,44900.0
+SO-71693,Royal Home Mart,28350.0
+SO-71694,Palani Home Mart,31200.0
+SO-71695,Orchid Household,5400.0
+SO-71696,Palani Electricals,20900.0
+SO-71697,Palani Electricals,7560.0
+SO-71698,Harbour Appliances,11200.0
+SO-71699,Orchid Electricals,15900.0
+SO-71700,Metro Home Mart,4480.0
+SO-71701,Sri Lakshmi Traders,28680.0
+SO-71702,Harbour Electricals,6750.0
+SO-71703,Lakeview Stores,26000.0
+SO-71704,Orchid Electricals,7160.0
+SO-71705,Sri Lakshmi Household,44900.0
+SO-71706,Palani Household,5950.0
+SO-71707,Royal Appliances,35850.0
+SO-71708,Sunrise Stores,8360.0
+SO-71709,Bharani Appliances,26000.0
+SO-71710,Lakeview Electricals,8970.0
+SO-71711,Royal Stores,11900.0
+SO-71712,Greenfield Electricals,26940.0
+SO-71713,Nilgiri Traders,7560.0
+SO-71714,Garden City Electricals,20360.0
+SO-71715,Palani Electricals,14340.0
+SO-71716,Royal Appliances,12300.0
+SO-71717,Vivid Stores,5950.0
+SO-71718,Nilgiri Appliances,6270.0
+SO-71719,Star Home Mart,26940.0
+SO-71720,Anbu Traders,4100.0
+SO-71721,Anbu Home Mart,26850.0
+SO-71722,Pearl City Household,22450.0
+SO-71723,Star Appliances,31350.0
+SO-71724,Sunrise Stores,3120.0
+SO-71725,Greenfield Home Mart,2670.0
+SO-71726,Temple Town Appliances,5880.0
+SO-71727,Greenfield Electricals,22680.0
+SO-71728,Lakeview Household,20900.0
+SO-71729,Harbour Electricals,7120.0
+SO-71730,Palani Household,22680.0
+SO-71731,Anbu Stores,25450.0
+SO-71732,Sri Lakshmi Home Mart,53880.0
+SO-71733,Metro Household,29900.0
+SO-71734,Blue Moon Home Mart,67350.0
+SO-71735,Royal Appliances,16800.0
+SO-71736,Metro Home Mart,5340.0
+SO-71737,Sunrise Traders,22450.0
+SO-71738,Sunrise Electricals,50900.0
+SO-71739,Sri Lakshmi Home Mart,4760.0
+SO-71740,Metro Traders,67350.0
+SO-71741,Harbour Household,15120.0
+SO-71742,Lakeview Home Mart,17900.0
+SO-71743,Pearl City Traders,5370.0
+SO-71744,Coastal Stores,26850.0
+SO-71745,Garden City Stores,7160.0
+SO-71746,Bharani Electricals,7840.0
+SO-71747,Greenfield Traders,11950.0
+SO-71748,Pearl City Stores,4500.0
+SO-71749,Temple Town Traders,22680.0
+SO-71750,Lakeview Household,4920.0
+SO-71751,Vivid Appliances,3570.0
+SO-71752,Palani Household,5950.0
+SO-71753,Sunrise Traders,4450.0
+SO-71754,Orchid Electricals,7170.0
+SO-71755,Sunrise Home Mart,3120.0
+SO-71756,Temple Town Appliances,6270.0
+SO-71757,Pearl City Appliances,26940.0
+SO-71758,Vivid Household,7840.0
+SO-71759,Blue Moon Household,7950.0
+SO-71760,Vivid Electricals,19120.0
+SO-71761,Nilgiri Home Mart,23850.0
+SO-71762,Anbu Household,7140.0
+SO-71763,Nilgiri Household,4500.0
+SO-71764,Temple Town Appliances,31350.0
+SO-71765,Harbour Home Mart,6560.0
+SO-71766,Orchid Household,2670.0
+SO-71767,Nilgiri Home Mart,76350.0
+SO-71768,Vivid Traders,8320.0
+SO-71769,Vivid Electricals,23900.0
+SO-71770,Pearl City Household,26000.0
+SO-71771,Garden City Home Mart,20360.0
+SO-71772,Anbu Home Mart,1800.0
+SO-71773,Hilltop Appliances,3280.0
+SO-71774,Sri Lakshmi Stores,7140.0
+SO-71775,Orchid Household,5670.0
+SO-71776,Nilgiri Home Mart,44900.0
+SO-71777,Coastal Traders,15600.0
+SO-71778,Nilgiri Home Mart,11760.0
+SO-71779,Blue Moon Traders,15900.0
+SO-71780,Vivid Household,29900.0
+SO-71781,Vivid Appliances,4450.0
+SO-71782,Hilltop Traders,16720.0
+SO-71783,Vivid Appliances,29900.0
+SO-71784,Anbu Appliances,53880.0
+SO-71785,Blue Moon Stores,3120.0
+SO-71786,Temple Town Electricals,3600.0
+SO-71787,Orchid Traders,12480.0
+SO-71788,Coastal Traders,11200.0
+SO-71789,Sunrise Appliances,61080.0
+SO-71790,Hilltop Household,11340.0
+SO-71791,Orchid Appliances,61080.0
+SO-71792,Anbu Home Mart,6560.0
+SO-71793,Vivid Stores,14280.0
+SO-71794,Orchid Electricals,39000.0
+SO-71795,Garden City Household,20360.0
+SO-71796,Sri Lakshmi Traders,9450.0
+SO-71797,Coastal Electricals,40720.0
+SO-71798,Lakeview Household,4920.0
+SO-71799,Blue Moon Home Mart,67350.0
+SO-71800,Greenfield Home Mart,3570.0
+SO-71801,Anbu Appliances,7120.0
+SO-71802,Lakeview Household,15900.0
+SO-71803,Palani Household,9540.0
+SO-71804,Bharani Home Mart,11200.0
+SO-71805,Pearl City Electricals,3360.0
+SO-71806,Vivid Stores,53880.0
+SO-71807,Pearl City Traders,8360.0
+SO-71808,Star Traders,20360.0
+SO-71809,Temple Town Traders,76350.0
+SO-71810,Harbour Stores,4480.0
+SO-71811,Temple Town Appliances,6270.0
+SO-71812,Garden City Stores,13440.0
+SO-71813,Harbour Electricals,3120.0
+SO-71814,Coastal Home Mart,12480.0
+SO-71815,Sunrise Traders,3560.0
+SO-71816,Star Household,2940.0
+SO-71817,Royal Appliances,5600.0
+SO-71818,Temple Town Electricals,9520.0
+SO-71819,Hilltop Electricals,4500.0
+SO-71820,Lakeview Traders,67350.0
+SO-71821,Lakeview Appliances,14320.0
+SO-71822,Orchid Appliances,2940.0
+SO-71823,Anbu Home Mart,15270.0
+SO-71824,Blue Moon Electricals,2700.0
+SO-71825,Coastal Stores,4450.0
+SO-71826,Greenfield Stores,7160.0
+SO-71827,Temple Town Appliances,3280.0
+SO-71828,Pearl City Traders,6750.0
+SO-71829,Garden City Household,5950.0
+SO-71830,Vivid Traders,22450.0
+SO-71831,Sri Lakshmi Household,23900.0
+SO-71832,Coastal Stores,7160.0
+SO-71833,Anbu Home Mart,1800.0
+SO-71834,Garden City Appliances,7160.0
+SO-71835,Greenfield Household,15270.0
+SO-71836,Pearl City Traders,25080.0
+SO-71837,Royal Home Mart,17940.0
+SO-71838,Greenfield Traders,28680.0
+SO-71839,Lakeview Appliances,2670.0
+SO-71840,Vivid Household,8970.0
+SO-71841,Sri Lakshmi Electricals,4770.0
+SO-71842,Lakeview Appliances,8970.0
+SO-71843,Temple Town Traders,40720.0
+SO-71844,Metro Traders,35850.0
+SO-71845,Anbu Electricals,7160.0
+SO-71846,Palani Household,13000.0
+SO-71847,Nilgiri Home Mart,3920.0
+SO-71848,Sri Lakshmi Electricals,6720.0
+SO-71849,Palani Electricals,11200.0
+SO-71850,Orchid Electricals,2250.0
+SO-71851,Royal Appliances,4900.0
+SO-71852,Sunrise Household,9520.0
+SO-71853,Vivid Household,39000.0
+SO-71854,Orchid Electricals,18900.0
+SO-71855,Garden City Stores,7120.0
+SO-71856,Coastal Appliances,6240.0
+SO-71857,Metro Appliances,22680.0
+SO-71858,Greenfield Home Mart,8320.0
+SO-71859,Palani Household,5340.0
+SO-71860,Anbu Appliances,17900.0
+SO-71861,Anbu Appliances,12720.0
+SO-71862,Sri Lakshmi Electricals,8320.0
+SO-71863,Coastal Home Mart,5400.0
+SO-71864,Harbour Electricals,11760.0
+SO-71865,Harbour Stores,15120.0
+SO-71866,Lakeview Household,6750.0
+SO-71867,Temple Town Appliances,35920.0
+SO-71868,Anbu Appliances,12300.0
+SO-71869,Sri Lakshmi Electricals,67350.0
+SO-71870,Orchid Electricals,8960.0
+SO-71871,Blue Moon Traders,16800.0
+SO-71872,Harbour Appliances,6750.0
+SO-71873,Orchid Electricals,8360.0
+SO-71874,Harbour Traders,19120.0
+SO-71875,Metro Traders,31350.0
+SO-71876,Coastal Home Mart,25080.0
+SO-71877,Hilltop Electricals,7560.0
+SO-71878,Hilltop Home Mart,7560.0
+SO-71879,Pearl City Traders,23900.0
+SO-71880,Harbour Home Mart,2700.0
+SO-71881,Garden City Stores,76350.0
+SO-71882,Harbour Electricals,14280.0
+SO-71883,Hilltop Home Mart,2700.0
+SO-71884,Temple Town Electricals,14950.0
+SO-71885,Orchid Stores,12720.0
+SO-71886,Sri Lakshmi Home Mart,29900.0
+SO-71887,Temple Town Appliances,5600.0
+SO-71888,Anbu Stores,30540.0
+SO-71889,Blue Moon Traders,29900.0
+SO-71890,Sunrise Household,16720.0
+SO-71891,Coastal Electricals,2700.0
+SO-71892,Greenfield Household,1350.0
+SO-71893,Blue Moon Appliances,6360.0
+SO-71894,Sri Lakshmi Home Mart,5950.0
+SO-71895,Metro Traders,8360.0
+SO-71896,Star Home Mart,12480.0
+SO-71897,Bharani Appliances,11200.0
+SO-71898,Metro Stores,4900.0
+SO-71899,Star Traders,9540.0
+SO-71900,Blue Moon Electricals,4100.0
+SO-71901,Harbour Household,31200.0
+SO-71902,Orchid Traders,17900.0
+SO-71903,Star Traders,5670.0
+SO-71904,Greenfield Home Mart,14700.0
+SO-71905,Blue Moon Stores,23900.0
+SO-71906,Harbour Appliances,11900.0
+SO-71907,Sri Lakshmi Electricals,16800.0
+SO-71908,Palani Electricals,20800.0
+SO-71909,Pearl City Household,3120.0
+SO-71910,Star Appliances,18900.0
+SO-71911,Harbour Electricals,23850.0
+SO-71912,Lakeview Household,40720.0
+SO-71913,Greenfield Home Mart,3600.0
+SO-71914,Blue Moon Electricals,25450.0
+SO-71915,Orchid Appliances,26850.0
+SO-71916,Garden City Home Mart,35920.0
+SO-71917,Harbour Electricals,7840.0
+SO-71918,Vivid Stores,30540.0
+SO-71919,Star Stores,12300.0
+SO-71920,Orchid Appliances,13350.0
+SO-71921,Metro Traders,8900.0
+SO-71922,Garden City Home Mart,40720.0
+SO-71923,Blue Moon Appliances,11200.0
+SO-71924,Vivid Electricals,5600.0
+SO-71925,Anbu Household,4760.0
+SO-71926,Pearl City Traders,4900.0
+SO-71927,Anbu Appliances,4480.0
+SO-71928,Palani Household,20900.0
+SO-71929,Star Home Mart,6240.0
+SO-71930,Sri Lakshmi Home Mart,21480.0
+SO-71931,Royal Electricals,2460.0
+SO-71932,Temple Town Home Mart,5340.0
+SO-71933,Harbour Electricals,1800.0
+SO-71934,Royal Appliances,23850.0
+SO-71935,Sri Lakshmi Home Mart,4920.0
+SO-71936,Star Electricals,4770.0
+SO-71937,Garden City Electricals,13000.0
+SO-71938,Garden City Stores,10740.0
+SO-71939,Palani Stores,15600.0
+SO-71940,Harbour Electricals,3560.0
+SO-71941,Vivid Household,5670.0
+SO-71942,Star Home Mart,3120.0
+SO-71943,Palani Home Mart,28680.0
+SO-71944,Royal Home Mart,39000.0
+SO-71945,Palani Traders,7800.0
+SO-71946,Lakeview Stores,8960.0
+SO-71947,Temple Town Electricals,2670.0
+SO-71948,Pearl City Electricals,35850.0
+SO-71949,Palani Home Mart,5950.0
+SO-71950,Anbu Stores,17850.0
+SO-71951,Orchid Appliances,5950.0
+SO-71952,Orchid Traders,67350.0
+SO-71953,Sri Lakshmi Home Mart,13440.0
+SO-71954,Temple Town Traders,14340.0
+SO-71955,Pearl City Household,35850.0
+SO-71956,Temple Town Appliances,8960.0
+SO-71957,Orchid Home Mart,7170.0
+SO-71958,Sri Lakshmi Home Mart,2460.0
+SO-71959,Royal Household,12300.0
+SO-71960,Pearl City Electricals,5370.0
+SO-71961,Hilltop Electricals,1350.0
+SO-71962,Pearl City Stores,19080.0
+SO-71963,Greenfield Electricals,8200.0
+SO-71964,Sunrise Electricals,28680.0
+SO-71965,Pearl City Electricals,6270.0
+SO-71966,Metro Traders,2250.0
+SO-71967,Hilltop Appliances,11760.0
+SO-71968,Blue Moon Home Mart,4760.0
+SO-71969,Sri Lakshmi Stores,4500.0
+SO-71970,Greenfield Home Mart,10400.0
+SO-71971,Hilltop Appliances,15270.0
+SO-71972,Coastal Stores,9560.0
+SO-71973,Orchid Electricals,16720.0
+SO-71974,Hilltop Household,22450.0
+SO-71975,Vivid Traders,7840.0
+SO-71976,Pearl City Household,11960.0
+SO-71977,Star Home Mart,13470.0
+SO-71978,Vivid Household,4100.0
+SO-71979,Blue Moon Electricals,6560.0
+SO-71980,Harbour Traders,5880.0
+SO-71981,Nilgiri Household,12300.0
+SO-71982,Palani Household,11200.0
+SO-71983,Temple Town Traders,14340.0
+SO-71984,Pearl City Electricals,11900.0
+SO-71985,Temple Town Home Mart,26850.0
+SO-71986,Pearl City Household,8900.0
+SO-71987,Pearl City Electricals,3570.0
+SO-71988,Nilgiri Appliances,10400.0
+SO-71989,Temple Town Appliances,19080.0
+SO-71990,Star Electricals,15600.0
+SO-71991,Coastal Stores,4770.0
+SO-71992,Temple Town Appliances,13350.0
+SO-71993,Nilgiri Home Mart,35920.0
+SO-71994,Royal Stores,4900.0
+SO-71995,Hilltop Electricals,44850.0
+SO-71996,Temple Town Traders,9450.0
+SO-71997,Blue Moon Stores,12480.0
+SO-71998,Palani Home Mart,17940.0
+SO-71999,Metro Appliances,5400.0
+SO-72000,Orchid Stores,5600.0
+SO-72001,Palani Home Mart,29900.0
+SO-72002,Lakeview Household,35850.0
+SO-72003,Blue Moon Appliances,31350.0
+SO-72004,Harbour Home Mart,19120.0
+SO-72005,Sri Lakshmi Electricals,16800.0
+SO-72006,Harbour Traders,8360.0
+SO-72007,Lakeview Home Mart,22680.0
+SO-72008,Temple Town Electricals,23900.0
+SO-72009,Vivid Traders,2670.0
+SO-72010,Palani Home Mart,22450.0
+SO-72011,Garden City Stores,50900.0
+SO-72012,Lakeview Home Mart,6240.0
+SO-72013,Garden City Home Mart,11950.0
+SO-72014,Sri Lakshmi Home Mart,11340.0
+SO-72015,Sunrise Appliances,67350.0
+SO-72016,Nilgiri Home Mart,22680.0
+SO-72017,Vivid Electricals,76350.0
+SO-72018,Hilltop Home Mart,7800.0
+SO-72019,Sri Lakshmi Electricals,2460.0
+SO-72020,Sri Lakshmi Stores,25450.0
+SO-72021,Sunrise Stores,10680.0
+SO-72022,Garden City Appliances,23850.0
+SO-72023,Pearl City Traders,8950.0
+SO-72024,Temple Town Appliances,5370.0
+SO-72025,Temple Town Traders,17960.0
+SO-72026,Bharani Home Mart,5200.0
+SO-72027,Temple Town Electricals,6270.0
+SO-72028,Lakeview Appliances,29900.0
+SO-72029,Coastal Home Mart,5400.0
+SO-72030,Metro Traders,7170.0
+SO-72031,Hilltop Home Mart,44850.0
+SO-72032,Nilgiri Traders,2250.0
+SO-72033,Sri Lakshmi Electricals,8320.0
+SO-72034,Lakeview Appliances,26000.0
+SO-72035,Anbu Electricals,8320.0
+SO-72036,Blue Moon Electricals,25450.0
+SO-72037,Sunrise Traders,16800.0
+SO-72038,Orchid Electricals,25450.0
+SO-72039,Palani Appliances,35850.0
+SO-72040,Blue Moon Traders,6360.0
+SO-72041,Blue Moon Household,16720.0
+SO-72042,Anbu Home Mart,3280.0
+SO-72043,Metro Stores,3560.0
+SO-72044,Royal Household,7120.0
+SO-72045,Coastal Home Mart,11200.0
+SO-72046,Palani Traders,14320.0
+SO-72047,Lakeview Home Mart,2940.0
+SO-72048,Nilgiri Home Mart,16720.0
+SO-72049,Sri Lakshmi Electricals,23850.0
+SO-72050,Star Appliances,28350.0
+SO-72051,Star Home Mart,7800.0
+SO-72052,Harbour Appliances,9560.0
+SO-72053,Royal Appliances,6750.0
+SO-72054,Sri Lakshmi Stores,14280.0
+SO-72055,Sri Lakshmi Stores,5880.0
+SO-72056,Anbu Electricals,14280.0
+SO-72057,Pearl City Electricals,31350.0
+SO-72058,Harbour Traders,12540.0
+SO-72059,Temple Town Electricals,3920.0
+SO-72060,Anbu Household,8320.0
+SO-72061,Greenfield Household,2940.0
+SO-72062,Palani Appliances,5670.0
+SO-72063,Sunrise Electricals,31350.0
+SO-72064,Temple Town Home Mart,28350.0
+SO-72065,Garden City Household,26850.0
+SO-72066,Coastal Stores,2670.0
+SO-72067,Star Stores,17940.0
+SO-72068,Pearl City Household,7160.0
+SO-72069,Pearl City Household,14950.0
+SO-72070,Royal Home Mart,3120.0
+SO-72071,Harbour Stores,31350.0
+SO-72072,Blue Moon Home Mart,13470.0
+SO-72073,Nilgiri Appliances,3120.0
+SO-72074,Vivid Traders,8360.0
+SO-72075,Sri Lakshmi Home Mart,6750.0
+SO-72076,Anbu Appliances,4100.0
+SO-72077,Star Electricals,7560.0
+SO-72078,Lakeview Household,19080.0
+SO-72079,Orchid Appliances,4450.0
+SO-72080,Sri Lakshmi Home Mart,5670.0
+SO-72081,Temple Town Appliances,12540.0
+SO-72082,Palani Home Mart,6360.0
+SO-72083,Greenfield Household,11340.0
+SO-72084,Temple Town Traders,10450.0
+SO-72085,Greenfield Electricals,16720.0
+SO-72086,Coastal Stores,25080.0
+SO-72087,Coastal Household,8200.0
+SO-72088,Metro Home Mart,15600.0
+SO-72089,Sri Lakshmi Home Mart,6560.0
+SO-72090,Blue Moon Electricals,12540.0
+SO-72091,Coastal Electricals,10740.0
+SO-72092,Temple Town Electricals,12720.0
+SO-72093,Blue Moon Home Mart,18900.0
+SO-72094,Sri Lakshmi Home Mart,3560.0
+SO-72095,Coastal Stores,7950.0
+SO-72096,Star Home Mart,6560.0
+SO-72097,Star Appliances,1350.0
+SO-72098,Palani Household,22680.0
+SO-72099,Temple Town Appliances,2670.0
+SO-72100,Nilgiri Household,7160.0
+SO-72101,Bharani Home Mart,12540.0
+SO-72102,Palani Electricals,2700.0
+SO-72103,Hilltop Traders,19120.0
+SO-72104,Pearl City Stores,17940.0
+SO-72105,Sri Lakshmi Home Mart,10740.0
+SO-72106,Sunrise Traders,1800.0
+SO-72107,Sunrise Electricals,4770.0
+SO-72108,Royal Home Mart,9540.0
+SO-72109,Greenfield Stores,10740.0
+SO-72110,Star Stores,5880.0
+SO-72111,Blue Moon Electricals,19120.0
+SO-72112,Pearl City Household,13470.0
+SO-72113,Temple Town Traders,5670.0
+SO-72114,Hilltop Appliances,6560.0
+SO-72115,Palani Appliances,9800.0
+SO-72116,Vivid Household,10680.0
+SO-72117,Sunrise Traders,1350.0
+SO-72118,Nilgiri Appliances,15600.0
+SO-72119,Pearl City Traders,7140.0
+SO-72120,Nilgiri Electricals,4770.0
+SO-72121,Harbour Electricals,40720.0
+SO-72122,Metro Stores,11950.0
+SO-72123,Sunrise Household,2670.0
+SO-72124,Sri Lakshmi Stores,19080.0
+SO-72125,Lakeview Appliances,6240.0
+SO-72126,Garden City Appliances,9540.0
+SO-72127,Coastal Electricals,5370.0
+SO-72128,Sunrise Traders,7160.0
+SO-72129,Orchid Household,9840.0
+SO-72130,Temple Town Traders,17960.0
+SO-72131,Harbour Electricals,23920.0
+SO-72132,Palani Stores,25080.0
+SO-72133,Lakeview Appliances,10680.0
+SO-72134,Nilgiri Home Mart,12720.0
+SO-72135,Hilltop Household,4900.0
+SO-72136,Sunrise Stores,22680.0
+SO-72137,Garden City Stores,1800.0
+SO-72138,Palani Home Mart,25080.0
+SO-72139,Blue Moon Stores,39000.0
+SO-72140,Palani Stores,9540.0
+SO-72141,Harbour Home Mart,6720.0
+SO-72142,Metro Household,29900.0
+SO-72143,Orchid Electricals,31350.0
+SO-72144,Coastal Home Mart,11340.0
+SO-72145,Pearl City Stores,2250.0
+SO-72146,Royal Home Mart,31200.0
+SO-72147,Anbu Appliances,15600.0
+SO-72148,Coastal Traders,26940.0
+SO-72149,Lakeview Household,11960.0
+SO-72150,Greenfield Home Mart,20800.0
+SO-72151,Coastal Electricals,29900.0
+SO-72152,Temple Town Electricals,3920.0
+SO-72153,Metro Traders,3920.0
+SO-72154,Metro Traders,40720.0
+SO-72155,Garden City Stores,8950.0
+SO-72156,Sunrise Home Mart,14340.0
+SO-72157,Metro Home Mart,31350.0
+SO-72158,Bharani Electricals,2250.0
+SO-72159,Palani Household,67350.0
+SO-72160,Coastal Stores,25080.0
+SO-72161,Vivid Appliances,10400.0
+SO-72162,Lakeview Household,5880.0
+SO-72163,Garden City Traders,19120.0
+SO-72164,Vivid Household,11340.0
+SO-72165,Pearl City Electricals,20800.0
+SO-72166,Garden City Stores,35920.0
+SO-72167,Royal Home Mart,40720.0
+SO-72168,Palani Stores,14280.0
+SO-72169,Palani Electricals,2940.0
+SO-72170,Bharani Household,31350.0
+SO-72171,Temple Town Electricals,28350.0
+SO-72172,Orchid Electricals,5200.0
+SO-72173,Lakeview Electricals,15600.0
+SO-72174,Anbu Appliances,13000.0
+SO-72175,Sunrise Household,39000.0
+SO-72176,Anbu Appliances,11200.0
+SO-72177,Royal Stores,12720.0
+SO-72178,Pearl City Electricals,26940.0
+SO-72179,Bharani Appliances,14950.0
+SO-72180,Greenfield Electricals,22680.0
+SO-72181,Anbu Appliances,14950.0
+SO-72182,Nilgiri Appliances,3120.0
+SO-72183,Coastal Electricals,3360.0
+SO-72184,Lakeview Traders,4450.0
+SO-72185,Palani Traders,5400.0
+SO-72186,Temple Town Traders,67350.0
+SO-72187,Royal Appliances,35880.0
+SO-72188,Harbour Electricals,4450.0
+SO-72189,Pearl City Traders,17850.0
+SO-72190,Sri Lakshmi Electricals,9560.0
+SO-72191,Sunrise Home Mart,23850.0
+SO-72192,Hilltop Electricals,10400.0
+SO-72193,Coastal Household,9560.0
+SO-72194,Garden City Home Mart,26850.0
+SO-72195,Star Electricals,5400.0
+SO-72196,Temple Town Electricals,76350.0
+SO-72197,Lakeview Electricals,7120.0
+SO-72198,Lakeview Electricals,6750.0
+SO-72199,Coastal Appliances,2670.0
+SO-72200,Temple Town Appliances,31200.0
+SO-72201,Temple Town Traders,23920.0
+SO-72202,Royal Electricals,4160.0
+SO-72203,Lakeview Stores,40720.0
+SO-72204,Lakeview Appliances,1350.0
+SO-72205,Blue Moon Household,26000.0
+SO-72206,Sunrise Home Mart,11340.0
+SO-72207,Anbu Traders,13000.0
+SO-72208,Metro Electricals,11200.0
+SO-72209,Hilltop Household,10450.0
+SO-72210,Hilltop Appliances,3570.0
+SO-72211,Sri Lakshmi Stores,8950.0
+SO-72212,Nilgiri Home Mart,13350.0
+SO-72213,Sri Lakshmi Electricals,7950.0
+SO-72214,Metro Electricals,3920.0
+SO-72215,Sunrise Traders,39000.0
+SO-72216,Greenfield Traders,5400.0
+SO-72217,Metro Stores,3280.0
+SO-72218,Anbu Appliances,14340.0
+SO-72219,Harbour Electricals,7800.0
+SO-72220,Star Stores,6720.0
+SO-72221,Temple Town Electricals,26000.0
+SO-72222,Harbour Traders,6560.0
+SO-72223,Temple Town Stores,28350.0
+SO-72224,Sri Lakshmi Electricals,4450.0
+SO-72225,Palani Appliances,7840.0
+SO-72226,Hilltop Stores,5670.0
+SO-72227,Royal Appliances,11200.0
+SO-72228,Lakeview Stores,15900.0
+SO-72229,Temple Town Appliances,5600.0
+SO-72230,Star Traders,5670.0
+SO-72231,Greenfield Electricals,4920.0
+SO-72232,Vivid Stores,16800.0
+SO-72233,Garden City Stores,40720.0
+SO-72234,Sunrise Electricals,5400.0
+SO-72235,Temple Town Traders,10680.0
+SO-72236,Sri Lakshmi Home Mart,3280.0
+SO-72237,Coastal Appliances,2670.0
+SO-72238,Metro Stores,6720.0
+SO-72239,Greenfield Appliances,3600.0
+SO-72240,Sri Lakshmi Home Mart,9520.0
+SO-72241,Pearl City Traders,7800.0
+SO-72242,Temple Town Electricals,3280.0
+SO-72243,Vivid Stores,21480.0
+SO-72244,Garden City Appliances,6720.0
+SO-72245,Royal Stores,9560.0
+SO-72246,Royal Stores,4100.0
+SO-72247,Royal Stores,17940.0
+SO-72248,Harbour Electricals,8960.0
+SO-72249,Garden City Home Mart,23850.0
+SO-72250,Vivid Traders,15270.0
+SO-72251,Temple Town Household,9450.0
+SO-72252,Harbour Traders,7800.0
+SO-72253,Coastal Electricals,9840.0
+SO-72254,Royal Home Mart,15600.0
+SO-72255,Temple Town Traders,2670.0
+SO-72256,Royal Home Mart,40720.0
+SO-72257,Pearl City Household,7800.0
+SO-72258,Temple Town Traders,7120.0
+SO-72259,Palani Home Mart,11960.0
+SO-72260,Metro Electricals,3560.0
+SO-72261,Bharani Stores,14280.0
+SO-72262,Palani Home Mart,15600.0
+SO-72263,Temple Town Home Mart,3600.0
+SO-72264,Temple Town Traders,44900.0
+SO-72265,Sunrise Household,8900.0
+SO-72266,Star Electricals,31350.0
+SO-72267,Coastal Home Mart,4770.0
+SO-72268,Bharani Electricals,17850.0
+SO-72269,Star Stores,5400.0
+SO-72270,Sri Lakshmi Household,7840.0
+SO-72271,Vivid Electricals,7800.0
+SO-72272,Vivid Traders,10400.0
+SO-72273,Lakeview Household,4450.0
+SO-72274,Sunrise Traders,7170.0
+SO-72275,Coastal Electricals,6720.0
+SO-72276,Coastal Appliances,8970.0
+SO-72277,Star Appliances,5370.0
+SO-72278,Coastal Appliances,7160.0
+SO-72279,Hilltop Appliances,20360.0
+SO-72280,Blue Moon Home Mart,7170.0
+SO-72281,Nilgiri Stores,19080.0
+SO-72282,Palani Home Mart,4760.0
+SO-72283,Garden City Stores,22450.0
+SO-72284,Star Home Mart,12540.0
+SO-72285,Blue Moon Traders,12480.0
+SO-72286,Royal Appliances,7800.0
+SO-72287,Sunrise Stores,22680.0
+SO-72288,Blue Moon Appliances,23920.0
+SO-72289,Star Home Mart,9560.0
+SO-72290,Coastal Stores,13000.0
+SO-72291,Metro Traders,8970.0
+SO-72292,Anbu Stores,6240.0
+SO-72293,Palani Household,4900.0
+SO-72294,Sunrise Electricals,28680.0
+SO-72295,Vivid Traders,16720.0
+SO-72296,Royal Stores,23920.0
+SO-72297,Temple Town Household,7120.0
+SO-72298,Sunrise Home Mart,5200.0
+SO-72299,Greenfield Home Mart,9540.0
+SO-72300,Blue Moon Electricals,23850.0
+SO-72301,Anbu Home Mart,31350.0
+SO-72302,Royal Appliances,6720.0
+SO-72303,Garden City Stores,7950.0
+SO-72304,Orchid Electricals,29900.0
+SO-72305,Royal Stores,4500.0
+SO-72306,Lakeview Household,19080.0
+SO-72307,Palani Household,13470.0
+SO-72308,Orchid Household,17850.0
+SO-72309,Nilgiri Home Mart,17940.0
+SO-72310,Vivid Household,13440.0
+SO-72311,Pearl City Home Mart,10400.0
+SO-72312,Bharani Electricals,8900.0
+SO-72313,Pearl City Stores,22450.0
+SO-72314,Sri Lakshmi Electricals,14280.0
+SO-72315,Vivid Electricals,9840.0
+SO-72316,Nilgiri Electricals,2940.0
+SO-72317,Coastal Electricals,5600.0
+SO-72318,Coastal Household,19120.0
+SO-72319,Star Traders,9840.0
+SO-72320,Lakeview Traders,9540.0
+SO-72321,Lakeview Household,12480.0
+SO-72322,Coastal Appliances,8950.0
+SO-72323,Palani Stores,22450.0
+SO-72324,Sri Lakshmi Appliances,8960.0
+SO-72325,Star Appliances,2670.0
+SO-72326,Temple Town Stores,12720.0
+SO-72327,Temple Town Home Mart,11900.0
+SO-72328,Anbu Home Mart,4450.0
+SO-72329,Sri Lakshmi Household,19120.0
+SO-72330,Vivid Household,2460.0
+SO-72331,Sunrise Electricals,61080.0
+SO-72332,Lakeview Appliances,13350.0
+SO-72333,Palani Household,8970.0
+SO-72334,Greenfield Traders,4480.0
+SO-72335,Sunrise Home Mart,4760.0
+SO-72336,Pearl City Household,15600.0
+SO-72337,Nilgiri Traders,25080.0
+SO-72338,Star Traders,10400.0
+SO-72339,Metro Traders,11960.0
+SO-72340,Garden City Stores,35920.0
+SO-72341,Orchid Electricals,9840.0
+SO-72342,Lakeview Household,14280.0
+SO-72343,Bharani Appliances,10680.0
+SO-72344,Blue Moon Stores,3600.0
+SO-72345,Royal Home Mart,7560.0
+SO-72346,Lakeview Appliances,76350.0
+SO-72347,Star Home Mart,40720.0
+SO-72348,Palani Electricals,1800.0
+SO-72349,Blue Moon Electricals,4160.0
+SO-72350,Royal Appliances,5200.0
+SO-72351,Lakeview Stores,2670.0
+SO-72352,Blue Moon Electricals,2250.0
+SO-72353,Coastal Stores,15600.0
+SO-72354,Sri Lakshmi Stores,2460.0
+SO-72355,Pearl City Household,4920.0
+SO-72356,Orchid Household,17850.0
+SO-72357,Sri Lakshmi Traders,25450.0
+SO-72358,Blue Moon Stores,11900.0
+SO-72359,Temple Town Stores,35850.0
+SO-72360,Lakeview Electricals,7800.0
+SO-72361,Sri Lakshmi Electricals,4450.0
+SO-72362,Sunrise Household,20800.0
+SO-72363,Pearl City Stores,6750.0
+SO-72364,Royal Appliances,2700.0
+SO-72365,Hilltop Appliances,44900.0
+SO-72366,Lakeview Home Mart,9520.0
+SO-72367,Hilltop Household,23850.0
+SO-72368,Sri Lakshmi Home Mart,11760.0
+SO-72369,Blue Moon Appliances,28680.0
+SO-72370,Garden City Home Mart,12480.0
+SO-72371,Coastal Electricals,4920.0
+SO-72372,Star Home Mart,13000.0
+SO-72373,Royal Electricals,23850.0
+SO-72374,Vivid Traders,44850.0
+SO-72375,Temple Town Electricals,20900.0
+SO-72376,Garden City Home Mart,17900.0
+SO-72377,Orchid Electricals,11200.0
+SO-72378,Sunrise Household,4500.0
+SO-72379,Royal Appliances,14700.0
+SO-72380,Lakeview Electricals,11960.0
+SO-72381,Pearl City Traders,15900.0
+SO-72382,Greenfield Household,14700.0
+SO-72383,Garden City Home Mart,26940.0
+SO-72384,Hilltop Appliances,10680.0
+SO-72385,Vivid Home Mart,26000.0
+SO-72386,Hilltop Electricals,13440.0
+SO-72387,Palani Household,13440.0
+SO-72388,Lakeview Appliances,12720.0
+SO-72389,Blue Moon Stores,4450.0
+SO-72390,Star Traders,35880.0
+SO-72391,Temple Town Traders,31200.0
+SO-72392,Vivid Appliances,2250.0
+SO-72393,Coastal Appliances,11960.0
+SO-72394,Bharani Stores,31200.0
+SO-72395,Garden City Home Mart,4770.0
+SO-72396,Sunrise Electricals,11340.0
+SO-72397,Garden City Household,13470.0
+SO-72398,Greenfield Home Mart,3570.0
+SO-72399,Anbu Appliances,76350.0
+SO-72400,Star Home Mart,7950.0
+SO-72401,Pearl City Household,11340.0
+SO-72402,Metro Traders,8320.0
+SO-72403,Nilgiri Appliances,28680.0
+SO-72404,Blue Moon Home Mart,2700.0
+SO-72405,Sri Lakshmi Traders,10400.0
+SO-72406,Nilgiri Stores,7120.0
+SO-72407,Nilgiri Home Mart,26000.0
+SO-72408,Vivid Traders,10740.0
+SO-72409,Sri Lakshmi Household,6750.0
+SO-72410,Orchid Household,5950.0
+SO-72411,Garden City Home Mart,39000.0
+SO-72412,Star Home Mart,20800.0
+SO-72413,Temple Town Stores,10450.0
+SO-72414,Sunrise Electricals,10450.0
+SO-72415,Metro Household,2460.0
+SO-72416,Garden City Household,1800.0
+SO-72417,Pearl City Traders,14280.0
+SO-72418,Hilltop Electricals,2250.0
+SO-72419,Garden City Stores,8360.0
+SO-72420,Coastal Home Mart,15600.0
+SO-72421,Royal Electricals,20800.0
+SO-72422,Sunrise Household,44900.0
+SO-72423,Blue Moon Appliances,26940.0
+SO-72424,Nilgiri Electricals,28350.0
+SO-72425,Bharani Household,11950.0
+SO-72426,Metro Stores,39000.0
+SO-72427,Blue Moon Electricals,4900.0
+SO-72428,Metro Traders,35920.0
+SO-72429,Bharani Appliances,28680.0
+SO-72430,Pearl City Electricals,25450.0
+SO-72431,Blue Moon Home Mart,13000.0
+SO-72432,Hilltop Household,40720.0
+SO-72433,Nilgiri Electricals,9840.0
+SO-72434,Sri Lakshmi Electricals,3120.0
+SO-72435,Nilgiri Home Mart,3280.0
+SO-72436,Anbu Traders,25450.0
+SO-72437,Vivid Appliances,29900.0
+SO-72438,Nilgiri Household,4480.0
+SO-72439,Vivid Traders,50900.0
+SO-72440,Harbour Household,10450.0
+SO-72441,Lakeview Household,3360.0
+SO-72442,Metro Stores,4160.0
+SO-72443,Star Home Mart,8950.0
+SO-72444,Lakeview Household,3120.0
+SO-72445,Nilgiri Home Mart,8320.0
+SO-72446,Royal Appliances,29900.0
+SO-72447,Blue Moon Electricals,10680.0
+SO-72448,Pearl City Traders,3600.0
+SO-72449,Blue Moon Home Mart,5950.0
+SO-72450,Sri Lakshmi Appliances,20360.0
+SO-72451,Coastal Appliances,8200.0
+SO-72452,Pearl City Traders,6240.0
+SO-72453,Blue Moon Electricals,35920.0
+SO-72454,Vivid Appliances,23850.0
+SO-72455,Palani Traders,12720.0
+SO-72456,Bharani Appliances,6240.0
+SO-72457,Anbu Appliances,14280.0
+SO-72458,Lakeview Home Mart,44900.0
+SO-72459,Temple Town Appliances,2250.0
+SO-72460,Garden City Home Mart,3360.0
+SO-72461,Sri Lakshmi Stores,6750.0
+SO-72462,Vivid Appliances,15270.0
+SO-72463,Garden City Stores,9540.0
+SO-72464,Lakeview Stores,23850.0
+SO-72465,Star Stores,28680.0
+SO-72466,Royal Appliances,26000.0
+SO-72467,Star Home Mart,16800.0
+SO-72468,Orchid Household,23920.0
+SO-72469,Sunrise Home Mart,12480.0
+SO-72470,Palani Home Mart,26940.0
+SO-72471,Bharani Stores,4920.0
+SO-72472,Sunrise Home Mart,7840.0
+SO-72473,Temple Town Home Mart,17900.0
+SO-72474,Lakeview Electricals,35920.0
+SO-72475,Nilgiri Appliances,4770.0
+SO-72476,Temple Town Electricals,14950.0
+SO-72477,Greenfield Stores,11900.0
+SO-72478,Sunrise Household,15600.0
+SO-72479,Anbu Appliances,14950.0
+SO-72480,Sri Lakshmi Stores,7160.0
+SO-72481,Blue Moon Traders,22450.0
+SO-72482,Vivid Household,29900.0
+SO-72483,Palani Home Mart,9540.0
+SO-72484,Vivid Traders,14700.0
+SO-72485,Sunrise Traders,4480.0
+SO-72486,Orchid Home Mart,7800.0
+SO-72487,Sunrise Household,15900.0
+SO-72488,Sunrise Electricals,9840.0
+SO-72489,Anbu Electricals,17960.0
+SO-72490,Coastal Traders,6720.0
+SO-72491,Harbour Appliances,8200.0
+SO-72492,Sri Lakshmi Stores,25080.0
+SO-72493,Pearl City Traders,5400.0
+SO-72494,Lakeview Electricals,11950.0
+SO-72495,Harbour Traders,9520.0
+SO-72496,Sri Lakshmi Electricals,9840.0
+SO-72497,Greenfield Stores,10450.0
+SO-72498,Sunrise Electricals,11200.0
+SO-72499,Garden City Home Mart,12480.0
+SO-72500,Bharani Household,23900.0
+SO-72501,Blue Moon Electricals,9540.0
+SO-72502,Orchid Appliances,9560.0
+SO-72503,Blue Moon Stores,10400.0
+SO-72504,Blue Moon Home Mart,67350.0
+SO-72505,Sri Lakshmi Home Mart,2700.0
+SO-72506,Anbu Electricals,2670.0
+SO-72507,Pearl City Electricals,14700.0
+SO-72508,Vivid Electricals,3600.0
+SO-72509,Royal Home Mart,5600.0
+SO-72510,Garden City Household,15600.0
+SO-72511,Royal Electricals,3570.0
+SO-72512,Temple Town Household,15270.0
+SO-72513,Anbu Household,13440.0
+SO-72514,Pearl City Appliances,8970.0
+SO-72515,Royal Appliances,11950.0
+SO-72516,Sri Lakshmi Home Mart,16720.0
+SO-72517,Sri Lakshmi Stores,2700.0
+SO-72518,Lakeview Stores,26000.0
+SO-72519,Harbour Home Mart,35880.0
+SO-72520,Temple Town Household,15270.0
+SO-72521,Coastal Stores,26940.0
+SO-72522,Sri Lakshmi Stores,4770.0
+SO-72523,Palani Electricals,3560.0
+SO-72524,Pearl City Stores,4100.0
+SO-72525,Pearl City Traders,5340.0
+SO-72526,Temple Town Electricals,8950.0
+SO-72527,Palani Home Mart,7170.0
+SO-72528,Garden City Stores,17850.0
+SO-72529,Coastal Electricals,4450.0
+SO-72530,Palani Stores,14320.0
+SO-72531,Sunrise Appliances,1800.0
+SO-72532,Pearl City Stores,11950.0
+SO-72533,Palani Electricals,12540.0
+SO-72534,Hilltop Appliances,14950.0
+SO-72535,Nilgiri Appliances,40720.0
+SO-72536,Blue Moon Household,14280.0
+SO-72537,Lakeview Household,7170.0
+SO-72538,Sri Lakshmi Stores,76350.0
+SO-72539,Pearl City Electricals,35920.0
+SO-72540,Hilltop Household,5950.0
+SO-72541,Metro Home Mart,15270.0
+SO-72542,Vivid Household,2670.0
+SO-72543,Star Household,9450.0
+SO-72544,Palani Household,6560.0
+SO-72545,Star Appliances,2940.0
+SO-72546,Hilltop Household,31200.0
+SO-72547,Vivid Electricals,8950.0
+SO-72548,Sunrise Home Mart,4450.0
+SO-72549,Anbu Stores,7140.0
+SO-72550,Royal Appliances,61080.0
+SO-72551,Royal Home Mart,44900.0
+SO-72552,Lakeview Appliances,7800.0
+SO-72553,Coastal Traders,7170.0
+SO-72554,Temple Town Home Mart,76350.0
+SO-72555,Sri Lakshmi Home Mart,2700.0
+SO-72556,Greenfield Stores,9560.0
+SO-72557,Star Traders,16720.0
+SO-72558,Garden City Traders,31200.0
+SO-72559,Harbour Electricals,7840.0
+SO-72560,Greenfield Stores,5880.0
+SO-72561,Vivid Appliances,11340.0
+SO-72562,Anbu Household,4500.0
+SO-72563,Blue Moon Traders,8950.0
+SO-72564,Garden City Home Mart,22680.0
+SO-72565,Hilltop Household,23920.0
+SO-72566,Metro Household,5370.0
+SO-72567,Garden City Stores,8960.0
+SO-72568,Sunrise Electricals,10450.0
+SO-72569,Nilgiri Electricals,5400.0
+SO-72570,Lakeview Appliances,17940.0
+SO-72571,Anbu Appliances,3560.0
+SO-72572,Lakeview Stores,31350.0
+SO-72573,Nilgiri Home Mart,5600.0
+SO-72574,Coastal Electricals,35920.0
+SO-72575,Lakeview Household,25080.0
+SO-72576,Anbu Appliances,29900.0
+SO-72577,Harbour Home Mart,20900.0
+SO-72578,Palani Home Mart,6270.0
+SO-72579,Vivid Appliances,26940.0
+SO-72580,Harbour Appliances,3120.0
+SO-72581,Sri Lakshmi Home Mart,26000.0
+SO-72582,Blue Moon Household,7560.0
+SO-72583,Metro Traders,6750.0
+SO-72584,Bharani Electricals,4900.0
+SO-72585,Palani Traders,25450.0
+SO-72586,Royal Stores,18900.0
+SO-72587,Lakeview Stores,17940.0
+SO-72588,Orchid Electricals,11200.0
+SO-72589,Sri Lakshmi Home Mart,19080.0
+SO-72590,Bharani Traders,7560.0
+SO-72591,Pearl City Stores,3570.0
+SO-72592,Bharani Electricals,23850.0
+SO-72593,Lakeview Appliances,35880.0
+SO-72594,Garden City Household,15270.0
+SO-72595,Garden City Home Mart,3280.0
+SO-72596,Lakeview Stores,20360.0
+SO-72597,Hilltop Traders,12480.0
+SO-72598,Star Home Mart,50900.0
+SO-72599,Harbour Appliances,50900.0
+SO-72600,Pearl City Traders,28350.0
+SO-72601,Palani Household,11900.0
+SO-72602,Blue Moon Appliances,9450.0
+SO-72603,Nilgiri Appliances,4480.0
+SO-72604,Pearl City Traders,1350.0
+SO-72605,Anbu Home Mart,18900.0
+SO-72606,Nilgiri Appliances,12540.0
+SO-72607,Harbour Traders,4900.0
+SO-72608,Nilgiri Household,14340.0
+SO-72609,Lakeview Household,8360.0
+SO-72610,Nilgiri Household,7120.0
+SO-72611,Anbu Household,35880.0
+SO-72612,Star Home Mart,2670.0
+SO-72613,Harbour Appliances,8950.0
+SO-72614,Vivid Appliances,12480.0
+SO-72615,Palani Appliances,4920.0
+SO-72616,Royal Stores,25450.0
+SO-72617,Lakeview Stores,4450.0
+SO-72618,Greenfield Electricals,5950.0
+SO-72619,Anbu Appliances,4920.0
+SO-72620,Metro Electricals,7840.0
+SO-72621,Garden City Stores,28680.0
+SO-72622,Star Appliances,8360.0
+SO-72623,Sri Lakshmi Stores,4500.0
+SO-72624,Hilltop Home Mart,4920.0
+SO-72625,Temple Town Traders,12540.0
+SO-72626,Orchid Traders,22680.0
+SO-72627,Royal Appliances,3560.0
+SO-72628,Royal Household,11960.0
+SO-72629,Nilgiri Home Mart,7950.0
+SO-72630,Lakeview Stores,12540.0

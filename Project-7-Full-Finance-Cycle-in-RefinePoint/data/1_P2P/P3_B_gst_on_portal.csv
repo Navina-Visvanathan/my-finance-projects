@@ -1,0 +1,1062 @@
+Reference,Supplier,Portal_Line,Amount
+S23-MPR1531,Marina Properties Pvt Ltd,T00001,21600.0
+S21-TC1214,Trident Cartons Pvt Ltd,T00002,340.0
+S02-BPE1327,Bluepeak Electricals Pvt Ltd,T00003,2008.8
+S01-KA26271479,Kaveri Appliances Pvt Ltd,T00004,1674.0
+S01-KA26271480,Kaveri Appliances Pvt Ltd,T00005,1339.2
+S06-RHP1591,Redwood Home Products LLP,T00006,5857.25
+S06-RHP1593,Redwood Home Products LLP,T00007,2124.95
+S08-SDG1861,Silverline Domestic Goods,T00008,5054.4
+S08-SDG1865,Silverline Domestic Goods,T00009,3110.4
+S11-THP1568,Tungabhadra Homeware Pvt Ltd,T00010,4968.0
+S12-BHI1803,Bright Hearth Industries LLP,T00011,3996.0
+S15-EGA1152,Eastern Ghat Appliances,T00012,2419.2
+S16-MHT1302,Monsoon Home Tech Pvt Ltd,T00013,2721.6
+S18-NFD1246,Northfield Domestic LLP,T00014,5805.0
+S04-SKT1134,Sunbeam Kitchen Tech Pvt Ltd,T00015,2235.6
+S05-CBE1736,Coral Bay Electronics Pvt Ltd,T00016,7992.0
+S11-THP1567,Tungabhadra Homeware Pvt Ltd,T00017,17280.0
+S11-THP1569,Tungabhadra Homeware Pvt Ltd,T00018,1674.0
+S01-KA26271482,Kaveri Appliances Pvt Ltd,T00019,2721.6
+S02-BPE1329,Bluepeak Electricals Pvt Ltd,T00020,3618.0
+S05-1088,Coral Bay Electronics Pvt Ltd,T00021,11145.6
+S07-VEW1162,Vaigai Electro Works Pvt Ltd,T00022,4995.0
+S20-1088,Palmgrove Packaging,T00023,630.0
+S21-TC1215,Trident Cartons Pvt Ltd,T00024,725.0
+S21-TC1217,Trident Cartons Pvt Ltd,T00025,435.0
+S06-RHP1596,Redwood Home Products LLP,T00026,2920.45
+S08-SDG1869,Silverline Domestic Goods,T00027,6393.6
+S17-CKT1869,Copper Kettle Traders,T00028,11826.0
+S21-TC1216,Trident Cartons Pvt Ltd,T00029,870.0
+S25-RM1067,R. Murugan Repairs,T00030,1854.0
+S06-RHP1600,Redwood Home Products LLP,T00031,4640.39
+S07-VEW1164,Vaigai Electro Works Pvt Ltd,T00032,6048.0
+S10-MSE1244,Morning Star Electricals,T00033,6966.0
+S10-MSE1243,Morning Star Electricals,T00034,4212.0
+S15-EGA1155,Eastern Ghat Appliances,T00035,1944.0
+S01-KA26271485,Kaveri Appliances Pvt Ltd,T00036,2898.0
+S02-BPE1330,Bluepeak Electricals Pvt Ltd,T00037,23040.0
+S04-SKT1138,Sunbeam Kitchen Tech Pvt Ltd,T00038,11145.6
+S05-CBE1737,Coral Bay Electronics Pvt Ltd,T00039,4147.2
+S05-CBE1742,Coral Bay Electronics Pvt Ltd,T00040,6966.0
+S13-LLK1436,Lotus Lane Kitchenware,T00041,4665.6
+S16-MHT1306,Monsoon Home Tech Pvt Ltd,T00042,23040.0
+S18-NFD1248,Northfield Domestic LLP,T00043,6966.0
+S21-TC1218,Trident Cartons Pvt Ltd,T00044,630.0
+S21-TC1221,Trident Cartons Pvt Ltd,T00045,425.0
+S30-AS1024,Anand Signs,T00046,3330.0
+S02-BPE1334,Bluepeak Electricals Pvt Ltd,T00047,2106.0
+S02-BPE1338,Bluepeak Electricals Pvt Ltd,T00048,5054.4
+S05-CBE1738,Coral Bay Electronics Pvt Ltd,T00049,3715.2
+S06-RHP1603,Redwood Home Products LLP,T00050,1699.96
+S08-SDG1872,Silverline Domestic Goods,T00051,9590.4
+S10-MSE1239,Morning Star Electricals,T00052,13932.0
+S10-MSE1246,Morning Star Electricals,T00053,4644.0
+S17-CKT1871,Copper Kettle Traders,T00054,7884.0
+S20-PP1664,Palmgrove Packaging,T00055,170.0
+S01-KA26271489,Kaveri Appliances Pvt Ltd,T00056,2070.0
+S07-VEW1163,Vaigai Electro Works Pvt Ltd,T00057,2754.65
+S09-PA261112,Peacock Appliances Pvt Ltd,T00058,5994.0
+S11-THP1571,Tungabhadra Homeware Pvt Ltd,T00059,4017.6
+S11-THP1581,Tungabhadra Homeware Pvt Ltd,T00060,3729.6
+S14-GCE1726,Granite City Electricals Pvt Ltd,T00061,5805.0
+S18-NFD1252,Northfield Domestic LLP,T00062,4644.0
+S21-TC1228,Trident Cartons Pvt Ltd,T00063,348.0
+S27-CN1704,Cloudnest IT Support Pvt Ltd,T00064,5040.0
+S05-CBE1745,Coral Bay Electronics Pvt Ltd,T00065,15480.0
+S06-RHP1606,Redwood Home Products LLP,T00066,1699.96
+S08-SDG1875,Silverline Domestic Goods,T00067,3369.6
+S09-PA261107,Peacock Appliances Pvt Ltd,T00068,5788.8
+S11-THP1574,Tungabhadra Homeware Pvt Ltd,T00069,6393.6
+S11-THP1573,Tungabhadra Homeware Pvt Ltd,T00070,2678.4
+S12-BHI1807,Bright Hearth Industries LLP,T00071,13824.0
+S06-RHP1601,Redwood Home Products LLP,T00072,3314.57
+S12-BHI1809,Bright Hearth Industries LLP,T00073,3996.0
+S18-NFD1254,Northfield Domestic LLP,T00074,23040.0
+S21-TC1224,Trident Cartons Pvt Ltd,T00075,870.0
+S24-SLC1193,Swiftline Couriers Pvt Ltd,T00076,5904.0
+S01-KA26271490,Kaveri Appliances Pvt Ltd,T00077,1684.8
+S01-KA26271494,Kaveri Appliances Pvt Ltd,T00078,2721.6
+S04-SKT1141,Sunbeam Kitchen Tech Pvt Ltd,T00079,5572.8
+S09-PA261111,Peacock Appliances Pvt Ltd,T00080,8294.4
+S14-GCE1727,Granite City Electricals Pvt Ltd,T00081,2894.4
+S20-PP1667,Palmgrove Packaging,T00082,255.0
+S21-TC1230,Trident Cartons Pvt Ltd,T00083,232.0
+S03-NH1599,Nandi Homeware LLP,T00084,4795.2
+S07-VEW1165,Vaigai Electro Works Pvt Ltd,T00085,4644.0
+S08-SDG1873,Silverline Domestic Goods,T00086,7452.0
+S11-THP1587,Tungabhadra Homeware Pvt Ltd,T00087,9288.0
+S18-NFD1258,Northfield Domestic LLP,T00088,5418.0
+S02-BPE1342,Bluepeak Electricals Pvt Ltd,T00089,4341.6
+S02-BPE1346,Bluepeak Electricals Pvt Ltd,T00090,3110.4
+S03-NH1795,Nandi Homeware LLP,T00091,1863.0
+S04-SKT1143,Sunbeam Kitchen Tech Pvt Ltd,T00092,7992.0
+S06-RHP1610,Redwood Home Products LLP,T00093,2920.45
+S06-RHP1614,Redwood Home Products LLP,T00094,3399.93
+S07-VEW1168,Vaigai Electro Works Pvt Ltd,T00095,26280.0
+S10-MSE1250,Morning Star Electricals,T00096,13824.0
+S10-MSE1252,Morning Star Electricals,T00097,1674.0
+S11-THP1585,Tungabhadra Homeware Pvt Ltd,T00098,2664.0
+S20-PP1669,Palmgrove Packaging,T00099,170.0
+S21-TC1233,Trident Cartons Pvt Ltd,T00100,204.0
+S26-ID1462,"Iyer & Dsouza, Chartered Accountants",T00101,4320.0
+S03-1088,Nandi Homeware LLP,T00102,5184.0
+S03-NH1606,Nandi Homeware LLP,T00103,7884.0
+S11-THP1577,Tungabhadra Homeware Pvt Ltd,T00104,4262.4
+S18-NFD1261,Northfield Domestic LLP,T00105,3870.0
+S22-BXW1897,Boxwell Packaging LLP,T00106,580.0
+S01-KA26271496,Kaveri Appliances Pvt Ltd,T00107,2527.2
+S04-SKT1144,Sunbeam Kitchen Tech Pvt Ltd,T00108,3024.0
+S16-MHT1310,Monsoon Home Tech Pvt Ltd,T00109,9638.35
+S17-CKT1875,Copper Kettle Traders,T00110,7452.0
+S17-CKT1877,Copper Kettle Traders,T00111,1209.6
+S18-NFD1264,Northfield Domestic LLP,T00112,11145.6
+S25-RM1070,R. Murugan Repairs,T00113,2880.0
+S02-BPE1349,Bluepeak Electricals Pvt Ltd,T00114,5994.0
+S05-CBE1747,Coral Bay Electronics Pvt Ltd,T00115,5572.8
+S08-SDG1877,Silverline Domestic Goods,T00116,8280.0
+S08-SDG1883,Silverline Domestic Goods,T00117,1296.0
+S12-BHI1812,Bright Hearth Industries LLP,T00118,3348.0
+S14-GCE1728,Granite City Electricals Pvt Ltd,T00119,3618.0
+S14-GCE1730,Granite City Electricals Pvt Ltd,T00120,8683.2
+S15-EGA1159,Eastern Ghat Appliances,T00121,5572.8
+S21-TC1235,Trident Cartons Pvt Ltd,T00122,136.0
+S02-BPE1354,Bluepeak Electricals Pvt Ltd,T00123,2106.0
+S02-BPE1352,Bluepeak Electricals Pvt Ltd,T00124,9990.0
+S03-NH1604,Nandi Homeware LLP,T00125,15768.0
+S03-NH1607,Nandi Homeware LLP,T00126,3996.0
+S11-THP1588,Tungabhadra Homeware Pvt Ltd,T00127,3726.0
+S14-GCE1732,Granite City Electricals Pvt Ltd,T00128,3618.0
+S20-PP1672,Palmgrove Packaging,T00129,315.0
+S29-BW1233,Brightway Cleaning Pvt Ltd,T00130,8640.0
+S01-KA26271500,Kaveri Appliances Pvt Ltd,T00131,6393.6
+S03-NH1609,Nandi Homeware LLP,T00132,23652.0
+S06-RHP1620,Redwood Home Products LLP,T00133,3650.56
+S09-PA261115,Peacock Appliances Pvt Ltd,T00134,3225.6
+S10-MSE1253,Morning Star Electricals,T00135,5805.0
+S15-EGA1162,Eastern Ghat Appliances,T00136,3715.2
+S15-EGA1165,Eastern Ghat Appliances,T00137,1944.0
+S15-EGA1169,Eastern Ghat Appliances,T00138,1411.2
+S28-FC1204,Freshleaf Caterers,T00139,1800.0
+S08-SDG1879,Silverline Domestic Goods,T00140,4795.2
+S08-SDG1887,Silverline Domestic Goods,T00141,1036.8
+S08-SDG1888,Silverline Domestic Goods,T00142,5994.0
+S14-GCE1734,Granite City Electricals Pvt Ltd,T00143,9288.0
+S21-TC1238,Trident Cartons Pvt Ltd,T00144,630.0
+S22-BXW1898,Boxwell Packaging LLP,T00145,195.0
+S31-QL1365,Quickhands Loading LLP,T00146,4680.0
+S01-KA26271504,Kaveri Appliances Pvt Ltd,T00147,1674.0
+S06-RHP1621,Redwood Home Products LLP,T00148,1735.34
+S06-RHP1623,Redwood Home Products LLP,T00149,9371.59
+S24-SLC1195,Swiftline Couriers Pvt Ltd,T00150,6993.0
+S04-SKT1147,Sunbeam Kitchen Tech Pvt Ltd,T00151,2419.2
+S13-LLK1438,Lotus Lane Kitchenware,T00152,20736.0
+S01-KA26271512,Kaveri Appliances Pvt Ltd,T00153,558.0
+S04-SKT1149,Sunbeam Kitchen Tech Pvt Ltd,T00154,9990.0
+S06-RHP1624,Redwood Home Products LLP,T00155,6247.73
+S06-RHP1630,Redwood Home Products LLP,T00156,9734.83
+S08-SDG1894,Silverline Domestic Goods,T00157,5616.0
+S08-SDG1891,Silverline Domestic Goods,T00158,3996.0
+S09-PA261119,Peacock Appliances Pvt Ltd,T00159,2304.0
+S09-PA261128,Peacock Appliances Pvt Ltd,T00160,7236.0
+S12-BHI1817,Bright Hearth Industries LLP,T00161,1490.4
+S12-BHI1813,Bright Hearth Industries LLP,T00162,20736.0
+S15-EGA1171,Eastern Ghat Appliances,T00163,1008.0
+S05-CBE1748,Coral Bay Electronics Pvt Ltd,T00164,4644.0
+S08-SDG1895,Silverline Domestic Goods,T00165,3369.6
+S14-GCE1738,Granite City Electricals Pvt Ltd,T00166,2894.4
+S22-BXW1903,Boxwell Packaging LLP,T00167,390.0
+S22-BXW1902,Boxwell Packaging LLP,T00168,130.0
+S23-MPR1534,Marina Properties Pvt Ltd,T00169,21600.0
+S03-NH1612,Nandi Homeware LLP,T00170,23040.0
+S03-NH1611,Nandi Homeware LLP,T00171,5994.0
+S06-RHP1632,Redwood Home Products LLP,T00172,9943.7
+S07-VEW1172,Vaigai Electro Works Pvt Ltd,T00173,837.0
+S07-VEW1178,Vaigai Electro Works Pvt Ltd,T00174,11988.0
+S09-PA261126,Peacock Appliances Pvt Ltd,T00175,3212.78
+S13-LLK1441,Lotus Lane Kitchenware,T00176,2332.8
+S22-BXW1907,Boxwell Packaging LLP,T00177,425.0
+S22-BXW1910,Boxwell Packaging LLP,T00178,195.0
+S01-KA26271508,Kaveri Appliances Pvt Ltd,T00179,3196.8
+S01-KA26271514,Kaveri Appliances Pvt Ltd,T00180,2268.0
+S04-SKT1153,Sunbeam Kitchen Tech Pvt Ltd,T00181,5994.0
+S06-RHP1617,Redwood Home Products LLP,T00182,7301.12
+S06-RHP1627,Redwood Home Products LLP,T00183,2920.45
+S08-SDG1889,Silverline Domestic Goods,T00184,4212.0
+S09-PA261122,Peacock Appliances Pvt Ltd,T00185,4341.6
+S09-PA261132,Peacock Appliances Pvt Ltd,T00186,2764.8
+S13-LLK1439,Lotus Lane Kitchenware,T00187,8683.2
+S14-GCE1739,Granite City Electricals Pvt Ltd,T00188,6393.6
+S17-CKT1881,Copper Kettle Traders,T00189,1209.6
+S17-CKT1883,Copper Kettle Traders,T00190,3024.0
+S01-KA26271518,Kaveri Appliances Pvt Ltd,T00191,4212.0
+S07-VEW1179,Vaigai Electro Works Pvt Ltd,T00192,1339.2
+S13-LLK1443,Lotus Lane Kitchenware,T00193,1555.2
+S01-KA26271513,Kaveri Appliances Pvt Ltd,T00194,446.4
+S03-NH1616,Nandi Homeware LLP,T00195,26280.0
+S11-THP1589,Tungabhadra Homeware Pvt Ltd,T00196,13932.0
+S12-BHI1824,Bright Hearth Industries LLP,T00197,1339.2
+S18-NFD1266,Northfield Domestic LLP,T00198,3628.8
+S22-BXW1912,Boxwell Packaging LLP,T00199,130.0
+S02-BPE1358,Bluepeak Electricals Pvt Ltd,T00200,1965.6
+S02-BPE1361,Bluepeak Electricals Pvt Ltd,T00201,5817.74
+S05-CBE1749,Coral Bay Electronics Pvt Ltd,T00202,5572.8
+S07-VEW1181,Vaigai Electro Works Pvt Ltd,T00203,3628.8
+S07-VEW1186,Vaigai Electro Works Pvt Ltd,T00204,5443.2
+S12-BHI1821,Bright Hearth Industries LLP,T00205,4017.6
+S16-MHT1313,Monsoon Home Tech Pvt Ltd,T00206,1490.4
+S18-NFD1270,Northfield Domestic LLP,T00207,20736.0
+S03-NH1615,Nandi Homeware LLP,T00208,11988.0
+S04-SKT1154,Sunbeam Kitchen Tech Pvt Ltd,T00209,2235.6
+S07-VEW1185,Vaigai Electro Works Pvt Ltd,T00210,7992.0
+S09-PA261135,Peacock Appliances Pvt Ltd,T00211,10656.0
+S12-BHI1825,Bright Hearth Industries LLP,T00212,13320.0
+S20-PP1673,Palmgrove Packaging,T00213,170.0
+S22-BXW1909,Boxwell Packaging LLP,T00214,525.0
+S22-BXW1916,Boxwell Packaging LLP,T00215,390.0
+S25-RM1074,R. Murugan Repairs,T00216,2952.0
+S01-KA26271521,Kaveri Appliances Pvt Ltd,T00217,2686.44
+S01-KA26271523,Kaveri Appliances Pvt Ltd,T00218,5616.0
+S03-NH1617,Nandi Homeware LLP,T00219,26280.0
+S03-NH1623,Nandi Homeware LLP,T00220,9590.4
+S03-NH1620,Nandi Homeware LLP,T00221,5805.0
+S07-VEW1190,Vaigai Electro Works Pvt Ltd,T00222,5219.78
+S12-BHI1826,Bright Hearth Industries LLP,T00223,5760.0
+S13-LLK1446,Lotus Lane Kitchenware,T00224,8640.0
+S22-BXW1918,Boxwell Packaging LLP,T00225,170.0
+S01-KA26271526,Kaveri Appliances Pvt Ltd,T00226,2527.2
+S03-NH1627,Nandi Homeware LLP,T00227,3110.4
+S03-NH1634,Nandi Homeware LLP,T00228,7992.0
+S03-NH1640,Nandi Homeware LLP,T00229,1555.2
+S03-NH1621,Nandi Homeware LLP,T00230,5184.0
+S07-VEW1196,Vaigai Electro Works Pvt Ltd,T00231,5994.0
+S13-LLK1447,Lotus Lane Kitchenware,T00232,6912.0
+S18-NFD1267,Northfield Domestic LLP,T00233,9990.0
+S20-PP1678,Palmgrove Packaging,T00234,210.0
+S02-BPE1359,Bluepeak Electricals Pvt Ltd,T00235,1404.0
+S03-NH1631,Nandi Homeware LLP,T00236,8640.0
+S04-SKT1158,Sunbeam Kitchen Tech Pvt Ltd,T00237,7452.0
+S04-SKT1162,Sunbeam Kitchen Tech Pvt Ltd,T00238,6210.0
+S14-GCE1741,Granite City Electricals Pvt Ltd,T00239,1674.0
+S15-EGA1175,Eastern Ghat Appliances,T00240,5184.0
+S18-NFD1274,Northfield Domestic LLP,T00241,11145.6
+S02-BPE1364,Bluepeak Electricals Pvt Ltd,T00242,1944.0
+S06-RHP1633,Redwood Home Products LLP,T00243,675.63
+S07-VEW1193,Vaigai Electro Works Pvt Ltd,T00244,7884.0
+S14-GCE1744,Granite City Electricals Pvt Ltd,T00245,5788.8
+S20-PP1679,Palmgrove Packaging,T00246,870.0
+S27-CN1705,Cloudnest IT Support Pvt Ltd,T00247,5040.0
+S02-BPE1366,Bluepeak Electricals Pvt Ltd,T00248,2232.0
+S02-BPE1369,Bluepeak Electricals Pvt Ltd,T00249,3369.6
+S03-NH1644,Nandi Homeware LLP,T00250,13320.0
+S05-CBE1755,Coral Bay Electronics Pvt Ltd,T00251,4159.64
+S08-SDG1896,Silverline Domestic Goods,T00252,2484.0
+S10-MSE1258,Morning Star Electricals,T00253,1684.8
+S20-PP1676,Palmgrove Packaging,T00254,195.0
+S01-KA26271530,Kaveri Appliances Pvt Ltd,T00255,2008.8
+S03-NH1637,Nandi Homeware LLP,T00256,5328.0
+S05-CBE1751,Coral Bay Electronics Pvt Ltd,T00257,3618.0
+S10-MSE1254,Morning Star Electricals,T00258,2232.0
+S12-BHI1833,Bright Hearth Industries LLP,T00259,4968.0
+S12-BHI1830,Bright Hearth Industries LLP,T00260,4608.0
+S15-EGA1177,Eastern Ghat Appliances,T00261,9288.0
+S18-NFD1277,Northfield Domestic LLP,T00262,4644.0
+S24-SLC1198,Swiftline Couriers Pvt Ltd,T00263,6210.0
+S01-KA26271532,Kaveri Appliances Pvt Ltd,T00264,2106.0
+S02-BPE1372,Bluepeak Electricals Pvt Ltd,T00265,1684.8
+S06-RHP1636,Redwood Home Products LLP,T00266,675.63
+S13-LLK1448,Lotus Lane Kitchenware,T00267,1339.2
+S14-GCE1747,Granite City Electricals Pvt Ltd,T00268,4644.0
+S22-BXW1920,Boxwell Packaging LLP,T00269,290.0
+S05-CBE1759,Coral Bay Electronics Pvt Ltd,T00270,12347.64
+S05-CBE1761,Coral Bay Electronics Pvt Ltd,T00271,5788.8
+S07-VEW1197,Vaigai Electro Works Pvt Ltd,T00272,7430.4
+S09-PA261136,Peacock Appliances Pvt Ltd,T00273,2232.0
+S10-MSE1262,Morning Star Electricals,T00274,3618.0
+S15-EGA1180,Eastern Ghat Appliances,T00275,11668.05
+S16-MHT1316,Monsoon Home Tech Pvt Ltd,T00276,7992.0
+S18-NFD1279,Northfield Domestic LLP,T00277,7430.4
+S01-KA26271533,Kaveri Appliances Pvt Ltd,T00278,2484.0
+S06-RHP1643,Redwood Home Products LLP,T00279,9943.7
+S09-PA261139,Peacock Appliances Pvt Ltd,T00280,15768.0
+S15-EGA1179,Eastern Ghat Appliances,T00281,6192.0
+S20-PP1682,Palmgrove Packaging,T00282,435.0
+S22-BXW1923,Boxwell Packaging LLP,T00283,525.0
+S26-ID1466,"Iyer & Dsouza, Chartered Accountants",T00284,4320.0
+S02-BPE1373,Bluepeak Electricals Pvt Ltd,T00285,2106.0
+S03-NH1648,Nandi Homeware LLP,T00286,1944.0
+S17-CKT1884,Copper Kettle Traders,T00287,1519.56
+S21-TC1241,Trident Cartons Pvt Ltd,T00288,260.0
+S02-BPE1378,Bluepeak Electricals Pvt Ltd,T00289,13824.0
+S04-SKT1163,Sunbeam Kitchen Tech Pvt Ltd,T00290,2419.2
+S04-SKT1166,Sunbeam Kitchen Tech Pvt Ltd,T00291,8640.0
+S04-SKT1174,Sunbeam Kitchen Tech Pvt Ltd,T00292,4015.98
+S17-CKT1888,Copper Kettle Traders,T00293,6210.0
+S25-RM1075,R. Murugan Repairs,T00294,1890.0
+S02-BPE1381,Bluepeak Electricals Pvt Ltd,T00295,6912.0
+S04-SKT1170,Sunbeam Kitchen Tech Pvt Ltd,T00296,5572.8
+S05-CBE1767,Coral Bay Electronics Pvt Ltd,T00297,3456.0
+S05-CBE1768,Coral Bay Electronics Pvt Ltd,T00298,8335.87
+S08-SDG1898,Silverline Domestic Goods,T00299,6210.0
+S12-BHI1837,Bright Hearth Industries LLP,T00300,4536.0
+S21-TC1242,Trident Cartons Pvt Ltd,T00301,255.0
+S02-BPE1377,Bluepeak Electricals Pvt Ltd,T00302,1684.8
+S05-CBE1765,Coral Bay Electronics Pvt Ltd,T00303,6912.0
+S05-CBE1773,Coral Bay Electronics Pvt Ltd,T00304,5788.8
+S11-THP1592,Tungabhadra Homeware Pvt Ltd,T00305,4464.0
+S12-BHI1839,Bright Hearth Industries LLP,T00306,2721.6
+S13-LLK1449,Lotus Lane Kitchenware,T00307,1688.4
+S16-MHT1315,Monsoon Home Tech Pvt Ltd,T00308,17280.0
+S16-MHT1318,Monsoon Home Tech Pvt Ltd,T00309,3726.0
+S18-NFD1280,Northfield Domestic LLP,T00310,5994.0
+S28-FC1206,Freshleaf Caterers,T00311,1800.0
+S29-BW1234,Brightway Cleaning Pvt Ltd,T00312,8640.0
+S01-KA26271537,Kaveri Appliances Pvt Ltd,T00313,6259.68
+S05-CBE1775,Coral Bay Electronics Pvt Ltd,T00314,7992.0
+S16-MHT1320,Monsoon Home Tech Pvt Ltd,T00315,13824.0
+S01-KA26271534,Kaveri Appliances Pvt Ltd,T00316,2008.8
+S02-BPE1388,Bluepeak Electricals Pvt Ltd,T00317,2332.8
+S03-NH1652,Nandi Homeware LLP,T00318,9288.0
+S04-SKT1176,Sunbeam Kitchen Tech Pvt Ltd,T00319,1209.6
+S06-RHP1644,Redwood Home Products LLP,T00320,23864.87
+S06-RHP1646,Redwood Home Products LLP,T00321,1351.25
+S15-EGA1184,Eastern Ghat Appliances,T00322,3110.4
+S22-BXW1925,Boxwell Packaging LLP,T00323,510.0
+S31-QL1366,Quickhands Loading LLP,T00324,4680.0
+S01-KA26271539,Kaveri Appliances Pvt Ltd,T00325,2106.0
+S01-KA26271541,Kaveri Appliances Pvt Ltd,T00326,1343.22
+S04-SKT1182,Sunbeam Kitchen Tech Pvt Ltd,T00327,4644.0
+S08-SDG1902,Silverline Domestic Goods,T00328,5616.0
+S14-GCE1748,Granite City Electricals Pvt Ltd,T00329,7884.0
+S24-SLC1201,Swiftline Couriers Pvt Ltd,T00330,6903.0
+S04-SKT1179,Sunbeam Kitchen Tech Pvt Ltd,T00331,1209.6
+S12-BHI1843,Bright Hearth Industries LLP,T00332,3726.0
+S14-GCE1756,Granite City Electricals Pvt Ltd,T00333,15768.0
+S14-GCE1760,Granite City Electricals Pvt Ltd,T00334,7992.0
+S16-MHT1323,Monsoon Home Tech Pvt Ltd,T00335,3726.0
+S11-THP1602,Tungabhadra Homeware Pvt Ltd,T00336,3726.0
+S13-LLK1450,Lotus Lane Kitchenware,T00337,1206.0
+S14-GCE1750,Granite City Electricals Pvt Ltd,T00338,4341.6
+S15-EGA1186,Eastern Ghat Appliances,T00339,4032.0
+S20-PP1685,Palmgrove Packaging,T00340,126.0
+S22-BXW1928,Boxwell Packaging LLP,T00341,195.0
+S05-CBE1779,Coral Bay Electronics Pvt Ltd,T00342,8031.96
+S06-RHP1650,Redwood Home Products LLP,T00343,26516.52
+S09-PA261143,Peacock Appliances Pvt Ltd,T00344,7992.0
+S11-THP1598,Tungabhadra Homeware Pvt Ltd,T00345,2980.8
+S13-LLK1453,Lotus Lane Kitchenware,T00346,17280.0
+S14-GCE1754,Granite City Electricals Pvt Ltd,T00347,2678.4
+S16-MHT1322,Monsoon Home Tech Pvt Ltd,T00348,9216.0
+S23-MPR1538,Marina Properties Pvt Ltd,T00349,21600.0
+S06-RHP1653,Redwood Home Products LLP,T00350,8761.35
+S22-BXW1932,Boxwell Packaging LLP,T00351,390.0
+S01-KA26271544,Kaveri Appliances Pvt Ltd,T00352,5281.85
+S02-BPE1384,Bluepeak Electricals Pvt Ltd,T00353,2232.0
+S03-NH1660,Nandi Homeware LLP,T00354,23652.0
+S04-SKT1183,Sunbeam Kitchen Tech Pvt Ltd,T00355,7452.0
+S11-THP1603,Tungabhadra Homeware Pvt Ltd,T00356,6912.0
+S17-CKT1892,Copper Kettle Traders,T00357,5184.0
+S02-BPE1392,Bluepeak Electricals Pvt Ltd,T00358,3369.6
+S02-BPE1393,Bluepeak Electricals Pvt Ltd,T00359,20736.0
+S04-SKT1185,Sunbeam Kitchen Tech Pvt Ltd,T00360,1209.6
+S04-SKT1196,Sunbeam Kitchen Tech Pvt Ltd,T00361,7992.0
+S08-SDG1904,Silverline Domestic Goods,T00362,2527.2
+S10-MSE1266,Morning Star Electricals,T00363,1562.4
+S14-GCE1764,Granite City Electricals Pvt Ltd,T00364,5054.4
+S18-NFD1282,Northfield Domestic LLP,T00365,1684.8
+S20-PP1686,Palmgrove Packaging,T00366,84.0
+S03-NH1656,Nandi Homeware LLP,T00367,2332.8
+S04-SKT1189,Sunbeam Kitchen Tech Pvt Ltd,T00368,9288.0
+S06-RHP1658,Redwood Home Products LLP,T00369,4685.8
+S18-NFD1285,Northfield Domestic LLP,T00370,17280.0
+S22-BXW1935,Boxwell Packaging LLP,T00371,315.0
+S02-BPE1394,Bluepeak Electricals Pvt Ltd,T00372,8640.0
+S04-SKT1192,Sunbeam Kitchen Tech Pvt Ltd,T00373,7452.0
+S06-RHP1657,Redwood Home Products LLP,T00374,3399.93
+S07-VEW1203,Vaigai Electro Works Pvt Ltd,T00375,1674.0
+S07-VEW1204,Vaigai Electro Works Pvt Ltd,T00376,11826.0
+S15-EGA1188,Eastern Ghat Appliances,T00377,4968.0
+S15-EGA1190,Eastern Ghat Appliances,T00378,4644.0
+S01-KA26271549,Kaveri Appliances Pvt Ltd,T00379,3348.0
+S03-NH1662,Nandi Homeware LLP,T00380,17280.0
+S04-SKT1198,Sunbeam Kitchen Tech Pvt Ltd,T00381,2116.8
+S07-VEW1208,Vaigai Electro Works Pvt Ltd,T00382,1684.8
+S12-BHI1845,Bright Hearth Industries LLP,T00383,2678.4
+S13-LLK1456,Lotus Lane Kitchenware,T00384,1814.4
+S16-MHT1326,Monsoon Home Tech Pvt Ltd,T00385,8683.2
+S20-PP1688,Palmgrove Packaging,T00386,210.0
+S22-BXW1938,Boxwell Packaging LLP,T00387,325.0
+S07-VEW1207,Vaigai Electro Works Pvt Ltd,T00388,7884.0
+S08-SDG1907,Silverline Domestic Goods,T00389,4017.6
+S09-PA261146,Peacock Appliances Pvt Ltd,T00390,2331.0
+S12-BHI1844,Bright Hearth Industries LLP,T00391,20736.0
+S20-PP1690,Palmgrove Packaging,T00392,260.0
+S25-RM1076,R. Murugan Repairs,T00393,1782.0
+S07-VEW1199,Vaigai Electro Works Pvt Ltd,T00394,3369.6
+S10-MSE1267,Morning Star Electricals,T00395,1116.0
+S11-THP1607,Tungabhadra Homeware Pvt Ltd,T00396,4968.0
+S18-NFD1287,Northfield Domestic LLP,T00397,2268.0
+S01-KA26271556,Kaveri Appliances Pvt Ltd,T00398,837.0
+S01-KA26271552,Kaveri Appliances Pvt Ltd,T00399,1512.0
+S02-BPE1399,Bluepeak Electricals Pvt Ltd,T00400,2008.8
+S05-CBE1785,Coral Bay Electronics Pvt Ltd,T00401,4644.0
+S07-VEW1210,Vaigai Electro Works Pvt Ltd,T00402,9288.0
+S08-SDG1911,Silverline Domestic Goods,T00403,4995.0
+S08-SDG1918,Silverline Domestic Goods,T00404,1339.2
+S12-BHI1848,Bright Hearth Industries LLP,T00405,1785.6
+S17-CKT1896,Copper Kettle Traders,T00406,4147.2
+S30-AS1025,Anand Signs,T00407,4320.0
+S02-BPE1396,Bluepeak Electricals Pvt Ltd,T00408,3369.6
+S05-CBE1781,Coral Bay Electronics Pvt Ltd,T00409,12384.0
+S08-SDG1915,Silverline Domestic Goods,T00410,2106.0
+S11-THP1608,Tungabhadra Homeware Pvt Ltd,T00411,9288.0
+S22-BXW1940,Boxwell Packaging LLP,T00412,525.0
+S05-CBE1789,Coral Bay Electronics Pvt Ltd,T00413,17280.0
+S09-PA261147,Peacock Appliances Pvt Ltd,T00414,1665.0
+S09-PA261152,Peacock Appliances Pvt Ltd,T00415,8294.4
+S12-BHI1852,Bright Hearth Industries LLP,T00416,4017.6
+S13-LLK1457,Lotus Lane Kitchenware,T00417,1209.6
+S13-LLK1458,Lotus Lane Kitchenware,T00418,4341.6
+S15-EGA1198,Eastern Ghat Appliances,T00419,2894.4
+S16-MHT1330,Monsoon Home Tech Pvt Ltd,T00420,8280.0
+S20-PP1693,Palmgrove Packaging,T00421,435.0
+S21-TC1247,Trident Cartons Pvt Ltd,T00422,390.0
+S01-KA26271560,Kaveri Appliances Pvt Ltd,T00423,2397.6
+S01-KA26271555,Kaveri Appliances Pvt Ltd,T00424,1209.6
+S04-SKT1200,Sunbeam Kitchen Tech Pvt Ltd,T00425,1512.0
+S04-SKT1205,Sunbeam Kitchen Tech Pvt Ltd,T00426,5572.8
+S05-CBE1788,Coral Bay Electronics Pvt Ltd,T00427,9648.0
+S07-VEW1212,Vaigai Electro Works Pvt Ltd,T00428,4536.0
+S09-PA261151,Peacock Appliances Pvt Ltd,T00429,6393.6
+S10-MSE1270,Morning Star Electricals,T00430,4017.6
+S13-LLK1454,Lotus Lane Kitchenware,T00431,9648.0
+S15-EGA1194,Eastern Ghat Appliances,T00432,4032.0
+S27-CN1706,Cloudnest IT Support Pvt Ltd,T00433,5040.0
+S05-CBE1797,Coral Bay Electronics Pvt Ltd,T00434,7992.0
+S18-NFD1288,Northfield Domestic LLP,T00435,6912.0
+S18-NFD1291,Northfield Domestic LLP,T00436,5616.0
+S24-SLC1205,Swiftline Couriers Pvt Ltd,T00437,7560.0
+S03-NH1799,Nandi Homeware LLP,T00438,1490.4
+S04-SKT1201,Sunbeam Kitchen Tech Pvt Ltd,T00439,2484.0
+S04-SKT1209,Sunbeam Kitchen Tech Pvt Ltd,T00440,8640.0
+S05-CBE1793,Coral Bay Electronics Pvt Ltd,T00441,4995.0
+S05-CBE1798,Coral Bay Electronics Pvt Ltd,T00442,20736.0
+S06-RHP1661,Redwood Home Products LLP,T00443,4380.67
+S07-VEW1215,Vaigai Electro Works Pvt Ltd,T00444,6048.0
+S18-NFD1295,Northfield Domestic LLP,T00445,11610.0
+S01-KA26271567,Kaveri Appliances Pvt Ltd,T00446,3196.8
+S03-NH1669,Nandi Homeware LLP,T00447,1864.8
+S06-RHP1665,Redwood Home Products LLP,T00448,4380.67
+S09-PA261154,Peacock Appliances Pvt Ltd,T00449,9990.0
+S10-MSE1268,Morning Star Electricals,T00450,13824.0
+S10-MSE1272,Morning Star Electricals,T00451,9648.0
+S12-BHI1853,Bright Hearth Industries LLP,T00452,2343.6
+S15-EGA1199,Eastern Ghat Appliances,T00453,4471.2
+S01-KA26271568,Kaveri Appliances Pvt Ltd,T00454,1004.4
+S02-BPE1397,Bluepeak Electricals Pvt Ltd,T00455,3110.4
+S03-NH1666,Nandi Homeware LLP,T00456,13320.0
+S04-SKT1208,Sunbeam Kitchen Tech Pvt Ltd,T00457,5994.0
+S07-VEW1216,Vaigai Electro Works Pvt Ltd,T00458,6048.0
+S07-VEW1220,Vaigai Electro Works Pvt Ltd,T00459,5572.8
+S12-BHI1857,Bright Hearth Industries LLP,T00460,4471.2
+S12-BHI1859,Bright Hearth Industries LLP,T00461,13320.0
+S15-EGA1200,Eastern Ghat Appliances,T00462,4644.0
+S21-TC1250,Trident Cartons Pvt Ltd,T00463,290.0
+S22-BXW1944,Boxwell Packaging LLP,T00464,525.0
+S22-BXW1946,Boxwell Packaging LLP,T00465,525.0
+S01-KA26271563,Kaveri Appliances Pvt Ltd,T00466,1598.4
+S03-NH1670,Nandi Homeware LLP,T00467,1332.0
+S26-ID1469,"Iyer & Dsouza, Chartered Accountants",T00468,4320.0
+S01-KA26271570,Kaveri Appliances Pvt Ltd,T00469,4212.0
+S02-BPE1400,Bluepeak Electricals Pvt Ltd,T00470,6912.0
+S02-BPE1404,Bluepeak Electricals Pvt Ltd,T00471,8640.0
+S03-NH1674,Nandi Homeware LLP,T00472,10656.0
+S04-SKT1207,Sunbeam Kitchen Tech Pvt Ltd,T00473,3715.2
+S04-SKT1210,Sunbeam Kitchen Tech Pvt Ltd,T00474,2419.2
+S04-SKT1214,Sunbeam Kitchen Tech Pvt Ltd,T00475,13320.0
+S07-VEW1224,Vaigai Electro Works Pvt Ltd,T00476,2721.6
+S17-CKT1899,Copper Kettle Traders,T00477,1814.4
+S18-NFD1297,Northfield Domestic LLP,T00478,4212.0
+S20-PP1695,Palmgrove Packaging,T00479,340.0
+S25-RM1077,R. Murugan Repairs,T00480,2214.0
+S01-KA26271569,Kaveri Appliances Pvt Ltd,T00481,1339.2
+S05-CBE1800,Coral Bay Electronics Pvt Ltd,T00482,13824.0
+S07-VEW1221,Vaigai Electro Works Pvt Ltd,T00483,2721.6
+S07-VEW1228,Vaigai Electro Works Pvt Ltd,T00484,3369.6
+S12-BHI1854,Bright Hearth Industries LLP,T00485,1674.0
+S22-BXW1949,Boxwell Packaging LLP,T00486,255.0
+S03-NH1676,Nandi Homeware LLP,T00487,10368.0
+S03-NH1680,Nandi Homeware LLP,T00488,26280.0
+S05-CBE1802,Coral Bay Electronics Pvt Ltd,T00489,11610.0
+S05-CBE1806,Coral Bay Electronics Pvt Ltd,T00490,4159.64
+S10-MSE1276,Morning Star Electricals,T00491,2008.8
+S12-BHI1860,Bright Hearth Industries LLP,T00492,1674.0
+S12-BHI1862,Bright Hearth Industries LLP,T00493,1490.4
+S14-GCE1765,Granite City Electricals Pvt Ltd,T00494,13932.0
+S15-EGA1203,Eastern Ghat Appliances,T00495,2894.4
+S29-BW1236,Brightway Cleaning Pvt Ltd,T00496,8640.0
+S08-SDG1921,Silverline Domestic Goods,T00497,11988.0
+S28-FC1210,Freshleaf Caterers,T00498,1800.0
+S01-KA26271576,Kaveri Appliances Pvt Ltd,T00499,669.6
+S08-SDG1922,Silverline Domestic Goods,T00500,3330.0
+S08-SDG1930,Silverline Domestic Goods,T00501,3996.0
+S09-PA261156,Peacock Appliances Pvt Ltd,T00502,5994.0
+S10-MSE1280,Morning Star Electricals,T00503,1339.2
+S20-PP1696,Palmgrove Packaging,T00504,870.0
+S01-KA26271573,Kaveri Appliances Pvt Ltd,T00505,5443.2
+S04-SKT1218,Sunbeam Kitchen Tech Pvt Ltd,T00506,4471.2
+S04-SKT1221,Sunbeam Kitchen Tech Pvt Ltd,T00507,4968.0
+S06-RHP1667,Redwood Home Products LLP,T00508,11714.49
+S11-THP1611,Tungabhadra Homeware Pvt Ltd,T00509,8640.0
+S12-BHI1865,Bright Hearth Industries LLP,T00510,2721.6
+S12-BHI1868,Bright Hearth Industries LLP,T00511,5788.8
+S31-QL1370,Quickhands Loading LLP,T00512,4680.0
+S01-KA26271572,Kaveri Appliances Pvt Ltd,T00513,5616.0
+S02-BPE1408,Bluepeak Electricals Pvt Ltd,T00514,1944.0
+S05-CBE1810,Coral Bay Electronics Pvt Ltd,T00515,11610.0
+S08-SDG1926,Silverline Domestic Goods,T00516,2664.0
+S08-SDG1936,Silverline Domestic Goods,T00517,9990.0
+S11-THP1610,Tungabhadra Homeware Pvt Ltd,T00518,3105.0
+S14-GCE1768,Granite City Electricals Pvt Ltd,T00519,15480.0
+S16-MHT1331,Monsoon Home Tech Pvt Ltd,T00520,6912.0
+S20-PP1699,Palmgrove Packaging,T00521,630.0
+S24-SLC1206,Swiftline Couriers Pvt Ltd,T00522,8037.0
+S06-RHP1669,Redwood Home Products LLP,T00523,4511.44
+S07-VEW1232,Vaigai Electro Works Pvt Ltd,T00524,837.0
+S11-THP1612,Tungabhadra Homeware Pvt Ltd,T00525,11610.0
+S13-LLK1462,Lotus Lane Kitchenware,T00526,2332.8
+S21-TC1254,Trident Cartons Pvt Ltd,T00527,315.0
+S22-BXW1951,Boxwell Packaging LLP,T00528,260.0
+S01-KA26271577,Kaveri Appliances Pvt Ltd,T00529,4795.2
+S02-BPE1411,Bluepeak Electricals Pvt Ltd,T00530,7236.0
+S06-RHP1677,Redwood Home Products LLP,T00531,15909.91
+S07-VEW1230,Vaigai Electro Works Pvt Ltd,T00532,4212.0
+S08-SDG1932,Silverline Domestic Goods,T00533,7992.0
+S16-MHT1332,Monsoon Home Tech Pvt Ltd,T00534,1738.8
+S17-CKT1902,Copper Kettle Traders,T00535,11826.0
+S23-MPR1542,Marina Properties Pvt Ltd,T00536,21600.0
+S02-BPE1412,Bluepeak Electricals Pvt Ltd,T00537,1004.4
+S02-BPE1418,Bluepeak Electricals Pvt Ltd,T00538,1944.0
+S03-NH1684,Nandi Homeware LLP,T00539,3110.4
+S07-VEW1236,Vaigai Electro Works Pvt Ltd,T00540,4995.0
+S13-LLK1464,Lotus Lane Kitchenware,T00541,1814.4
+S15-EGA1206,Eastern Ghat Appliances,T00542,9725.18
+S22-BXW1954,Boxwell Packaging LLP,T00543,315.0
+S07-VEW1234,Vaigai Electro Works Pvt Ltd,T00544,23652.0
+S08-SDG1939,Silverline Domestic Goods,T00545,4017.6
+S10-MSE1282,Morning Star Electricals,T00546,1339.2
+S10-MSE1283,Morning Star Electricals,T00547,4017.6
+S11-THP1614,Tungabhadra Homeware Pvt Ltd,T00548,3348.0
+S14-GCE1772,Granite City Electricals Pvt Ltd,T00549,3376.8
+S15-EGA1210,Eastern Ghat Appliances,T00550,9648.0
+S16-MHT1334,Monsoon Home Tech Pvt Ltd,T00551,1242.0
+S02-BPE1416,Bluepeak Electricals Pvt Ltd,T00552,669.6
+S06-RHP1673,Redwood Home Products LLP,T00553,4511.44
+S06-RHP1678,Redwood Home Products LLP,T00554,1416.64
+S15-EGA1214,Eastern Ghat Appliances,T00555,3715.2
+S16-MHT1337,Monsoon Home Tech Pvt Ltd,T00556,10368.0
+S17-CKT1904,Copper Kettle Traders,T00557,6023.97
+S01-KA26271578,Kaveri Appliances Pvt Ltd,T00558,3196.8
+S01-KA26271580,Kaveri Appliances Pvt Ltd,T00559,837.0
+S11-THP1616,Tungabhadra Homeware Pvt Ltd,T00560,5805.0
+S22-BXW1962,Boxwell Packaging LLP,T00561,630.0
+S03-NH1685,Nandi Homeware LLP,T00562,9855.0
+S05-CBE1814,Coral Bay Electronics Pvt Ltd,T00563,5572.8
+S21-TC1258,Trident Cartons Pvt Ltd,T00564,580.0
+S22-BXW1965,Boxwell Packaging LLP,T00565,580.0
+S02-BPE1421,Bluepeak Electricals Pvt Ltd,T00566,4995.0
+S02-BPE1423,Bluepeak Electricals Pvt Ltd,T00567,3369.6
+S03-NH1687,Nandi Homeware LLP,T00568,23040.0
+S05-CBE1816,Coral Bay Electronics Pvt Ltd,T00569,4644.0
+S06-RHP1681,Redwood Home Products LLP,T00570,1133.31
+S08-SDG1944,Silverline Domestic Goods,T00571,6993.0
+S12-BHI1875,Bright Hearth Industries LLP,T00572,3726.0
+S14-GCE1775,Granite City Electricals Pvt Ltd,T00573,2412.0
+S14-GCE1779,Granite City Electricals Pvt Ltd,T00574,4212.0
+S17-CKT1907,Copper Kettle Traders,T00575,7452.0
+S22-BXW1958,Boxwell Packaging LLP,T00576,210.0
+S03-NH1691,Nandi Homeware LLP,T00577,2332.8
+S04-SKT1225,Sunbeam Kitchen Tech Pvt Ltd,T00578,3726.0
+S05-CBE1821,Coral Bay Electronics Pvt Ltd,T00579,20736.0
+S06-RHP1688,Redwood Home Products LLP,T00580,844.53
+S09-PA261160,Peacock Appliances Pvt Ltd,T00581,8294.4
+S17-CKT1908,Copper Kettle Traders,T00582,1814.4
+S20-PP1703,Palmgrove Packaging,T00583,255.0
+S22-BXW1969,Boxwell Packaging LLP,T00584,725.0
+S25-RM1078,R. Murugan Repairs,T00585,2844.0
+S04-SKT1227,Sunbeam Kitchen Tech Pvt Ltd,T00586,7452.0
+S05-CBE1818,Coral Bay Electronics Pvt Ltd,T00587,3618.0
+S06-RHP1685,Redwood Home Products LLP,T00588,15909.91
+S08-SDG1943,Silverline Domestic Goods,T00589,5054.4
+S01-KA26271583,Kaveri Appliances Pvt Ltd,T00590,5054.4
+S08-SDG1948,Silverline Domestic Goods,T00591,4995.0
+S13-LLK1468,Lotus Lane Kitchenware,T00592,23040.0
+S03-NH1692,Nandi Homeware LLP,T00593,11988.0
+S06-RHP1683,Redwood Home Products LLP,T00594,26516.52
+S06-RHP1693,Redwood Home Products LLP,T00595,1684.8
+S07-VEW1237,Vaigai Electro Works Pvt Ltd,T00596,15768.0
+S08-SDG1951,Silverline Domestic Goods,T00597,3726.0
+S09-PA261159,Peacock Appliances Pvt Ltd,T00598,11988.0
+S12-BHI1878,Bright Hearth Industries LLP,T00599,4341.6
+S14-GCE1781,Granite City Electricals Pvt Ltd,T00600,5788.8
+S17-CKT1909,Copper Kettle Traders,T00601,3024.0
+S22-BXW1970,Boxwell Packaging LLP,T00602,290.0
+S04-SKT1228,Sunbeam Kitchen Tech Pvt Ltd,T00603,4995.0
+S08-SDG1955,Silverline Domestic Goods,T00604,2527.2
+S18-NFD1298,Northfield Domestic LLP,T00605,7992.0
+S20-PP1704,Palmgrove Packaging,T00606,510.0
+S27-CN1708,Cloudnest IT Support Pvt Ltd,T00607,5040.0
+S01-KA26271587,Kaveri Appliances Pvt Ltd,T00608,4536.0
+S01-KA26271588,Kaveri Appliances Pvt Ltd,T00609,1004.4
+S02-BPE1424,Bluepeak Electricals Pvt Ltd,T00610,2232.0
+S03-NH1696,Nandi Homeware LLP,T00611,4795.2
+S06-RHP1684,Redwood Home Products LLP,T00612,15909.91
+S12-BHI1881,Bright Hearth Industries LLP,T00613,2894.4
+S12-BHI1883,Bright Hearth Industries LLP,T00614,9990.0
+S20-PP1710,Palmgrove Packaging,T00615,174.0
+S05-CBE1823,Coral Bay Electronics Pvt Ltd,T00616,8683.2
+S05-CBE1825,Coral Bay Electronics Pvt Ltd,T00617,2894.4
+S07-VEW1241,Vaigai Electro Works Pvt Ltd,T00618,5994.0
+S07-VEW1251,Vaigai Electro Works Pvt Ltd,T00619,4995.0
+S07-VEW1246,Vaigai Electro Works Pvt Ltd,T00620,13797.0
+S10-MSE1287,Morning Star Electricals,T00621,2678.4
+S11-THP1619,Tungabhadra Homeware Pvt Ltd,T00622,1339.2
+S20-PP1706,Palmgrove Packaging,T00623,510.0
+S24-SLC1207,Swiftline Couriers Pvt Ltd,T00624,6309.0
+S08-SDG1960,Silverline Domestic Goods,T00625,1449.0
+S12-BHI1887,Bright Hearth Industries LLP,T00626,3618.0
+S12-BHI1889,Bright Hearth Industries LLP,T00627,4471.2
+S17-CKT1912,Copper Kettle Traders,T00628,11988.0
+S20-PP1712,Palmgrove Packaging,T00629,306.0
+S08-SDG1957,Silverline Domestic Goods,T00630,5994.0
+S10-MSE1291,Morning Star Electricals,T00631,5805.0
+S10-MSE1293,Morning Star Electricals,T00632,13932.0
+S17-CKT1914,Copper Kettle Traders,T00633,3456.0
+S01-KA26271591,Kaveri Appliances Pvt Ltd,T00634,4017.6
+S02-BPE1428,Bluepeak Electricals Pvt Ltd,T00635,13824.0
+S03-NH1698,Nandi Homeware LLP,T00636,4995.0
+S03-NH1700,Nandi Homeware LLP,T00637,17280.0
+S06-RHP1692,Redwood Home Products LLP,T00638,5099.89
+S07-VEW1242,Vaigai Electro Works Pvt Ltd,T00639,2008.8
+S08-SDG1963,Silverline Domestic Goods,T00640,1035.0
+S17-CKT1918,Copper Kettle Traders,T00641,4147.2
+S22-BXW1972,Boxwell Packaging LLP,T00642,340.0
+S26-ID1470,"Iyer & Dsouza, Chartered Accountants",T00643,4320.0
+S07-VEW1248,Vaigai Electro Works Pvt Ltd,T00644,9855.0
+S09-PA261163,Peacock Appliances Pvt Ltd,T00645,5994.0
+S09-PA261166,Peacock Appliances Pvt Ltd,T00646,9216.0
+S11-THP1624,Tungabhadra Homeware Pvt Ltd,T00647,6912.0
+S11-THP1620,Tungabhadra Homeware Pvt Ltd,T00648,3348.0
+S12-BHI1892,Bright Hearth Industries LLP,T00649,2268.0
+S20-PP1711,Palmgrove Packaging,T00650,116.0
+S21-TC1262,Trident Cartons Pvt Ltd,T00651,252.0
+S02-BPE1430,Bluepeak Electricals Pvt Ltd,T00652,5054.4
+S02-BPE1431,Bluepeak Electricals Pvt Ltd,T00653,10368.0
+S02-BPE1435,Bluepeak Electricals Pvt Ltd,T00654,5054.4
+S04-SKT1231,Sunbeam Kitchen Tech Pvt Ltd,T00655,23040.0
+S05-CBE1827,Coral Bay Electronics Pvt Ltd,T00656,5529.6
+S06-RHP1695,Redwood Home Products LLP,T00657,15909.91
+S08-SDG1966,Silverline Domestic Goods,T00658,9990.0
+S10-MSE1297,Morning Star Electricals,T00659,3369.6
+S14-GCE1786,Granite City Electricals Pvt Ltd,T00660,1684.8
+S14-GCE1785,Granite City Electricals Pvt Ltd,T00661,23652.0
+S20-PP1714,Palmgrove Packaging,T00662,195.0
+S25-RM1082,R. Murugan Repairs,T00663,2466.0
+S04-SKT1235,Sunbeam Kitchen Tech Pvt Ltd,T00664,9288.0
+S08-SDG1969,Silverline Domestic Goods,T00665,9990.0
+S08-SDG1970,Silverline Domestic Goods,T00666,2332.8
+S10-MSE1299,Morning Star Electricals,T00667,6912.0
+S17-CKT1913,Copper Kettle Traders,T00668,3110.4
+S20-PP1713,Palmgrove Packaging,T00669,204.0
+S03-NH1704,Nandi Homeware LLP,T00670,9990.0
+S03-NH1708,Nandi Homeware LLP,T00671,4995.0
+S05-CBE1831,Coral Bay Electronics Pvt Ltd,T00672,9289.73
+S13-LLK1470,Lotus Lane Kitchenware,T00673,17280.0
+S29-BW1239,Brightway Cleaning Pvt Ltd,T00674,8640.0
+S01-KA26271592,Kaveri Appliances Pvt Ltd,T00675,1674.0
+S05-CBE1828,Coral Bay Electronics Pvt Ltd,T00676,4341.6
+S10-MSE1302,Morning Star Electricals,T00677,17280.0
+S11-THP1626,Tungabhadra Homeware Pvt Ltd,T00678,4968.0
+S21-TC1265,Trident Cartons Pvt Ltd,T00679,725.0
+S28-FC1213,Freshleaf Caterers,T00680,1800.0
+S01-KA26271595,Kaveri Appliances Pvt Ltd,T00681,5616.0
+S02-BPE1438,Bluepeak Electricals Pvt Ltd,T00682,3618.0
+S03-NH1711,Nandi Homeware LLP,T00683,3110.4
+S04-SKT1239,Sunbeam Kitchen Tech Pvt Ltd,T00684,4968.0
+S05-CBE1834,Coral Bay Electronics Pvt Ltd,T00685,3618.0
+S05-CBE1836,Coral Bay Electronics Pvt Ltd,T00686,7430.4
+S06-RHP1699,Redwood Home Products LLP,T00687,7028.69
+S09-PA261173,Peacock Appliances Pvt Ltd,T00688,5529.6
+S11-THP1630,Tungabhadra Homeware Pvt Ltd,T00689,10656.0
+S12-BHI1896,Bright Hearth Industries LLP,T00690,2235.6
+S14-GCE1784,Granite City Electricals Pvt Ltd,T00691,10656.0
+S21-TC1263,Trident Cartons Pvt Ltd,T00692,168.0
+S22-BXW1976,Boxwell Packaging LLP,T00693,725.0
+S31-QL1373,Quickhands Loading LLP,T00694,4680.0
+S02-BPE1441,Bluepeak Electricals Pvt Ltd,T00695,837.0
+S09-PA261175,Peacock Appliances Pvt Ltd,T00696,9990.0
+S15-EGA1218,Eastern Ghat Appliances,T00697,4968.0
+S16-MHT1339,Monsoon Home Tech Pvt Ltd,T00698,3105.0
+S20-PP1715,Palmgrove Packaging,T00699,390.0
+S24-SLC1208,Swiftline Couriers Pvt Ltd,T00700,7569.0
+S04-SKT1236,Sunbeam Kitchen Tech Pvt Ltd,T00701,13824.0
+S06-RHP1705,Redwood Home Products LLP,T00702,14057.39
+S06-RHP1706,Redwood Home Products LLP,T00703,7301.12
+S08-SDG1971,Silverline Domestic Goods,T00704,1824.66
+S09-PA261167,Peacock Appliances Pvt Ltd,T00705,8294.4
+S09-PA261169,Peacock Appliances Pvt Ltd,T00706,8683.2
+S12-BHI1900,Bright Hearth Industries LLP,T00707,1814.4
+S14-GCE1789,Granite City Electricals Pvt Ltd,T00708,3996.0
+S03-NH1715,Nandi Homeware LLP,T00709,7992.0
+S10-MSE1303,Morning Star Electricals,T00710,5805.0
+S01-KA26271597,Kaveri Appliances Pvt Ltd,T00711,669.6
+S03-NH1719,Nandi Homeware LLP,T00712,26280.0
+S06-RHP1702,Redwood Home Products LLP,T00713,4685.8
+S06-RHP1709,Redwood Home Products LLP,T00714,15909.91
+S13-LLK1472,Lotus Lane Kitchenware,T00715,3618.0
+S22-BXW1978,Boxwell Packaging LLP,T00716,170.0
+S08-SDG1974,Silverline Domestic Goods,T00717,5184.0
+S23-MPR1546,Marina Properties Pvt Ltd,T00718,21600.0
+S01-KA26271604,Kaveri Appliances Pvt Ltd,T00719,3726.0
+S02-BPE1445,Bluepeak Electricals Pvt Ltd,T00720,3996.0
+S02-BPE1447,Bluepeak Electricals Pvt Ltd,T00721,2527.2
+S03-NH1722,Nandi Homeware LLP,T00722,10368.0
+S04-SKT1245,Sunbeam Kitchen Tech Pvt Ltd,T00723,11145.6
+S05-CBE1839,Coral Bay Electronics Pvt Ltd,T00724,6966.0
+S06-RHP1713,Redwood Home Products LLP,T00725,7954.96
+S07-VEW1255,Vaigai Electro Works Pvt Ltd,T00726,5054.4
+S14-GCE1792,Granite City Electricals Pvt Ltd,T00727,15768.0
+S15-EGA1220,Eastern Ghat Appliances,T00728,2419.2
+S17-CKT1919,Copper Kettle Traders,T00729,3888.0
+S21-TC1269,Trident Cartons Pvt Ltd,T00730,525.0
+S22-BXW1982,Boxwell Packaging LLP,T00731,580.0
+S02-BPE1452,Bluepeak Electricals Pvt Ltd,T00732,7236.0
+S02-BPE1455,Bluepeak Electricals Pvt Ltd,T00733,13320.0
+S03-NH1721,Nandi Homeware LLP,T00734,3888.0
+S09-PA261177,Peacock Appliances Pvt Ltd,T00735,4147.2
+S11-THP1633,Tungabhadra Homeware Pvt Ltd,T00736,3196.8
+S13-LLK1474,Lotus Lane Kitchenware,T00737,3618.0
+S01-KA26271596,Kaveri Appliances Pvt Ltd,T00738,4017.6
+S01-KA26271608,Kaveri Appliances Pvt Ltd,T00739,1684.8
+S04-SKT1243,Sunbeam Kitchen Tech Pvt Ltd,T00740,1209.6
+S14-GCE1793,Granite City Electricals Pvt Ltd,T00741,9855.0
+S14-GCE1799,Granite City Electricals Pvt Ltd,T00742,16873.2
+S22-BXW1983,Boxwell Packaging LLP,T00743,170.0
+S01-KA26271601,Kaveri Appliances Pvt Ltd,T00744,1339.2
+S07-VEW1256,Vaigai Electro Works Pvt Ltd,T00745,11826.0
+S10-MSE1307,Morning Star Electricals,T00746,2948.4
+S10-MSE1310,Morning Star Electricals,T00747,15480.0
+S11-THP1638,Tungabhadra Homeware Pvt Ltd,T00748,4017.6
+S15-EGA1224,Eastern Ghat Appliances,T00749,1863.0
+S20-PP1721,Palmgrove Packaging,T00750,525.0
+S03-NH1725,Nandi Homeware LLP,T00751,8640.0
+S04-SKT1247,Sunbeam Kitchen Tech Pvt Ltd,T00752,5572.8
+S08-SDG1977,Silverline Domestic Goods,T00753,2527.2
+S12-BHI1902,Bright Hearth Industries LLP,T00754,13824.0
+S14-GCE1797,Granite City Electricals Pvt Ltd,T00755,11826.0
+S20-PP1719,Palmgrove Packaging,T00756,255.0
+S01-KA26271611,Kaveri Appliances Pvt Ltd,T00757,3105.0
+S02-BPE1450,Bluepeak Electricals Pvt Ltd,T00758,1684.8
+S02-BPE1456,Bluepeak Electricals Pvt Ltd,T00759,5184.0
+S04-SKT1249,Sunbeam Kitchen Tech Pvt Ltd,T00760,3726.0
+S04-SKT1252,Sunbeam Kitchen Tech Pvt Ltd,T00761,3726.0
+S06-RHP1717,Redwood Home Products LLP,T00762,2232.36
+S11-THP1634,Tungabhadra Homeware Pvt Ltd,T00763,1339.2
+S20-PP1720,Palmgrove Packaging,T00764,580.0
+S01-KA26271606,Kaveri Appliances Pvt Ltd,T00765,2484.0
+S02-BPE1460,Bluepeak Electricals Pvt Ltd,T00766,13320.0
+S03-NH1728,Nandi Homeware LLP,T00767,5994.0
+S10-MSE1309,Morning Star Electricals,T00768,2106.0
+S25-RM1085,R. Murugan Repairs,T00769,2016.0
+S03-NH1734,Nandi Homeware LLP,T00770,13426.56
+S06-RHP1715,Redwood Home Products LLP,T00771,1699.96
+S06-RHP1721,Redwood Home Products LLP,T00772,675.63
+S09-PA261183,Peacock Appliances Pvt Ltd,T00773,5788.8
+S09-PA261187,Peacock Appliances Pvt Ltd,T00774,3456.0
+S11-THP1644,Tungabhadra Homeware Pvt Ltd,T00775,6912.0
+S14-GCE1803,Granite City Electricals Pvt Ltd,T00776,4644.0
+S17-CKT1924,Copper Kettle Traders,T00777,5184.0
+S20-PP1725,Palmgrove Packaging,T00778,870.0
+S21-TC1273,Trident Cartons Pvt Ltd,T00779,725.0
+S30-AS1028,Anand Signs,T00780,2970.0
+S06-RHP1716,Redwood Home Products LLP,T00781,3399.93
+S09-PA261181,Peacock Appliances Pvt Ltd,T00782,2232.0
+S17-CKT1921,Copper Kettle Traders,T00783,11826.0
+S21-TC1275,Trident Cartons Pvt Ltd,T00784,153.0
+S22-BXW1985,Boxwell Packaging LLP,T00785,130.0
+S02-BPE1461,Bluepeak Electricals Pvt Ltd,T00786,2106.0
+S03-NH1739,Nandi Homeware LLP,T00787,11988.0
+S04-SKT1255,Sunbeam Kitchen Tech Pvt Ltd,T00788,4995.0
+S04-SKT1259,Sunbeam Kitchen Tech Pvt Ltd,T00789,2608.2
+S05-CBE1842,Coral Bay Electronics Pvt Ltd,T00790,23040.0
+S06-RHP1720,Redwood Home Products LLP,T00791,1013.44
+S08-SDG1983,Silverline Domestic Goods,T00792,1864.8
+S09-PA261188,Peacock Appliances Pvt Ltd,T00793,5994.0
+S03-NH1743,Nandi Homeware LLP,T00794,17280.0
+S05-CBE1843,Coral Bay Electronics Pvt Ltd,T00795,9648.0
+S06-RHP1731,Redwood Home Products LLP,T00796,8761.35
+S10-MSE1312,Morning Star Electricals,T00797,13824.0
+S11-THP1641,Tungabhadra Homeware Pvt Ltd,T00798,2235.6
+S27-CN1711,Cloudnest IT Support Pvt Ltd,T00799,5040.0
+S03-NH1732,Nandi Homeware LLP,T00800,13824.0
+S06-RHP1723,Redwood Home Products LLP,T00801,2920.45
+S12-BHI1905,Bright Hearth Industries LLP,T00802,2980.8
+S01-KA26271614,Kaveri Appliances Pvt Ltd,T00803,3996.0
+S02-BPE1465,Bluepeak Electricals Pvt Ltd,T00804,2232.0
+S03-NH1737,Nandi Homeware LLP,T00805,3110.4
+S04-SKT1262,Sunbeam Kitchen Tech Pvt Ltd,T00806,1863.0
+S10-MSE1314,Morning Star Electricals,T00807,2018.84
+S14-GCE1807,Granite City Electricals Pvt Ltd,T00808,7884.0
+S16-MHT1343,Monsoon Home Tech Pvt Ltd,T00809,9648.0
+S18-NFD1300,Northfield Domestic LLP,T00810,5994.0
+S21-TC1278,Trident Cartons Pvt Ltd,T00811,102.0
+S21-TC1283,Trident Cartons Pvt Ltd,T00812,870.0
+S24-SLC1210,Swiftline Couriers Pvt Ltd,T00813,6390.0
+S02-BPE1466,Bluepeak Electricals Pvt Ltd,T00814,837.0
+S04-SKT1257,Sunbeam Kitchen Tech Pvt Ltd,T00815,20736.0
+S05-CBE1845,Coral Bay Electronics Pvt Ltd,T00816,13824.0
+S07-VEW1263,Vaigai Electro Works Pvt Ltd,T00817,11145.6
+S20-PP1729,Palmgrove Packaging,T00818,340.0
+S21-TC1282,Trident Cartons Pvt Ltd,T00819,870.0
+S03-NH1801,Nandi Homeware LLP,T00820,2235.6
+S05-CBE1846,Coral Bay Electronics Pvt Ltd,T00821,3456.0
+S06-RHP1727,Redwood Home Products LLP,T00822,1503.81
+S07-VEW1260,Vaigai Electro Works Pvt Ltd,T00823,2268.0
+S08-SDG1979,Silverline Domestic Goods,T00824,5184.0
+S08-SDG1987,Silverline Domestic Goods,T00825,1332.0
+S10-MSE1318,Morning Star Electricals,T00826,837.0
+S13-LLK1475,Lotus Lane Kitchenware,T00827,2484.0
+S15-EGA1225,Eastern Ghat Appliances,T00828,9288.0
+S17-CKT1927,Copper Kettle Traders,T00829,5417.28
+S20-PP1732,Palmgrove Packaging,T00830,630.0
+S01-KA26271621,Kaveri Appliances Pvt Ltd,T00831,2116.8
+S01-KA26271625,Kaveri Appliances Pvt Ltd,T00832,7452.0
+S03-NH1744,Nandi Homeware LLP,T00833,3996.0
+S05-CBE1849,Coral Bay Electronics Pvt Ltd,T00834,3456.0
+S07-VEW1266,Vaigai Electro Works Pvt Ltd,T00835,7884.0
+S10-MSE1315,Morning Star Electricals,T00836,781.2
+S20-PP1734,Palmgrove Packaging,T00837,189.0
+S22-BXW1987,Boxwell Packaging LLP,T00838,315.0
+S26-ID1474,"Iyer & Dsouza, Chartered Accountants",T00839,4320.0
+S02-BPE1468,Bluepeak Electricals Pvt Ltd,T00840,5994.0
+S03-NH1746,Nandi Homeware LLP,T00841,3483.0
+S06-RHP1732,Redwood Home Products LLP,T00842,11932.43
+S07-VEW1265,Vaigai Electro Works Pvt Ltd,T00843,2008.8
+S03-NH1751,Nandi Homeware LLP,T00844,23040.0
+S05-CBE1847,Coral Bay Electronics Pvt Ltd,T00845,3715.2
+S15-EGA1229,Eastern Ghat Appliances,T00846,1814.4
+S16-MHT1344,Monsoon Home Tech Pvt Ltd,T00847,10368.0
+S18-NFD1304,Northfield Domestic LLP,T00848,6966.0
+S25-RM1086,R. Murugan Repairs,T00849,2394.0
+S02-BPE1474,Bluepeak Electricals Pvt Ltd,T00850,3154.9
+S08-SDG1990,Silverline Domestic Goods,T00851,2332.8
+S08-SDG1991,Silverline Domestic Goods,T00852,3996.0
+S10-MSE1317,Morning Star Electricals,T00853,558.0
+S10-MSE1319,Morning Star Electricals,T00854,1674.0
+S15-EGA1235,Eastern Ghat Appliances,T00855,1209.6
+S15-EGA1236,Eastern Ghat Appliances,T00856,3726.0
+S20-PP1735,Palmgrove Packaging,T00857,126.0
+S21-TC1286,Trident Cartons Pvt Ltd,T00858,390.0
+S29-BW1240,Brightway Cleaning Pvt Ltd,T00859,8640.0
+S01-KA26271629,Kaveri Appliances Pvt Ltd,T00860,8280.0
+S10-MSE1324,Morning Star Electricals,T00861,4212.0
+S10-MSE1326,Morning Star Electricals,T00862,12096.0
+S11-THP1645,Tungabhadra Homeware Pvt Ltd,T00863,4017.6
+S20-PP1738,Palmgrove Packaging,T00864,870.0
+S28-FC1217,Freshleaf Caterers,T00865,1800.0
+S01-KA26271633,Kaveri Appliances Pvt Ltd,T00866,3369.6
+S01-KA26271631,Kaveri Appliances Pvt Ltd,T00867,3726.0
+S01-KA26271623,Kaveri Appliances Pvt Ltd,T00868,1512.0
+S02-BPE1472,Bluepeak Electricals Pvt Ltd,T00869,2008.8
+S03-NH1748,Nandi Homeware LLP,T00870,2322.0
+S06-RHP1734,Redwood Home Products LLP,T00871,7954.96
+S06-RHP1738,Redwood Home Products LLP,T00872,14057.39
+S06-RHP1741,Redwood Home Products LLP,T00873,2124.95
+S14-GCE1809,Granite City Electricals Pvt Ltd,T00874,4464.0
+S17-CKT1930,Copper Kettle Traders,T00875,13320.0
+S02-BPE1477,Bluepeak Electricals Pvt Ltd,T00876,11988.0
+S04-SKT1266,Sunbeam Kitchen Tech Pvt Ltd,T00877,1814.4
+S11-THP1647,Tungabhadra Homeware Pvt Ltd,T00878,15480.0
+S15-EGA1232,Eastern Ghat Appliances,T00879,1296.0
+S18-NFD1305,Northfield Domestic LLP,T00880,5994.0
+S20-PP1740,Palmgrove Packaging,T00881,210.0
+S22-BXW1991,Boxwell Packaging LLP,T00882,325.0
+S31-QL1376,Quickhands Loading LLP,T00883,4680.0
+S04-SKT1279,Sunbeam Kitchen Tech Pvt Ltd,T00884,20736.0
+S07-VEW1267,Vaigai Electro Works Pvt Ltd,T00885,9855.0
+S07-VEW1270,Vaigai Electro Works Pvt Ltd,T00886,2721.6
+S11-THP1648,Tungabhadra Homeware Pvt Ltd,T00887,9590.4
+S24-SLC1211,Swiftline Couriers Pvt Ltd,T00888,5859.0
+S04-SKT1274,Sunbeam Kitchen Tech Pvt Ltd,T00889,7452.0
+S13-LLK1477,Lotus Lane Kitchenware,T00890,1209.6
+S14-GCE1812,Granite City Electricals Pvt Ltd,T00891,2527.2
+S15-EGA1239,Eastern Ghat Appliances,T00892,2419.2
+S18-NFD1307,Northfield Domestic LLP,T00893,12384.0
+S01-KA26271640,Kaveri Appliances Pvt Ltd,T00894,6393.6
+S03-NH1752,Nandi Homeware LLP,T00895,7992.0
+S04-SKT1277,Sunbeam Kitchen Tech Pvt Ltd,T00896,23040.0
+S09-PA261191,Peacock Appliances Pvt Ltd,T00897,3996.0
+S09-PA261197,Peacock Appliances Pvt Ltd,T00898,7884.0
+S10-MSE1330,Morning Star Electricals,T00899,8640.0
+S10-MSE1323,Morning Star Electricals,T00900,669.6
+S15-EGA1243,Eastern Ghat Appliances,T00901,2980.8
+S14-GCE1813,Granite City Electricals Pvt Ltd,T00902,4049.74
+S23-MPR1549,Marina Properties Pvt Ltd,T00903,21600.0
+S01-KA26271637,Kaveri Appliances Pvt Ltd,T00904,2527.2
+S03-NH1756,Nandi Homeware LLP,T00905,7992.0
+S04-SKT1275,Sunbeam Kitchen Tech Pvt Ltd,T00906,9288.0
+S07-VEW1273,Vaigai Electro Works Pvt Ltd,T00907,11145.6
+S08-SDG1993,Silverline Domestic Goods,T00908,2484.0
+S15-EGA1245,Eastern Ghat Appliances,T00909,3024.0
+S01-KA26271641,Kaveri Appliances Pvt Ltd,T00910,2268.0
+S03-NH1753,Nandi Homeware LLP,T00911,19710.0
+S04-SKT1283,Sunbeam Kitchen Tech Pvt Ltd,T00912,6912.0
+S05-CBE1852,Coral Bay Electronics Pvt Ltd,T00913,2894.4
+S07-VEW1271,Vaigai Electro Works Pvt Ltd,T00914,9855.0
+S09-PA261195,Peacock Appliances Pvt Ltd,T00915,7236.0
+S11-THP1649,Tungabhadra Homeware Pvt Ltd,T00916,2008.8
+S14-GCE1819,Granite City Electricals Pvt Ltd,T00917,2008.8
+S15-EGA1249,Eastern Ghat Appliances,T00918,2332.8
+S20-PP1747,Palmgrove Packaging,T00919,580.0
+S22-BXW1993,Boxwell Packaging LLP,T00920,316.58
+S01-KA26271638,Kaveri Appliances Pvt Ltd,T00921,2484.0
+S14-GCE1816,Granite City Electricals Pvt Ltd,T00922,1339.2
+S18-NFD1309,Northfield Domestic LLP,T00923,5994.0
+S03-NH1759,Nandi Homeware LLP,T00924,3996.0
+S04-SKT1286,Sunbeam Kitchen Tech Pvt Ltd,T00925,5994.0
+S06-RHP1742,Redwood Home Products LLP,T00926,4249.91
+S16-MHT1351,Monsoon Home Tech Pvt Ltd,T00927,1738.8
+S20-PP1744,Palmgrove Packaging,T00928,390.0
+S22-BXW1992,Boxwell Packaging LLP,T00929,290.0
+S03-NH1763,Nandi Homeware LLP,T00930,17280.0
+S04-SKT1289,Sunbeam Kitchen Tech Pvt Ltd,T00931,1814.4
+S04-SKT1293,Sunbeam Kitchen Tech Pvt Ltd,T00932,3105.0
+S04-SKT1294,Sunbeam Kitchen Tech Pvt Ltd,T00933,12384.0
+S05-CBE1856,Coral Bay Electronics Pvt Ltd,T00934,8294.4
+S05-CBE1858,Coral Bay Electronics Pvt Ltd,T00935,3618.0
+S07-VEW1277,Vaigai Electro Works Pvt Ltd,T00936,9855.0
+S08-SDG1996,Silverline Domestic Goods,T00937,6393.6
+S16-MHT1347,Monsoon Home Tech Pvt Ltd,T00938,2980.8
+S01-KA26271642,Kaveri Appliances Pvt Ltd,T00939,4536.0
+S05-CBE1853,Coral Bay Electronics Pvt Ltd,T00940,11610.0
+S09-PA261198,Peacock Appliances Pvt Ltd,T00941,3996.0
+S10-MSE1332,Morning Star Electricals,T00942,2527.2
+S08-SDG2007,Silverline Domestic Goods,T00943,4795.2
+S08-SDG2000,Silverline Domestic Goods,T00944,1684.8
+S09-PA261210,Peacock Appliances Pvt Ltd,T00945,8294.4
+S09-PA261202,Peacock Appliances Pvt Ltd,T00946,3330.0
+S11-THP1652,Tungabhadra Homeware Pvt Ltd,T00947,2980.8
+S11-THP1656,Tungabhadra Homeware Pvt Ltd,T00948,1339.2
+S12-BHI1909,Bright Hearth Industries LLP,T00949,4341.6
+S16-MHT1353,Monsoon Home Tech Pvt Ltd,T00950,1242.0
+S21-TC1290,Trident Cartons Pvt Ltd,T00951,255.0
+S22-BXW1997,Boxwell Packaging LLP,T00952,260.0
+S25-RM1087,R. Murugan Repairs,T00953,2682.0
+S01-KA26271653,Kaveri Appliances Pvt Ltd,T00954,4212.0
+S05-CBE1862,Coral Bay Electronics Pvt Ltd,T00955,4662.0
+S08-SDG2004,Silverline Domestic Goods,T00956,2332.8
+S13-LLK1478,Lotus Lane Kitchenware,T00957,3618.0
+S22-BXW1999,Boxwell Packaging LLP,T00958,130.0
+S01-KA26271649,Kaveri Appliances Pvt Ltd,T00959,1864.8
+S03-NH1767,Nandi Homeware LLP,T00960,5805.0
+S03-NH1770,Nandi Homeware LLP,T00961,1944.0
+S05-CBE1860,Coral Bay Electronics Pvt Ltd,T00962,11145.6
+S06-RHP1745,Redwood Home Products LLP,T00963,1879.77
+S09-PA261206,Peacock Appliances Pvt Ltd,T00964,5994.0
+S14-GCE1823,Granite City Electricals Pvt Ltd,T00965,4644.0
+S15-EGA1255,Eastern Ghat Appliances,T00966,1814.4
+S05-CBE1866,Coral Bay Electronics Pvt Ltd,T00967,9288.0
+S06-RHP1749,Redwood Home Products LLP,T00968,9371.59
+S07-VEW1280,Vaigai Electro Works Pvt Ltd,T00969,2232.0
+S08-SDG2010,Silverline Domestic Goods,T00970,1555.2
+S15-EGA1253,Eastern Ghat Appliances,T00971,1490.4
+S17-CKT1931,Copper Kettle Traders,T00972,5184.0
+S01-KA26271655,Kaveri Appliances Pvt Ltd,T00973,3996.0
+S04-SKT1298,Sunbeam Kitchen Tech Pvt Ltd,T00974,3996.0
+S05-CBE1864,Coral Bay Electronics Pvt Ltd,T00975,3330.0
+S09-PA261205,Peacock Appliances Pvt Ltd,T00976,2664.0
+S14-GCE1820,Granite City Electricals Pvt Ltd,T00977,1684.8
+S14-GCE1825,Granite City Electricals Pvt Ltd,T00978,23652.0
+S15-EGA1250,Eastern Ghat Appliances,T00979,3715.2
+S16-MHT1361,Monsoon Home Tech Pvt Ltd,T00980,5788.8
+S16-MHT1357,Monsoon Home Tech Pvt Ltd,T00981,13824.0
+S17-CKT1934,Copper Kettle Traders,T00982,5184.0
+S20-PP1749,Palmgrove Packaging,T00983,210.0
+S27-CN1714,Cloudnest IT Support Pvt Ltd,T00984,5040.0
+S03-NH1773,Nandi Homeware LLP,T00985,5967.36
+S04-SKT1300,Sunbeam Kitchen Tech Pvt Ltd,T00986,1008.0
+S11-THP1657,Tungabhadra Homeware Pvt Ltd,T00987,10368.0
+S15-EGA1256,Eastern Ghat Appliances,T00988,1209.6
+S01-KA26271650,Kaveri Appliances Pvt Ltd,T00989,1332.0
+S02-BPE1480,Bluepeak Electricals Pvt Ltd,T00990,13824.0
+S06-RHP1752,Redwood Home Products LLP,T00991,2255.72
+S18-NFD1311,Northfield Domestic LLP,T00992,8640.0
+S18-NFD1315,Northfield Domestic LLP,T00993,11610.0
+S24-SLC1214,Swiftline Couriers Pvt Ltd,T00994,6309.0
+S04-SKT1302,Sunbeam Kitchen Tech Pvt Ltd,T00995,806.4
+S10-MSE1336,Morning Star Electricals,T00996,1339.2
+S18-NFD1314,Northfield Domestic LLP,T00997,2106.0
+S22-BXW2003,Boxwell Packaging LLP,T00998,340.0
+S03-NH1776,Nandi Homeware LLP,T00999,5805.0
+S03-NH1781,Nandi Homeware LLP,T01000,4795.2
+S05-CBE1870,Coral Bay Electronics Pvt Ltd,T01001,4644.0
+S06-RHP1743,Redwood Home Products LLP,T01002,1013.44
+S07-VEW1284,Vaigai Electro Works Pvt Ltd,T01003,2721.6
+S10-MSE1338,Morning Star Electricals,T01004,1339.2
+S03-NH1785,Nandi Homeware LLP,T01005,3996.0
+S05-CBE1871,Coral Bay Electronics Pvt Ltd,T01006,7119.36
+S05-CBE1874,Coral Bay Electronics Pvt Ltd,T01007,5572.8
+S09-PA261211,Peacock Appliances Pvt Ltd,T01008,2981.23
+S09-PA261215,Peacock Appliances Pvt Ltd,T01009,2894.4
+S11-THP1661,Tungabhadra Homeware Pvt Ltd,T01010,11610.0
+S01-KA26271656,Kaveri Appliances Pvt Ltd,T01011,4017.6
+S02-BPE1488,Bluepeak Electricals Pvt Ltd,T01012,3618.0
+S02-BPE1484,Bluepeak Electricals Pvt Ltd,T01013,9216.0
+S03-NH1789,Nandi Homeware LLP,T01014,11826.0
+S09-PA261217,Peacock Appliances Pvt Ltd,T01015,11826.0
+S13-LLK1479,Lotus Lane Kitchenware,T01016,4968.0
+S17-CKT1937,Copper Kettle Traders,T01017,4968.0
+S20-PP1752,Palmgrove Packaging,T01018,196.58
+S21-TC1293,Trident Cartons Pvt Ltd,T01019,195.0
+S26-ID1476,"Iyer & Dsouza, Chartered Accountants",T01020,4320.0
+S01-KA26271658,Kaveri Appliances Pvt Ltd,T01021,3369.6
+S02-BPE1486,Bluepeak Electricals Pvt Ltd,T01022,1555.2
+S03-NH1777,Nandi Homeware LLP,T01023,4644.0
+S03-NH1786,Nandi Homeware LLP,T01024,2332.8
+S03-NH1792,Nandi Homeware LLP,T01025,3996.0
+S04-SKT1306,Sunbeam Kitchen Tech Pvt Ltd,T01026,3105.0
+S06-RHP1758,Redwood Home Products LLP,T01027,2255.72
+S22-BXW2006,Boxwell Packaging LLP,T01028,325.0
+S25-RM1091,R. Murugan Repairs,T01029,2628.0
+S04-SKT1310,Sunbeam Kitchen Tech Pvt Ltd,T01030,3105.0
+S06-RHP1756,Redwood Home Products LLP,T01031,14057.39
+S09-PA261218,Peacock Appliances Pvt Ltd,T01032,1674.0
+S10-MSE1339,Morning Star Electricals,T01033,23040.0
+S14-GCE1831,Granite City Electricals Pvt Ltd,T01034,4644.0
+S14-GCE1828,Granite City Electricals Pvt Ltd,T01035,2894.4
+S15-EGA1259,Eastern Ghat Appliances,T01036,4341.6
+S16-MHT1365,Monsoon Home Tech Pvt Ltd,T01037,2980.8
+S20-PP1756,Palmgrove Packaging,T01038,725.0
+S20-PP1760,Palmgrove Packaging,T01039,290.0
+S21-TC1295,Trident Cartons Pvt Ltd,T01040,630.0
+S04-SKT1311,Sunbeam Kitchen Tech Pvt Ltd,T01041,7452.0
+S05-CBE1875,Coral Bay Electronics Pvt Ltd,T01042,11988.0
+S05-CBE1878,Coral Bay Electronics Pvt Ltd,T01043,5572.8
+S07-VEW1285,Vaigai Electro Works Pvt Ltd,T01044,7884.0
+S11-THP1662,Tungabhadra Homeware Pvt Ltd,T01045,2678.4
+S13-LLK1482,Lotus Lane Kitchenware,T01046,2484.0
+S29-BW1243,Brightway Cleaning Pvt Ltd,T01047,8640.0
+S05-CBE1884,Coral Bay Electronics Pvt Ltd,T01048,6966.0
+S06-RHP1762,Redwood Home Products LLP,T01049,3399.93
+S28-FC1218,Freshleaf Caterers,T01050,1800.0
+S31-QL1378,Quickhands Loading LLP,T01051,4680.0
+S05-CBE1882,Coral Bay Electronics Pvt Ltd,T01052,15480.0
+S14-GCE1833,Granite City Electricals Pvt Ltd,T01053,3618.0
+S24-SLC1218,Swiftline Couriers Pvt Ltd,T01054,7632.0
+S10-MSE1342,Morning Star Electricals,T01055,5805.0
+S01-KA26271659,Kaveri Appliances Pvt Ltd,T01056,8280.0
+S05-CBE1885,Coral Bay Electronics Pvt Ltd,T01057,3456.0
+S06-RHP1763,Redwood Home Products LLP,T01058,5616.0
+S08-SDG2013,Silverline Domestic Goods,T01059,2008.8
+S09-PA261220,Peacock Appliances Pvt Ltd,T01060,9216.0
+S21-TC1297,Trident Cartons Pvt Ltd,T01061,510.0

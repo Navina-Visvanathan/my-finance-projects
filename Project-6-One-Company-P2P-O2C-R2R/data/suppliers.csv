@@ -1,0 +1,32 @@
+supplier_id,supplier_name,supplier_type,supplies,tds_type,pay_within_days,bank_account,owed_on_1_april
+S01,Kaveri Appliances Pvt Ltd,Company,Goods,None,30,7845745213,241970.00
+S02,Bluepeak Electricals Pvt Ltd,Company,Goods,None,45,5161488447,172280.00
+S03,Nandi Homeware LLP,Firm,Goods,None,30,4368067106,196160.00
+S04,Sunbeam Kitchen Tech Pvt Ltd,Company,Goods,None,15,8866837727,243250.00
+S05,Coral Bay Electronics Pvt Ltd,Company,Goods,None,45,3560038540,52670.00
+S06,Redwood Home Products LLP,Firm,Goods,None,30,6864086927,57110.00
+S07,Vaigai Electro Works Pvt Ltd,Company,Goods,None,30,5612139661,80100.00
+S08,Silverline Domestic Goods,Firm,Goods,None,45,6836865998,249940.00
+S09,Peacock Appliances Pvt Ltd,Company,Goods,None,45,1590770353,221260.00
+S10,Morning Star Electricals,Firm,Goods,None,45,8765968028,235000.00
+S11,Tungabhadra Homeware Pvt Ltd,Company,Goods,None,30,3914682470,177790.00
+S12,Bright Hearth Industries LLP,Firm,Goods,None,30,9263363926,160000.00
+S13,Lotus Lane Kitchenware,Firm,Goods,None,45,4137634351,248660.00
+S14,Granite City Electricals Pvt Ltd,Company,Goods,None,45,6861223401,147510.00
+S15,Eastern Ghat Appliances,Firm,Goods,None,45,7969417263,182330.00
+S16,Monsoon Home Tech Pvt Ltd,Company,Goods,None,30,2896015917,66650.00
+S17,Copper Kettle Traders,Firm,Goods,None,30,2268496113,221130.00
+S18,Northfield Domestic LLP,Firm,Goods,None,45,6565502496,150670.00
+S19,Zenvista Home Supplies,Firm,Goods,None,7,8439445340,0.00
+S20,Palmgrove Packaging,Firm,Goods,None,15,9731309735,257750.00
+S21,Trident Cartons Pvt Ltd,Company,Goods,None,15,5559933705,119580.00
+S22,Boxwell Packaging LLP,Firm,Goods,None,15,1232156961,249730.00
+S23,Marina Properties Pvt Ltd,Company,Warehouse rent,Rent of building,7,5267246704,0.00
+S24,Swiftline Couriers Pvt Ltd,Company,Courier,Contractor,15,3564966637,0.00
+S25,R. Murugan Repairs,Individual,Repairs,Contractor,15,9786772525,0.00
+S26,"Iyer & Dsouza, Chartered Accountants",Firm,Tax and audit advice,Professional,15,1952067208,0.00
+S27,Cloudnest IT Support Pvt Ltd,Company,Technical support,Technical service,15,5289660430,0.00
+S28,Freshleaf Caterers,Firm,Staff catering,Contractor,7,8196105099,0.00
+S29,Brightway Cleaning Pvt Ltd,Company,Cleaning,Contractor,15,3942283091,0.00
+S30,Anand Signs,Individual,Signboards,Contractor,15,4388006903,0.00
+S31,Quickhands Loading LLP,Firm,Loading work,Contractor,15,5443797563,0.00

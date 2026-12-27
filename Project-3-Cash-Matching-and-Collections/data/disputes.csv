@@ -1,0 +1,15 @@
+invoice_no,dispute_reason,opened_on
+INV-25-0723,Missing purchase order,2026-03-02
+INV-25-0117,Service not accepted,2025-06-09
+INV-25-0122,Service not accepted,2025-06-23
+INV-25-0595,Price disagreement,2025-12-18
+INV-25-0722,Tax details wrong,2026-02-27
+INV-25-0645,Price disagreement,2026-01-30
+INV-25-0720,Tax details wrong,2026-02-26
+INV-25-0589,Price disagreement,2026-01-05
+INV-25-0734,Missing purchase order,2026-02-18
+INV-25-0729,Price disagreement,2026-03-01
+INV-25-0153,Tax details wrong,2025-07-06
+INV-25-0676,Tax details wrong,2026-02-08
+INV-25-0141,Price disagreement,2025-07-06
+INV-25-0500,Price disagreement,2025-11-07

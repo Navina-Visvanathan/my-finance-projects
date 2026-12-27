@@ -1,0 +1,2255 @@
+Date received,Amount,Currency,Customer,Payer,Reference,Remittance
+2026-04-02,17051.0,INR,Garden City Stores,Garden City Stores,RC-40001,TH-59803
+2026-04-02,13806.0,INR,Orchid Appliances,Orchid Appliances,RC-40002,TH-59806
+2026-04-02,8024.0,INR,Temple Town Home Mart,Temple Town Home Mart,RC-40003,TH-59807
+2026-04-02,22833.0,INR,Orchid Stores,Orchid Stores,RC-40004,TH-59810
+2026-04-02,18644.0,INR,Hilltop Traders,Hilltop Traders,RC-40005,TH-59811
+2026-04-02,8024.0,INR,Pearl City Electricals,Pearl City Electricals,RC-40006,TH-59812
+2026-04-02,27317.0,INR,Sri Lakshmi Electricals,Sri Lakshmi Electricals,RC-40007,TH-59813
+2026-04-02,12921.0,INR,Nilgiri Electricals,Nilgiri Electricals,RC-40008,TH-59815
+2026-04-02,18408.0,INR,Garden City Home Mart,Garden City Home Mart,RC-40009,TH-59817
+2026-04-02,28143.0,INR,Anbu Appliances,Anbu Appliances,RC-40010,TH-59822
+2026-04-02,15871.0,INR,Royal Electricals,Royal Electricals,RC-40011,TH-59823
+2026-04-02,25665.0,INR,Palani Home Mart,Palani Home Mart,RC-40012,TH-59825
+2026-04-02,17700.0,INR,Coastal Stores,Coastal Stores,RC-40013,TH-59830
+2026-04-02,9263.0,INR,Garden City Stores,Garden City Stores,RC-40014,TH-59831
+2026-04-02,25075.0,INR,Vivid Traders,Vivid Traders,RC-40015,TH-59834
+2026-04-02,7139.0,INR,Sri Lakshmi Household,Sri Lakshmi Household,RC-40016,TH-59838
+2026-04-02,25488.0,INR,Pearl City Electricals,Pearl City Electricals,RC-40017,TH-59849
+2026-04-02,27671.0,INR,Metro Appliances,Metro Appliances,RC-40018,TH-59851
+2026-04-02,17700.0,INR,Garden City Stores,Garden City Stores,RC-40019,TH-59857
+2026-04-02,17228.0,INR,Garden City Home Mart,Garden City Home Mart,RC-40020,TH-59867
+2026-04-02,25252.0,INR,Vivid Traders,Vivid Traders,RC-40021,TH-59869
+2026-04-02,12036.0,INR,Nilgiri Appliances,Nilgiri Appliances,RC-40022,TH-59872
+2026-04-02,8673.0,INR,Garden City Stores,Garden City Stores,RC-40023,TH-59877
+2026-04-02,26786.0,INR,Orchid Electricals,Orchid Electricals,RC-40024,TH-59878
+2026-04-02,25783.0,INR,Hilltop Traders,Hilltop Traders,RC-40025,TH-59898
+2026-04-03,9086.0,INR,Garden City Home Mart,Garden City Home Mart,RC-40026,TH-59853
+2026-04-04,20709.0,INR,Orchid Appliances,Orchid Appliances,RC-40027,TH-59814
+2026-04-06,14927.0,INR,Sunrise Traders,Sunrise Traders,RC-40028,TH-59819
+2026-04-06,13688.0,INR,Sri Lakshmi Electricals,Sri Lakshmi Electricals,RC-40029,TH-59832
+2026-04-06,20178.0,INR,Temple Town Appliances,Temple Town Appliances,RC-40030,TH-59842
+2026-04-06,11482.0,INR,Garden City Stores,Garden City Stores,RC-40031,TH-59880
+2026-04-06,17169.0,INR,Bharani Electricals,Bharani Electricals,RC-40032,TH-59920
+2026-04-06,26432.0,INR,Bharani Electricals,Bharani Electricals,RC-40033,TH-59932
+2026-04-07,27553.0,INR,Palani Household,Palani Household,RC-40034,TH-59850
+2026-04-09,19352.0,INR,Sri Lakshmi Home Mart,Sri Lakshmi Home Mart,RC-40035,TH-59863
+2026-04-10,26727.0,INR,Sunrise Home Mart,Sunrise Home Mart,RC-40036,TH-59816
+2026-04-10,9204.0,INR,Orchid Traders,Orchid Traders,RC-40037,TH-59821
+2026-04-10,8378.0,INR,Royal Appliances,Royal Appliances,RC-40038,TH-59868
+2026-04-10,20532.0,INR,Anbu Appliances,Anbu Appliances,RC-40039,TH-59928
+2026-04-11,6254.0,INR,Bharani Household,Bharani Household,RC-40040,TH-59804
+2026-04-11,22007.0,INR,Coastal Electricals,Coastal Electricals,RC-40041,TH-59833
+2026-04-11,25488.0,INR,Nilgiri Stores,Nilgiri Stores,RC-40042,TH-59929
+2026-04-13,23305.0,INR,Star Home Mart,Star Home Mart,RC-40043,TH-59840
+2026-04-13,15930.0,INR,Lakeview Stores,Lakeview Stores,RC-40044,TH-59843
+2026-04-13,19470.0,INR,Coastal Stores,Coastal Stores,RC-40045,TH-59844
+2026-04-13,9086.0,INR,Vivid Stores,Vivid Stores,RC-40046,TH-59852
+2026-04-13,4248.0,INR,Metro Appliances,Metro Appliances,RC-40047,TH-60014
+2026-04-13,12331.0,INR,Vivid Traders,Vivid Traders,RC-40048,TH-60022
+2026-04-14,8083.0,INR,Sri Lakshmi Traders,Sri Lakshmi Traders,RC-40049,TH-59802
+2026-04-14,15930.0,INR,Lakeview Appliances,Lakeview Appliances,RC-40050,TH-59805
+2026-04-14,5369.0,INR,Sri Lakshmi Electricals,Sri Lakshmi Electricals,RC-40051,TH-59847
+2026-04-14,18018.6,INR,Garden City Stores,Garden City Stores,RC-40052,TH-60012
+2026-04-14,30680.0,INR,Orchid Electricals,Orchid Electricals,RC-40053,TH-60032
+2026-04-15,8437.0,INR,Lakeview Appliances,Lakeview Appliances,RC-40054,TH-59827
+2026-04-15,13157.0,INR,Sunrise Traders,Sunrise Traders,RC-40055,TH-59865
+2026-04-15,24053.12,INR,Pearl City Appliances,Pearl City Appliances,RC-40056,TH-60013
+2026-04-16,23246.0,INR,Star Traders,Star Traders,RC-40057,TH-59820
+2026-04-16,25134.0,INR,Garden City Traders,Garden City Traders,RC-40058,TH-59829
+2026-04-16,16638.0,INR,Temple Town Traders,Temple Town Traders,RC-40059,TH-59841
+2026-04-16,15163.0,INR,Coastal Traders,Coastal Traders,RC-40060,TH-59874
+2026-04-16,12272.0,INR,Temple Town Electricals,Temple Town Electricals,RC-40061,TH-59876
+2026-04-17,25252.0,INR,Harbour Electricals,Harbour Electricals,RC-40062,TH-59835
+2026-04-17,27553.0,INR,Hilltop Appliances,Hilltop Appliances,RC-40063,TH-59846
+2026-04-17,18998.0,INR,Temple Town Traders,Temple Town Traders,RC-40064,TH-59875
+2026-04-17,11564.0,INR,Garden City Home Mart,Garden City Home Mart,RC-40065,TH-60018
+2026-04-17,21122.0,INR,Harbour Traders,Harbour Traders,RC-40066,TH-60054
+2026-04-17,42338.4,INR,Pearl City Household,Pearl City Household,RC-40067,TH-60060
+2026-04-17,29594.4,INR,Hilltop Traders,Hilltop Traders,RC-40068,TH-60075
+2026-04-17,63578.4,INR,Royal Electricals,Royal Electricals,RC-40069,TH-60077
+2026-04-18,10797.0,INR,Sunrise Household,Sunrise Household,RC-40070,TH-59801
+2026-04-18,7729.0,INR,Nilgiri Home Mart,Nilgiri Home Mart,RC-40071,TH-59837
+2026-04-18,10502.0,INR,Pearl City Traders,Pearl City Traders,RC-40072,TH-59860
+2026-04-18,22715.0,INR,Hilltop Home Mart,Hilltop Home Mart,RC-40073,TH-59866
+2026-04-18,22066.0,INR,Sunrise Home Mart,Sunrise Home Mart,RC-40074,TH-59891
+2026-04-18,27317.0,INR,Royal Traders,Royal Traders,RC-40075,TH-59919
+2026-04-18,19293.0,INR,Royal Electricals,Royal Electricals,RC-40076,TH-59931
+2026-04-20,25547.0,INR,Lakeview Electricals,Lakeview Electricals,RC-40077,TH-59859
+2026-04-20,21476.0,INR,Sri Lakshmi Home Mart,Sri Lakshmi Home Mart,RC-40078,TH-59888
+2026-04-20,4956.0,INR,Temple Town Appliances,Temple Town Appliances,RC-40079,TH-59907
+2026-04-20,10856.0,INR,Hilltop Appliances,Hilltop Appliances,RC-40080,TH-59923
+2026-04-20,4897.0,INR,Pearl City Electricals,Pearl City Electricals,RC-40081,TH-59936
+2026-04-20,8920.8,INR,Orchid Electricals,Orchid Electricals,RC-40082,TH-60056
+2026-04-20,9381.0,INR,Bharani Electricals,Bharani Electricals,RC-40083,TH-60112
+2026-04-20,31153.42,INR,Pearl City Appliances,Pearl City Appliances,RC-40084,TH-60124
+2026-04-21,13629.0,INR,Greenfield Household,Greenfield Household,RC-40085,TH-59818
+2026-04-21,24485.0,INR,Sri Lakshmi Traders,Sri Lakshmi Traders,RC-40086,TH-59836
+2026-04-21,11682.0,INR,Palani Home Mart,Palani Home Mart,RC-40087,TH-59889
+2026-04-21,9381.0,INR,Temple Town Traders,Temple Town Traders,RC-40088,TH-59933
+2026-04-21,24544.0,INR,Orchid Electricals,Orchid Electricals,RC-40089,TH-60107
+2026-04-21,31789.2,INR,Garden City Home Mart,Garden City Home Mart,RC-40090,TH-60135
+2026-04-22,23777.0,INR,Blue Moon Home Mart,Blue Moon Home Mart,RC-40091,TH-59848
+2026-04-22,12154.0,INR,Star Home Mart,Star Home Mart,RC-40092,TH-59901
+2026-04-22,5605.0,INR,Palani Stores,Palani Stores,RC-40093,TH-59912
+2026-04-22,7316.0,INR,Sri Lakshmi Household,Sri Lakshmi Household,RC-40094,TH-59950
+2026-04-22,9676.0,INR,Orchid Electricals,Orchid Electricals,RC-40095,TH-60009
+2026-04-22,18018.6,INR,Sri Lakshmi Household,Sri Lakshmi Household,RC-40096,TH-60049
+2026-04-22,4908.8,INR,Anbu Household,Anbu Household,RC-40097,TH-60069
+2026-04-23,4720.0,INR,Lakeview Appliances,Lakeview Appliances,RC-40098,TH-59862
+2026-04-23,18172.0,INR,Blue Moon Electricals,Blue Moon Electricals,RC-40099,TH-59881
+2026-04-23,21358.0,INR,Metro Traders,Metro Traders,RC-40100,TH-59925
+2026-04-23,18408.0,INR,Palani Household,Palani Household,RC-40101,TH-59930
+2026-04-23,22538.0,INR,Temple Town Traders,Temple Town Traders,RC-40102,TH-59935
+2026-04-23,7740.8,INR,Orchid Electricals,Orchid Electricals,RC-40103,TH-60051
+2026-04-23,42338.4,INR,Bharani Electricals,Bharani Electricals,RC-40104,TH-60134
+2026-04-24,25370.0,INR,Lakeview Electricals,Lakeview Electricals,RC-40105,TH-59808
+2026-04-24,21063.0,INR,Harbour Electricals,Harbour Electricals,RC-40106,TH-59809
+2026-04-24,27022.0,INR,Garden City Household,Garden City Household,RC-40107,TH-59855
+2026-04-24,7906.0,INR,Pearl City Stores,Pearl City Stores,RC-40108,TH-59885
+2026-04-24,25134.0,INR,Coastal Electricals,Coastal Electricals,RC-40109,TH-59890
+2026-04-24,13570.0,INR,Temple Town Electricals,Temple Town Electricals,RC-40110,TH-59892
+2026-04-24,9617.0,INR,Sunrise Home Mart,Sunrise Home Mart,RC-40111,TH-59908
+2026-04-24,22420.0,INR,Lakeview Traders,Lakeview Traders,RC-40112,TH-59942
+2026-04-24,12390.0,INR,Lakeview Home Mart,Lakeview Home Mart,RC-40113,TH-59944
+2026-04-24,6962.0,INR,Pearl City Traders,Pearl City Traders,RC-40114,TH-59949
+2026-04-25,5251.0,INR,Harbour Electricals,Harbour Electricals,RC-40115,TH-59824
+2026-04-25,20355.0,INR,Vivid Household,Vivid Household,RC-40116,TH-59864
+2026-04-25,12980.0,INR,Lakeview Stores,Lakeview Stores,RC-40117,TH-59887
+2026-04-25,21181.0,INR,Palani Electricals,Palani Electricals,RC-40118,TH-59914
+2026-04-25,6608.0,INR,Garden City Home Mart,Garden City Home Mart,RC-40119,TH-60169
+2026-04-25,52923.0,INR,Anbu Household,Anbu Household,RC-40120,TH-60179
+2026-04-25,26762.4,INR,Garden City Stores,Garden City Stores,RC-40121,TH-60194
+2026-04-27,10797.0,INR,Greenfield Home Mart,Greenfield Home Mart,RC-40122,TH-59826
+2026-04-27,10561.0,INR,Greenfield Household,Greenfield Household,RC-40123,TH-59845
+2026-04-27,18526.0,INR,Star Traders,Star Traders,RC-40124,TH-59879
+2026-04-27,13747.0,INR,Pearl City Stores,Pearl City Stores,RC-40125,TH-59902
+2026-04-27,9322.0,INR,Blue Moon Traders,Blue Moon Traders,RC-40126,TH-59911
+2026-04-27,27730.0,INR,Sri Lakshmi Electricals,Sri Lakshmi Electricals,RC-40127,TH-59947
+2026-04-27,14101.0,INR,Palani Traders,Palani Traders,RC-40128,TH-60001
+2026-04-27,11151.0,INR,Metro Traders,Metro Traders,RC-40129,TH-60020
+2026-04-27,17346.0,INR,Sri Lakshmi Appliances,Sri Lakshmi Appliances,RC-40130,TH-60145
+2026-04-27,21169.2,INR,Harbour Traders,Harbour Traders,RC-40131,TH-60153
+2026-04-27,52982.0,INR,Hilltop Household,Hilltop Household,RC-40132,TH-60183
+2026-04-27,18408.0,INR,Sri Lakshmi Appliances,Sri Lakshmi Appliances,RC-40133,TH-60214
+2026-04-28,7611.0,INR,Metro Stores,Metro Stores,RC-40134,TH-59828
+2026-04-28,10797.0,INR,Anbu Traders,Anbu Traders,RC-40135,TH-59893
+2026-04-28,17051.0,INR,Sunrise Traders,Sunrise Traders,RC-40136,TH-59900
+2026-04-28,7611.0,INR,Palani Household,Palani Household,RC-40137,TH-59903
+2026-04-28,19116.0,INR,Orchid Appliances,Orchid Appliances,RC-40138,TH-59918
+2026-04-28,11564.0,INR,Temple Town Electricals,Temple Town Electricals,RC-40139,TH-59948
+2026-04-28,26762.4,INR,Harbour Traders,Harbour Traders,RC-40140,TH-60178
+2026-04-28,31683.0,INR,Metro Electricals,Metro Electricals,RC-40141,TH-60193
+2026-04-28,15894.6,INR,Garden City Stores,Garden City Stores,RC-40142,TH-60217
+2026-04-28,2902.8,INR,Garden City Home Mart,Garden City Home Mart,RC-40143,TH-60227
+2026-04-29,18644.0,INR,Garden City Traders,Garden City Traders,RC-40144,TH-59886
+2026-04-29,15340.0,INR,Palani Household,Palani Household,RC-40145,TH-59904
+2026-04-29,26314.0,INR,Coastal Electricals,Coastal Electricals,RC-40146,TH-59913
+2026-04-29,5616.8,INR,Blue Moon Electricals,Blue Moon Electricals,RC-40147,TH-60016
+2026-04-29,6556.79,INR,Pearl City Appliances,Pearl City Appliances,RC-40148,TH-60136
+2026-04-29,4248.0,INR,Nilgiri Electricals,Nilgiri Electricals,RC-40149,TH-60152
+2026-04-29,12272.0,INR,Garden City Stores,Garden City Stores,RC-40150,TH-60157
+2026-04-29,9676.0,INR,Hilltop Household,Hilltop Household,RC-40151,TH-60201
+2026-04-30,10089.0,INR,Sunrise Household,Sunrise Household,RC-40152,TH-59870
+2026-04-30,3681.6,INR,Palani Home Mart,Palani Home Mart,RC-40153,TH-60058
+2026-04-30,11611.2,INR,Nilgiri Appliances,Nilgiri Appliances,RC-40154,TH-60081
+2026-05-01,7847.0,INR,Vivid Household,Vivid Household,RC-40155,TH-59882
+2026-05-01,42385.6,INR,Coastal Electricals,Coastal Electricals,RC-40156,TH-60010
+2026-05-01,14797.2,INR,Coastal Electricals,Coastal Electricals,RC-40157,TH-60031
+2026-05-01,17641.0,INR,Nilgiri Appliances,Nilgiri Appliances,RC-40158,TH-60089
+2026-05-01,14797.2,INR,Pearl City Electricals,Pearl City Electricals,RC-40159,TH-60120
+2026-05-01,7398.6,INR,Anbu Appliances,Anbu Appliances,RC-40160,TH-60220
+2026-05-01,12272.0,INR,Orchid Household,Orchid Household,RC-40161,TH-60241
+2026-05-02,14986.0,INR,Lakeview Household,Lakeview Household,RC-40162,TH-59861
+2026-05-02,12744.0,INR,Sri Lakshmi Stores,Sri Lakshmi Stores,RC-40163,TH-59899
+2026-05-02,33842.4,INR,Royal Stores,Royal Stores,RC-40164,TH-60045
+2026-05-02,9381.0,INR,Palani Household,Palani Household,RC-40165,TH-60088
+2026-05-02,7965.0,INR,Garden City Stores,Garden City Stores,RC-40166,TH-60094
+2026-05-02,15894.6,INR,Hilltop Household,Hilltop Household,RC-40167,TH-60161
+2026-05-02,12602.4,INR,Orchid Electricals,Orchid Electricals,RC-40168,TH-60205
+2026-05-04,9086.0,INR,Pearl City Home Mart,Pearl City Home Mart,RC-40169,TH-59854
+2026-05-04,13806.0,INR,Lakeview Household,Lakeview Household,RC-40170,TH-59858
+2026-05-04,14691.0,INR,Lakeview Appliances,Lakeview Appliances,RC-40171,TH-59894
+2026-05-04,19352.0,INR,Sri Lakshmi Traders,Sri Lakshmi Traders,RC-40172,TH-59906
+2026-05-04,17523.0,INR,Lakeview Household,Lakeview Household,RC-40173,TH-59915
+2026-05-04,18526.0,INR,Nilgiri Home Mart,Nilgiri Home Mart,RC-40174,TH-59922
+2026-05-04,8083.0,INR,Sunrise Traders,Sunrise Traders,RC-40175,TH-59926
+2026-05-04,15753.0,INR,Orchid Appliances,Orchid Appliances,RC-40176,TH-59939
+2026-05-04,13381.2,INR,Star Home Mart,Star Home Mart,RC-40177,TH-60005
+2026-05-04,4212.6,INR,Star Home Mart,Star Home Mart,RC-40178,TH-60015
+2026-05-04,31683.0,INR,Pearl City Stores,Pearl City Stores,RC-40179,TH-60078
+2026-05-04,3186.0,INR,Star Home Mart,Star Home Mart,RC-40180,TH-60097
+2026-05-04,14726.4,INR,Garden City Electricals,Garden City Electricals,RC-40181,TH-60105
+2026-05-04,10561.0,INR,Pearl City Electricals,Pearl City Electricals,RC-40182,TH-60119
+2026-05-04,9676.0,INR,Greenfield Appliances,Greenfield Appliances,RC-40183,TH-60127
+2026-05-04,7363.2,INR,Nilgiri Electricals,Nilgiri Electricals,RC-40184,TH-60130
+2026-05-04,26491.0,INR,Orchid Electricals,Orchid Electricals,RC-40185,TH-60174
+2026-05-04,14726.4,INR,Pearl City Household,Pearl City Household,RC-40186,TH-60197
+2026-05-04,5251.0,INR,Orchid Electricals,Orchid Electricals,RC-40187,TH-60262
+2026-05-04,5286.4,INR,Garden City Electricals,Garden City Electricals,RC-40188,TH-60264
+2026-05-04,28225.6,INR,Garden City Stores,Garden City Stores,RC-40189,TH-60332
+2026-05-05,28143.0,INR,Metro Stores,Metro Stores,RC-40190,TH-59873
+2026-05-05,22833.0,INR,Greenfield Home Mart,Greenfield Home Mart,RC-40191,TH-59896
+2026-05-05,6844.0,INR,Lakeview Appliances,Lakeview Appliances,RC-40192,TH-59910
+2026-05-05,11257.2,INR,Coastal Traders,Coastal Traders,RC-40193,TH-60030
+2026-05-05,17641.0,INR,Bharani Appliances,Bharani Appliances,RC-40194,TH-60072
+2026-05-05,19824.0,INR,Temple Town Stores,Temple Town Stores,RC-40195,TH-60118
+2026-05-05,6372.0,INR,Nilgiri Household,Nilgiri Household,RC-40196,TH-60211
+2026-05-05,30680.0,INR,Orchid Electricals,Orchid Electricals,RC-40197,TH-60232
+2026-05-06,11269.0,INR,Harbour Home Mart,Harbour Home Mart,RC-40198,TH-59897
+2026-05-06,21358.0,INR,Sunrise Home Mart,Sunrise Home Mart,RC-40199,TH-59943
+2026-05-06,52923.0,INR,Blue Moon Traders,Blue Moon Traders,RC-40200,TH-60046
+2026-05-06,6301.2,INR,Lakeview Stores,Lakeview Stores,RC-40201,TH-60084
+2026-05-06,52982.0,INR,Palani Home Mart,Palani Home Mart,RC-40202,TH-60133
+2026-05-06,31683.0,INR,Greenfield Appliances,Greenfield Appliances,RC-40203,TH-60185
+2026-05-06,19729.6,INR,Vivid Traders,Vivid Traders,RC-40204,TH-60305
+2026-05-07,17759.0,INR,Royal Home Mart,Royal Home Mart,RC-40205,TH-59871
+2026-05-07,14573.0,INR,Star Appliances,Star Appliances,RC-40206,TH-59883
+2026-05-07,18018.6,INR,Sri Lakshmi Electricals,Sri Lakshmi Electricals,RC-40207,TH-60019
+2026-05-07,9204.0,INR,Sunrise Home Mart,Sunrise Home Mart,RC-40208,TH-60083
+2026-05-07,12602.4,INR,Anbu Stores,Anbu Stores,RC-40209,TH-60125
+2026-05-07,33842.4,INR,Metro Traders,Metro Traders,RC-40210,TH-60129
+2026-05-07,2124.0,INR,Anbu Household,Anbu Household,RC-40211,TH-60308
+2026-05-07,46020.0,INR,Harbour Traders,Harbour Traders,RC-40212,TH-60346
+2026-05-07,6136.0,INR,Orchid Electricals,Orchid Electricals,RC-40213,TH-60366
+2026-05-08,9617.0,INR,Star Household,Star Household,RC-40214,TH-59921
+2026-05-08,16897.6,INR,Pearl City Stores,Pearl City Stores,RC-40215,TH-60026
+2026-05-08,7398.6,INR,Pearl City Traders,Pearl City Traders,RC-40216,TH-60034
+2026-05-08,15859.2,INR,Orchid Stores,Orchid Stores,RC-40217,TH-60092
+2026-05-08,33453.0,INR,Orchid Appliances,Orchid Appliances,RC-40218,TH-60104
+2026-05-08,21122.0,INR,Royal Traders,Royal Traders,RC-40219,TH-60138
+2026-05-08,11280.8,INR,Royal Appliances,Royal Appliances,RC-40220,TH-60144
+2026-05-08,3870.4,INR,Metro Traders,Metro Traders,RC-40221,TH-60149
+2026-05-08,3870.4,INR,Palani Appliances,Palani Appliances,RC-40222,TH-60151
+2026-05-08,36816.0,INR,Palani Appliances,Palani Appliances,RC-40223,TH-60168
+2026-05-08,52923.0,INR,Blue Moon Electricals,Blue Moon Electricals,RC-40224,TH-60172
+2026-05-08,7021.0,INR,Royal Electricals,Royal Electricals,RC-40225,TH-60210
+2026-05-08,8920.8,INR,Garden City Stores,Garden City Stores,RC-40226,TH-60218
+2026-05-08,22561.6,INR,Anbu Appliances,Anbu Appliances,RC-40227,TH-60242
+2026-05-08,6938.4,INR,Anbu Appliances,Anbu Appliances,RC-40228,TH-60268
+2026-05-09,20591.0,INR,Nilgiri Home Mart,Nilgiri Home Mart,RC-40229,TH-59924
+2026-05-09,33453.0,INR,Royal Stores,Royal Stores,RC-40230,TH-60048
+2026-05-09,18762.0,INR,Lakeview Traders,Lakeview Traders,RC-40231,TH-60090
+2026-05-09,11151.0,INR,Orchid Stores,Orchid Stores,RC-40232,TH-60111
+2026-05-09,7504.8,INR,Palani Stores,Palani Stores,RC-40233,TH-60128
+2026-05-09,8448.8,INR,Blue Moon Traders,Blue Moon Traders,RC-40234,TH-60148
+2026-05-09,10502.0,INR,Blue Moon Electricals,Blue Moon Electricals,RC-40235,TH-60150
+2026-05-09,14101.0,INR,Palani Home Mart,Palani Home Mart,RC-40236,TH-60176
+2026-05-09,3186.0,INR,Sri Lakshmi Household,Sri Lakshmi Household,RC-40237,TH-60207
+2026-05-09,11233.6,INR,Nilgiri Household,Nilgiri Household,RC-40238,TH-60236
+2026-05-11,21889.0,INR,Bharani Household,Bharani Household,RC-40239,TH-59938
+2026-05-11,25606.0,INR,Greenfield Household,Greenfield Household,RC-40240,TH-59945
+2026-05-11,8460.6,INR,Star Home Mart,Star Home Mart,RC-40241,TH-60011
+2026-05-11,11280.8,INR,Orchid Appliances,Orchid Appliances,RC-40242,TH-60037
+2026-05-11,10561.0,INR,Coastal Traders,Coastal Traders,RC-40243,TH-60103
+2026-05-11,12673.2,INR,Blue Moon Household,Blue Moon Household,RC-40244,TH-60142
+2026-05-11,28143.0,INR,Hilltop Electricals,Hilltop Electricals,RC-40245,TH-60160
+2026-05-11,5251.0,INR,Orchid Appliances,Orchid Appliances,RC-40246,TH-60212
+2026-05-11,6301.2,INR,Garden City Stores,Garden City Stores,RC-40247,TH-60216
+2026-05-11,7929.6,INR,Pearl City Household,Pearl City Household,RC-40248,TH-60251
+2026-05-11,17841.6,INR,Anbu Appliances,Anbu Appliances,RC-40249,TH-60253
+2026-05-11,36037.2,INR,Orchid Electricals,Orchid Electricals,RC-40250,TH-60311
+2026-05-11,4212.6,INR,Garden City Home Mart,Garden City Home Mart,RC-40251,TH-60373
+2026-05-11,52923.0,INR,Garden City Home Mart,Garden City Home Mart,RC-40252,TH-60404
+2026-05-12,14726.4,INR,Nilgiri Home Mart,Nilgiri Home Mart,RC-40253,TH-60006
+2026-05-12,52923.0,INR,Palani Appliances,Palani Appliances,RC-40254,TH-60027
+2026-05-12,10584.6,INR,Greenfield Electricals,Greenfield Electricals,RC-40255,TH-60052
+2026-05-12,9676.0,INR,Vivid Stores,Vivid Stores,RC-40256,TH-60101
+2026-05-12,12637.8,INR,Metro Traders,Metro Traders,RC-40257,TH-60131
+2026-05-12,48049.6,INR,Blue Moon Electricals,Blue Moon Electricals,RC-40258,TH-60132
+2026-05-12,21122.0,INR,Temple Town Traders,Temple Town Traders,RC-40259,TH-60159
+2026-05-12,5805.6,INR,Nilgiri Appliances,Nilgiri Appliances,RC-40260,TH-60271
+2026-05-13,18939.0,INR,Garden City Traders,Garden City Traders,RC-40261,TH-59905
+2026-05-13,8083.0,INR,Lakeview Appliances,Lakeview Appliances,RC-40262,TH-59916
+2026-05-13,10030.0,INR,Sunrise Household,Sunrise Household,RC-40263,TH-59940
+2026-05-13,21063.0,INR,Nilgiri Home Mart,Nilgiri Home Mart,RC-40264,TH-60002
+2026-05-13,5782.0,INR,Pearl City Stores,Pearl City Stores,RC-40265,TH-60029
+2026-05-13,29594.4,INR,Palani Stores,Palani Stores,RC-40266,TH-60219
+2026-05-13,4625.6,INR,Nilgiri Stores,Nilgiri Stores,RC-40267,TH-60376
+2026-05-13,48049.6,INR,Garden City Stores,Garden City Stores,RC-40268,TH-60413
+2026-05-13,28225.6,INR,Pearl City Household,Pearl City Household,RC-40269,TH-60425
+2026-05-14,4897.0,INR,Harbour Electricals,Harbour Electricals,RC-40270,TH-59946
+2026-05-14,14726.4,INR,Star Stores,Star Stores,RC-40271,TH-60035
+2026-05-14,19729.6,INR,Temple Town Electricals,Temple Town Electricals,RC-40272,TH-60066
+2026-05-14,17641.0,INR,Pearl City Traders,Pearl City Traders,RC-40273,TH-60156
+2026-05-14,9864.8,INR,Pearl City Stores,Pearl City Stores,RC-40274,TH-60175
+2026-05-14,9676.0,INR,Metro Traders,Metro Traders,RC-40275,TH-60208
+2026-05-14,7398.6,INR,Bharani Traders,Bharani Traders,RC-40276,TH-60261
+2026-05-14,9676.0,INR,Garden City Stores,Garden City Stores,RC-40277,TH-60272
+2026-05-14,13876.8,INR,Anbu Appliances,Anbu Appliances,RC-40278,TH-60285
+2026-05-14,21063.0,INR,Anbu Appliances,Anbu Appliances,RC-40279,TH-60392
+2026-05-14,29594.4,INR,Bharani Electricals,Bharani Electricals,RC-40280,TH-60458
+2026-05-15,18939.0,INR,Hilltop Household,Hilltop Household,RC-40281,TH-59909
+2026-05-15,23718.0,INR,Metro Stores,Metro Stores,RC-40282,TH-59927
+2026-05-15,2902.8,INR,Coastal Electricals,Coastal Electricals,RC-40283,TH-60067
+2026-05-15,52982.0,INR,Lakeview Stores,Lakeview Stores,RC-40284,TH-60087
+2026-05-15,24024.8,INR,Anbu Home Mart,Anbu Home Mart,RC-40285,TH-60213
+2026-05-15,28143.0,INR,Blue Moon Electricals,Blue Moon Electricals,RC-40286,TH-60233
+2026-05-15,33453.0,INR,Blue Moon Traders,Blue Moon Traders,RC-40287,TH-60265
+2026-05-15,7740.8,INR,Blue Moon Traders,Blue Moon Traders,RC-40288,TH-60274
+2026-05-15,19824.0,INR,Nilgiri Household,Nilgiri Household,RC-40289,TH-60304
+2026-05-15,7965.0,INR,Hilltop Household,Hilltop Household,RC-40290,TH-60383
+2026-05-15,19335.01,INR,Pearl City Appliances,Pearl City Appliances,RC-40291,TH-60501
+2026-05-16,8448.8,INR,Harbour Electricals,Harbour Electricals,RC-40292,TH-60041
+2026-05-16,17841.6,INR,Royal Appliances,Royal Appliances,RC-40293,TH-60064
+2026-05-16,15340.0,INR,Palani Household,Palani Household,RC-40294,TH-60085
+2026-05-16,13381.2,INR,Royal Appliances,Royal Appliances,RC-40295,TH-60113
+2026-05-16,24544.0,INR,Palani Electricals,Palani Electricals,RC-40296,TH-60121
+2026-05-16,24024.8,INR,Metro Traders,Metro Traders,RC-40297,TH-60288
+2026-05-16,36816.0,INR,Nilgiri Household,Nilgiri Household,RC-40298,TH-60451
+2026-05-16,3964.8,INR,Nilgiri Appliances,Nilgiri Appliances,RC-40299,TH-60516
+2026-05-18,10089.0,INR,Lakeview Household,Lakeview Household,RC-40300,TH-59937
+2026-05-18,5369.0,INR,Nilgiri Home Mart,Nilgiri Home Mart,RC-40301,TH-59941
+2026-05-18,22514.4,INR,Star Appliances,Star Appliances,RC-40302,TH-60025
+2026-05-18,42385.6,INR,Sunrise Household,Sunrise Household,RC-40303,TH-60036
+2026-05-18,18408.0,INR,Bharani Household,Bharani Household,RC-40304,TH-60040
+2026-05-18,31789.2,INR,Bharani Home Mart,Bharani Home Mart,RC-40305,TH-60073
+2026-05-18,6301.2,INR,Sunrise Traders,Sunrise Traders,RC-40306,TH-60098
+2026-05-18,11233.6,INR,Orchid Appliances,Orchid Appliances,RC-40307,TH-60099
+2026-05-18,14101.0,INR,Temple Town Appliances,Temple Town Appliances,RC-40308,TH-60122
+2026-05-18,6608.0,INR,Blue Moon Traders,Blue Moon Traders,RC-40309,TH-60137
+2026-05-18,31683.0,INR,Blue Moon Electricals,Blue Moon Electricals,RC-40310,TH-60141
+2026-05-18,21192.8,INR,Lakeview Home Mart,Lakeview Home Mart,RC-40311,TH-60180
+2026-05-18,26491.0,INR,Temple Town Appliances,Temple Town Appliances,RC-40312,TH-60196
+2026-05-18,60062.0,INR,Royal Traders,Royal Traders,RC-40313,TH-60199
+2026-05-18,10561.0,INR,Blue Moon Household,Blue Moon Household,RC-40314,TH-60221
+2026-05-18,31789.2,INR,Coastal Traders,Coastal Traders,RC-40315,TH-60237
+2026-05-18,28143.0,INR,Blue Moon Electricals,Blue Moon Electricals,RC-40316,TH-60246
+2026-05-18,7740.8,INR,Lakeview Stores,Lakeview Stores,RC-40317,TH-60263
+2026-05-18,28202.0,INR,Royal Appliances,Royal Appliances,RC-40318,TH-60287
+2026-05-18,21169.2,INR,Orchid Appliances,Orchid Appliances,RC-40319,TH-60313
+2026-05-18,3681.6,INR,Sunrise Traders,Sunrise Traders,RC-40320,TH-60316
+2026-05-18,6136.0,INR,Anbu Household,Anbu Household,RC-40321,TH-60337
+2026-05-18,11564.0,INR,Nilgiri Household,Nilgiri Household,RC-40322,TH-60394
+2026-05-18,35282.0,INR,Garden City Home Mart,Garden City Home Mart,RC-40323,TH-60396
+2026-05-18,13876.8,INR,Orchid Electricals,Orchid Electricals,RC-40324,TH-60462
+2026-05-18,4116.78,INR,Pearl City Appliances,Pearl City Appliances,RC-40325,TH-60485
+2026-05-18,15894.6,INR,Metro Appliances,Metro Appliances,RC-40326,TH-60496
+2026-05-18,6336.6,INR,Bharani Electricals,Bharani Electricals,RC-40327,TH-60511
+2026-05-18,8401.6,INR,Metro Appliances,Metro Appliances,RC-40328,TH-60528
+2026-05-19,6667.0,INR,Greenfield Home Mart,Greenfield Home Mart,RC-40329,TH-59934
+2026-05-19,16897.6,INR,Sunrise Household,Sunrise Household,RC-40330,TH-60021
+2026-05-19,6938.4,INR,Sri Lakshmi Traders,Sri Lakshmi Traders,RC-40331,TH-60080
+2026-05-19,10572.8,INR,Metro Stores,Metro Stores,RC-40332,TH-60086
+2026-05-19,5310.0,INR,Temple Town Traders,Temple Town Traders,RC-40333,TH-60187
+2026-05-19,48049.6,INR,Temple Town Appliances,Temple Town Appliances,RC-40334,TH-60191
+2026-05-19,36816.0,INR,Greenfield Electricals,Greenfield Electricals,RC-40335,TH-60195
+2026-05-19,9251.2,INR,Blue Moon Traders,Blue Moon Traders,RC-40336,TH-60206
+2026-05-19,52982.0,INR,Royal Stores,Royal Stores,RC-40337,TH-60247
+2026-05-19,9204.0,INR,Temple Town Traders,Temple Town Traders,RC-40338,TH-60260
+2026-05-19,9381.0,INR,Palani Electricals,Palani Electricals,RC-40339,TH-60275
+2026-05-19,18408.0,INR,Sunrise Traders,Sunrise Traders,RC-40340,TH-60297
+2026-05-19,12602.4,INR,Bharani Appliances,Bharani Appliances,RC-40341,TH-60329
+2026-05-19,13876.8,INR,Orchid Electricals,Orchid Electricals,RC-40342,TH-60553
+2026-05-20,8401.6,INR,Nilgiri Home Mart,Nilgiri Home Mart,RC-40343,TH-60007
+2026-05-20,3469.2,INR,Vivid Appliances,Vivid Appliances,RC-40344,TH-60102
+2026-05-20,33453.0,INR,Greenfield Traders,Greenfield Traders,RC-40345,TH-60140
+2026-05-20,22561.6,INR,Palani Stores,Palani Stores,RC-40346,TH-60155
+2026-05-20,4908.8,INR,Blue Moon Traders,Blue Moon Traders,RC-40347,TH-60223
+2026-05-20,7740.8,INR,Greenfield Traders,Greenfield Traders,RC-40348,TH-60302
+2026-05-20,8448.8,INR,Hilltop Appliances,Hilltop Appliances,RC-40349,TH-60306
+2026-05-20,3150.6,INR,Palani Electricals,Palani Electricals,RC-40350,TH-60336
+2026-05-20,46020.0,INR,Metro Appliances,Metro Appliances,RC-40351,TH-60351
+2026-05-20,10561.0,INR,Nilgiri Electricals,Nilgiri Electricals,RC-40352,TH-60429
+2026-05-20,13876.8,INR,Anbu Appliances,Anbu Appliances,RC-40353,TH-60481
+2026-05-20,4200.8,INR,Sunrise Stores,Sunrise Stores,RC-40354,TH-60486
+2026-05-20,11280.8,INR,Harbour Traders,Harbour Traders,RC-40355,TH-60497
+2026-05-20,8460.6,INR,Pearl City Household,Pearl City Household,RC-40356,TH-60529
+2026-05-20,5805.6,INR,Royal Household,Royal Household,RC-40357,TH-60552
+2026-05-21,52982.0,INR,Nilgiri Home Mart,Nilgiri Home Mart,RC-40358,TH-60004
+2026-05-21,18408.0,INR,Anbu Stores,Anbu Stores,RC-40359,TH-60100
+2026-05-21,6938.4,INR,Star Stores,Star Stores,RC-40360,TH-60115
+2026-05-21,19729.6,INR,Blue Moon Household,Blue Moon Household,RC-40361,TH-60162
+2026-05-21,11564.0,INR,Royal Stores,Royal Stores,RC-40362,TH-60184
+2026-05-21,24662.0,INR,Coastal Electricals,Coastal Electricals,RC-40363,TH-60245
+2026-05-21,60062.0,INR,Temple Town Electricals,Temple Town Electricals,RC-40364,TH-60299
+2026-05-21,13216.0,INR,Pearl City Stores,Pearl City Stores,RC-40365,TH-60303
+2026-05-21,24544.0,INR,Greenfield Electricals,Greenfield Electricals,RC-40366,TH-60312
+2026-05-21,9864.8,INR,Coastal Traders,Coastal Traders,RC-40367,TH-60369
+2026-05-21,12272.0,INR,Coastal Traders,Coastal Traders,RC-40368,TH-60371
+2026-05-21,5628.6,INR,Palani Appliances,Palani Appliances,RC-40369,TH-60375
+2026-05-21,4212.6,INR,Harbour Traders,Harbour Traders,RC-40370,TH-60436
+2026-05-21,7929.6,INR,Bharani Electricals,Bharani Electricals,RC-40371,TH-60476
+2026-05-21,8448.8,INR,Anbu Household,Anbu Household,RC-40372,TH-60573
+2026-05-22,9251.2,INR,Harbour Household,Harbour Household,RC-40373,TH-60003
+2026-05-22,63578.4,INR,Anbu Appliances,Anbu Appliances,RC-40374,TH-60047
+2026-05-22,6372.0,INR,Garden City Household,Garden City Household,RC-40375,TH-60068
+2026-05-22,79473.0,INR,Sri Lakshmi Traders,Sri Lakshmi Traders,RC-40376,TH-60095
+2026-05-22,7363.2,INR,Sri Lakshmi Stores,Sri Lakshmi Stores,RC-40377,TH-60116
+2026-05-22,72074.4,INR,Greenfield Household,Greenfield Household,RC-40378,TH-60163
+2026-05-22,7021.0,INR,Temple Town Electricals,Temple Town Electricals,RC-40379,TH-60182
+2026-05-22,7398.6,INR,Palani Electricals,Palani Electricals,RC-40380,TH-60186
+2026-05-22,7398.6,INR,Greenfield Electricals,Greenfield Electricals,RC-40381,TH-60235
+2026-05-22,4908.8,INR,Anbu Home Mart,Anbu Home Mart,RC-40382,TH-60310
+2026-05-22,4200.8,INR,Orchid Stores,Orchid Stores,RC-40383,TH-60338
+2026-05-22,22561.6,INR,Garden City Stores,Garden City Stores,RC-40384,TH-60381
+2026-05-22,2655.0,INR,Pearl City Stores,Pearl City Stores,RC-40385,TH-60386
+2026-05-22,2124.0,INR,Nilgiri Appliances,Nilgiri Appliances,RC-40386,TH-60397
+2026-05-22,33453.0,INR,Pearl City Household,Pearl City Household,RC-40387,TH-60441
+2026-05-23,9251.2,INR,Sunrise Electricals,Sunrise Electricals,RC-40388,TH-60042
+2026-05-23,6336.6,INR,Greenfield Home Mart,Greenfield Home Mart,RC-40389,TH-60059
+2026-05-23,6301.2,INR,Sunrise Household,Sunrise Household,RC-40390,TH-60071
+2026-05-23,21192.8,INR,Vivid Home Mart,Vivid Home Mart,RC-40391,TH-60202
+2026-05-23,36993.0,INR,Coastal Stores,Coastal Stores,RC-40392,TH-60204
+2026-05-23,7740.8,INR,Sri Lakshmi Home Mart,Sri Lakshmi Home Mart,RC-40393,TH-60228
+2026-05-23,5616.8,INR,Lakeview Stores,Lakeview Stores,RC-40394,TH-60269
+2026-05-23,15340.0,INR,Pearl City Traders,Pearl City Traders,RC-40395,TH-60360
+2026-05-23,21122.0,INR,Sri Lakshmi Household,Sri Lakshmi Household,RC-40396,TH-60457
+2026-05-23,17346.0,INR,Anbu Household,Anbu Household,RC-40397,TH-60473
+2026-05-23,17841.6,INR,Sri Lakshmi Household,Sri Lakshmi Household,RC-40398,TH-60490
+2026-05-23,2902.8,INR,Garden City Home Mart,Garden City Home Mart,RC-40399,TH-60548
+2026-05-23,14042.0,INR,Orchid Electricals,Orchid Electricals,RC-40400,TH-60581
+2026-05-25,36037.2,INR,Lakeview Electricals,Lakeview Electricals,RC-40401,TH-60008
+2026-05-25,9676.0,INR,Bharani Home Mart,Bharani Home Mart,RC-40402,TH-60043
+2026-05-25,10561.0,INR,Harbour Home Mart,Harbour Home Mart,RC-40403,TH-60061
+2026-05-25,15340.0,INR,Greenfield Household,Greenfield Household,RC-40404,TH-60076
+2026-05-25,30680.0,INR,Sunrise Household,Sunrise Household,RC-40405,TH-60109
+2026-05-25,3964.8,INR,Harbour Household,Harbour Household,RC-40406,TH-60110
+2026-05-25,14101.0,INR,Harbour Home Mart,Harbour Home Mart,RC-40407,TH-60146
+2026-05-25,10561.0,INR,Metro Stores,Metro Stores,RC-40408,TH-60166
+2026-05-25,6136.0,INR,Sunrise Household,Sunrise Household,RC-40409,TH-60170
+2026-05-25,72074.4,INR,Palani Electricals,Palani Electricals,RC-40410,TH-60209
+2026-05-25,10572.8,INR,Sri Lakshmi Home Mart,Sri Lakshmi Home Mart,RC-40411,TH-60224
+2026-05-25,42303.0,INR,Temple Town Traders,Temple Town Traders,RC-40412,TH-60229
+2026-05-25,18018.6,INR,Palani Household,Palani Household,RC-40413,TH-60244
+2026-05-25,17346.0,INR,Blue Moon Traders,Blue Moon Traders,RC-40414,TH-60249
+2026-05-25,7398.6,INR,Temple Town Home Mart,Temple Town Home Mart,RC-40415,TH-60276
+2026-05-25,10561.0,INR,Coastal Stores,Coastal Stores,RC-40416,TH-60280
+2026-05-25,21063.0,INR,Greenfield Electricals,Greenfield Electricals,RC-40417,TH-60290
+2026-05-25,3964.8,INR,Blue Moon Electricals,Blue Moon Electricals,RC-40418,TH-60315
+2026-05-25,18762.0,INR,Star Home Mart,Star Home Mart,RC-40419,TH-60320
+2026-05-25,5310.0,INR,Palani Appliances,Palani Appliances,RC-40420,TH-60322
+2026-05-25,8460.6,INR,Temple Town Traders,Temple Town Traders,RC-40421,TH-60324
+2026-05-25,36037.2,INR,Lakeview Stores,Lakeview Stores,RC-40422,TH-60325
+2026-05-25,33842.4,INR,Temple Town Traders,Temple Town Traders,RC-40423,TH-60344
+2026-05-25,79473.0,INR,Coastal Stores,Coastal Stores,RC-40424,TH-60348
+2026-05-25,14042.0,INR,Temple Town Traders,Temple Town Traders,RC-40425,TH-60353
+2026-05-25,9381.0,INR,Hilltop Home Mart,Hilltop Home Mart,RC-40426,TH-60355
+2026-05-25,5616.8,INR,Temple Town Appliances,Temple Town Appliances,RC-40427,TH-60361
+2026-05-25,19824.0,INR,Temple Town Appliances,Temple Town Appliances,RC-40428,TH-60398
+2026-05-25,7021.0,INR,Coastal Electricals,Coastal Electricals,RC-40429,TH-60417
+2026-05-25,12951.68,INR,Pearl City Appliances,Pearl City Appliances,RC-40430,TH-60421
+2026-05-25,7021.0,INR,Anbu Appliances,Anbu Appliances,RC-40431,TH-60448
+2026-05-25,5628.6,INR,Garden City Stores,Garden City Stores,RC-40432,TH-60471
+2026-05-25,30680.0,INR,Pearl City Household,Pearl City Household,RC-40433,TH-60531
+2026-05-25,52923.0,INR,Anbu Household,Anbu Household,RC-40434,TH-60622
+2026-05-25,16921.2,INR,Nilgiri Household,Nilgiri Household,RC-40435,TH-60624
+2026-05-26,4200.8,INR,Star Traders,Star Traders,RC-40436,TH-60033
+2026-05-26,7965.0,INR,Vivid Electricals,Vivid Electricals,RC-40437,TH-60171
+2026-05-26,6336.6,INR,Temple Town Household,Temple Town Household,RC-40438,TH-60181
+2026-05-26,8425.2,INR,Royal Stores,Royal Stores,RC-40439,TH-60281
+2026-05-26,11233.6,INR,Temple Town Traders,Temple Town Traders,RC-40440,TH-60289
+2026-05-26,10572.8,INR,Royal Appliances,Royal Appliances,RC-40441,TH-60293
+2026-05-26,18408.0,INR,Metro Traders,Metro Traders,RC-40442,TH-60326
+2026-05-26,22514.4,INR,Vivid Stores,Vivid Stores,RC-40443,TH-60431
+2026-05-26,5628.6,INR,Vivid Home Mart,Vivid Home Mart,RC-40444,TH-60447
+2026-05-26,15753.0,INR,Harbour Traders,Harbour Traders,RC-40445,TH-60454
+2026-05-26,36993.0,INR,Orchid Electricals,Orchid Electricals,RC-40446,TH-60488
+2026-05-26,15753.0,INR,Vivid Traders,Vivid Traders,RC-40447,TH-60518
+2026-05-26,26762.4,INR,Sri Lakshmi Household,Sri Lakshmi Household,RC-40448,TH-60605
+2026-05-26,3469.2,INR,Pearl City Household,Pearl City Household,RC-40449,TH-60635
+2026-05-27,9676.0,INR,Coastal Appliances,Coastal Appliances,RC-40450,TH-60023
+2026-05-27,24662.0,INR,Anbu Traders,Anbu Traders,RC-40451,
+2026-05-27,22514.4,INR,Star Appliances,Star Appliances,RC-40452,TH-60114
+2026-05-27,26491.0,INR,Vivid Stores,Vivid Stores,RC-40453,TH-60230
+2026-05-27,8448.8,INR,Blue Moon Home Mart,Blue Moon Home Mart,RC-40454,TH-60240
+2026-05-27,5805.6,INR,Metro Home Mart,Metro Home Mart,RC-40455,TH-60254
+2026-05-27,46020.0,INR,Greenfield Electricals,Greenfield Electricals,RC-40456,TH-60277
+2026-05-27,4838.0,INR,Temple Town Electricals,Temple Town Electricals,RC-40457,TH-60278
+2026-05-27,19824.0,INR,Temple Town Traders,Temple Town Traders,RC-40458,TH-60282
+2026-05-27,52923.0,INR,Orchid Traders,Orchid Traders,RC-40459,TH-60284
+2026-05-27,4625.6,INR,Bharani Appliances,Bharani Appliances,RC-40460,TH-60292
+2026-05-27,6372.0,INR,Royal Traders,Royal Traders,RC-40461,TH-60307
+2026-05-27,7965.0,INR,Palani Stores,Palani Stores,RC-40462,TH-60321
+2026-05-27,42303.0,INR,Sunrise Home Mart,Sunrise Home Mart,RC-40463,TH-60323
+2026-05-27,24024.8,INR,Temple Town Electricals,Temple Town Electricals,RC-40464,TH-60352
+2026-05-27,6938.4,INR,Sri Lakshmi Home Mart,Sri Lakshmi Home Mart,RC-40465,TH-60385
+2026-05-27,8448.8,INR,Coastal Electricals,Coastal Electricals,RC-40466,TH-60449
+2026-05-27,14514.0,INR,Pearl City Traders,Pearl City Traders,RC-40467,TH-60453
+2026-05-27,26762.4,INR,Orchid Electricals,Orchid Electricals,RC-40468,TH-60460
+2026-05-27,24024.8,INR,Orchid Electricals,Orchid Electricals,RC-40469,TH-60503
+2026-05-27,12673.2,INR,Royal Electricals,Royal Electricals,RC-40470,TH-60515
+2026-05-27,25346.4,INR,Anbu Household,Anbu Household,RC-40471,TH-60613
+2026-05-27,4248.0,INR,Garden City Stores,Garden City Stores,RC-40472,TH-60623
+2026-05-28,7363.2,INR,Greenfield Stores,Greenfield Stores,RC-40473,TH-60024
+2026-05-28,6136.0,INR,Sunrise Household,Sunrise Household,RC-40474,TH-60028
+2026-05-28,28202.0,INR,Metro Stores,Metro Stores,RC-40475,TH-60038
+2026-05-28,11611.2,INR,Bharani Stores,Bharani Stores,RC-40476,TH-60173
+2026-05-28,9381.0,INR,Lakeview Appliances,Lakeview Appliances,RC-40477,TH-60190
+2026-05-28,7965.0,INR,Orchid Appliances,Orchid Appliances,RC-40478,TH-60273
+2026-05-28,22514.4,INR,Temple Town Electricals,Temple Town Electricals,RC-40479,TH-60283
+2026-05-28,46020.0,INR,Palani Electricals,Palani Electricals,RC-40480,TH-60372
+2026-05-28,5628.6,INR,Hilltop Home Mart,Hilltop Home Mart,RC-40481,TH-60414
+2026-05-28,25346.4,INR,Anbu Electricals,Anbu Electricals,RC-40482,TH-60424
+2026-05-28,72074.4,INR,Pearl City Stores,Pearl City Stores,RC-40483,TH-60452
+2026-05-28,13113.58,INR,Pearl City Appliances,Pearl City Appliances,RC-40484,TH-60475
+2026-05-28,22561.6,INR,Pearl City Household,Pearl City Household,RC-40485,TH-60650
+2026-05-29,15812.0,INR,Temple Town Household,Temple Town Household,RC-40486,TH-59856
+2026-05-29,22302.0,INR,Lakeview Household,Lakeview Household,RC-40487,TH-60055
+2026-05-29,14797.2,INR,Lakeview Electricals,Lakeview Electricals,RC-40488,TH-60065
+2026-05-29,7363.2,INR,Blue Moon Home Mart,Blue Moon Home Mart,RC-40489,TH-60165
+2026-05-29,9676.0,INR,Garden City Household,Garden City Household,RC-40490,TH-60167
+2026-05-29,11257.2,INR,Sunrise Electricals,Sunrise Electricals,RC-40491,TH-60252
+2026-05-29,14726.4,INR,Lakeview Home Mart,Lakeview Home Mart,RC-40492,TH-60267
+2026-05-29,1593.0,INR,Lakeview Stores,Lakeview Stores,RC-40493,TH-60279
+2026-05-29,30680.0,INR,Vivid Home Mart,Vivid Home Mart,RC-40494,TH-60327
+2026-05-29,42338.4,INR,Temple Town Appliances,Temple Town Appliances,RC-40495,TH-60408
+2026-05-29,29594.4,INR,Blue Moon Electricals,Blue Moon Electricals,RC-40496,TH-60426
+2026-05-29,6608.0,INR,Orchid Stores,Orchid Stores,RC-40497,TH-60450
+2026-05-29,16850.4,INR,Lakeview Traders,Lakeview Traders,RC-40498,TH-60455
+2026-05-29,33453.0,INR,Palani Household,Palani Household,RC-40499,TH-60468
+2026-05-29,14726.4,INR,Temple Town Traders,Temple Town Traders,RC-40500,TH-60472
+2026-05-29,4625.6,INR,Vivid Traders,Vivid Traders,RC-40501,TH-60519
+2026-05-30,4212.6,INR,Vivid Household,Vivid Household,RC-40502,TH-60044
+2026-05-30,8460.6,INR,Lakeview Electricals,Lakeview Electricals,RC-40503,TH-60082
+2026-05-30,26491.0,INR,Star Traders,Star Traders,RC-40504,TH-60093
+2026-05-30,12272.0,INR,Lakeview Appliances,Lakeview Appliances,RC-40505,TH-60096
+2026-05-30,5616.8,INR,Royal Home Mart,Royal Home Mart,RC-40506,TH-60106
+2026-05-30,9251.2,INR,Nilgiri Traders,Nilgiri Traders,RC-40507,TH-60248
+2026-05-30,4200.8,INR,Pearl City Traders,Pearl City Traders,RC-40508,TH-60331
+2026-05-30,11280.8,INR,Royal Appliances,Royal Appliances,RC-40509,TH-60333
+2026-05-30,5286.4,INR,Palani Home Mart,Palani Home Mart,RC-40510,TH-60335
+2026-05-30,19824.0,INR,Star Home Mart,Star Home Mart,RC-40511,TH-60393
+2026-05-30,4248.0,INR,Pearl City Stores,Pearl City Stores,RC-40512,TH-60400
+2026-05-30,22514.4,INR,Hilltop Appliances,Hilltop Appliances,RC-40513,TH-60430
+2026-05-30,21122.0,INR,Metro Electricals,Metro Electricals,RC-40514,TH-60555
+2026-05-30,18018.6,INR,Nilgiri Stores,Nilgiri Stores,RC-40515,TH-60659
+2026-05-30,13381.2,INR,Harbour Traders,Harbour Traders,RC-40516,TH-60697
+2026-06-01,60062.0,INR,Nilgiri Traders,Nilgiri Traders,RC-40517,TH-60079
+2026-06-01,42385.6,INR,Sunrise Electricals,Sunrise Electricals,RC-40518,TH-60091
+2026-06-01,60062.0,INR,Lakeview Household,Lakeview Household,RC-40519,TH-60154
+2026-06-01,19824.0,INR,Star Traders,Star Traders,RC-40520,TH-60256
+2026-06-01,33842.4,INR,Royal Appliances,Royal Appliances,RC-40521,TH-60314
+2026-06-01,6336.6,INR,Sri Lakshmi Home Mart,Sri Lakshmi Home Mart,RC-40522,TH-60356
+2026-06-01,15859.2,INR,Metro Home Mart,Metro Home Mart,RC-40523,TH-60419
+2026-06-01,17641.0,INR,Anbu Stores,Anbu Stores,RC-40524,TH-60420
+2026-06-01,15894.6,INR,Blue Moon Traders,Blue Moon Traders,RC-40525,TH-60438
+2026-06-01,3681.6,INR,Lakeview Traders,Lakeview Traders,RC-40526,TH-60493
+2026-06-01,5616.8,INR,Anbu Household,Anbu Household,RC-40527,TH-60653
+2026-06-01,21122.0,INR,Orchid Electricals,Orchid Electricals,RC-40528,TH-60672
+2026-06-01,6372.0,INR,Harbour Traders,Harbour Traders,RC-40529,TH-60690
+2026-06-02,3964.8,INR,Metro Stores,Metro Stores,RC-40530,TH-60117
+2026-06-02,2124.0,INR,Lakeview Electricals,Lakeview Electricals,RC-40531,TH-60126
+2026-06-02,16921.2,INR,Coastal Appliances,Coastal Appliances,RC-40532,TH-60238
+2026-06-02,12602.4,INR,Sri Lakshmi Stores,Sri Lakshmi Stores,RC-40533,TH-60295
+2026-06-02,12673.2,INR,Harbour Home Mart,Harbour Home Mart,RC-40534,TH-60301
+2026-06-02,12602.4,INR,Royal Appliances,Royal Appliances,RC-40535,TH-60364
+2026-06-02,11257.2,INR,Hilltop Appliances,Hilltop Appliances,RC-40536,TH-60509
+2026-06-02,3186.0,INR,Pearl City Stores,Pearl City Stores,RC-40537,TH-60542
+2026-06-02,21122.0,INR,Harbour Traders,Harbour Traders,RC-40538,TH-60587
+2026-06-03,14514.0,INR,Nilgiri Traders,Nilgiri Traders,RC-40539,TH-60225
+2026-06-03,4200.8,INR,Hilltop Stores,Hilltop Stores,RC-40540,TH-60294
+2026-06-03,3681.6,INR,Lakeview Electricals,Lakeview Electricals,RC-40541,TH-60298
+2026-06-03,4212.6,INR,Pearl City Traders,Pearl City Traders,RC-40542,TH-60378
+2026-06-03,10584.6,INR,Greenfield Electricals,Greenfield Electricals,RC-40543,TH-60401
+2026-06-03,9381.0,INR,Palani Stores,Palani Stores,RC-40544,TH-60517
+2026-06-03,22514.4,INR,Blue Moon Electricals,Blue Moon Electricals,RC-40545,TH-60543
+2026-06-03,42303.0,INR,Pearl City Traders,Pearl City Traders,RC-40546,TH-60549
+2026-06-03,10502.0,INR,Orchid Household,Orchid Household,RC-40547,TH-60584
+2026-06-03,5310.0,INR,Bharani Traders,Bharani Traders,RC-40548,TH-60585
+2026-06-03,22514.4,INR,Hilltop Household,Hilltop Household,RC-40549,TH-60655
+2026-06-03,4212.6,INR,Garden City Home Mart,Garden City Home Mart,RC-40550,TH-60712
+2026-06-04,15894.6,INR,Bharani Home Mart,Bharani Home Mart,RC-40551,TH-60143
+2026-06-04,11233.6,INR,Star Traders,Star Traders,RC-40552,TH-60147
+2026-06-04,63578.4,INR,Sri Lakshmi Stores,Sri Lakshmi Stores,RC-40553,TH-60200
+2026-06-04,3681.6,INR,Sri Lakshmi Traders,Sri Lakshmi Traders,RC-40554,TH-60243
+2026-06-04,63578.4,INR,Coastal Appliances,Coastal Appliances,RC-40555,TH-60257
+2026-06-04,7398.6,INR,Sri Lakshmi Stores,Sri Lakshmi Stores,RC-40556,TH-60339
+2026-06-04,5286.4,INR,Blue Moon Traders,Blue Moon Traders,RC-40557,TH-60389
+2026-06-04,90093.0,INR,Royal Stores,Royal Stores,RC-40558,TH-60439
+2026-06-04,10572.8,INR,Metro Traders,Metro Traders,RC-40559,TH-60444
+2026-06-04,15859.2,INR,Royal Traders,Royal Traders,RC-40560,TH-60464
+2026-06-04,7965.0,INR,Sri Lakshmi Home Mart,Sri Lakshmi Home Mart,RC-40561,TH-60467
+2026-06-04,8448.8,INR,Blue Moon Electricals,Blue Moon Electricals,RC-40562,TH-60470
+2026-06-04,2124.0,INR,Sri Lakshmi Electricals,Sri Lakshmi Electricals,RC-40563,TH-60483
+2026-06-04,22514.4,INR,Orchid Stores,Orchid Stores,RC-40564,TH-60487
+2026-06-04,11257.2,INR,Blue Moon Electricals,Blue Moon Electricals,RC-40565,TH-60500
+2026-06-04,36993.0,INR,Anbu Home Mart,Anbu Home Mart,RC-40566,TH-60551
+2026-06-04,18408.0,INR,Anbu Household,Anbu Household,RC-40567,TH-60556
+2026-06-04,5628.6,INR,Palani Appliances,Palani Appliances,RC-40568,TH-60577
+2026-06-04,12602.4,INR,Anbu Household,Anbu Household,RC-40569,TH-60630
+2026-06-04,5782.0,INR,Nilgiri Appliances,Nilgiri Appliances,RC-40570,TH-60677
+2026-06-05,21192.8,INR,Star Stores,Star Stores,RC-40571,TH-60158
+2026-06-05,36993.0,INR,Pearl City Traders,Pearl City Traders,RC-40572,TH-60477
+2026-06-05,2124.0,INR,Sunrise Traders,Sunrise Traders,RC-40573,TH-60480
+2026-06-05,5628.6,INR,Lakeview Stores,Lakeview Stores,RC-40574,TH-60504
+2026-06-05,6608.0,INR,Palani Electricals,Palani Electricals,RC-40575,TH-60523
+2026-06-05,11280.8,INR,Coastal Electricals,Coastal Electricals,RC-40576,TH-60534
+2026-06-05,22514.4,INR,Palani Traders,Palani Traders,RC-40577,TH-60540
+2026-06-05,8425.2,INR,Lakeview Traders,Lakeview Traders,RC-40578,TH-60563
+2026-06-05,5628.6,INR,Vivid Stores,Vivid Stores,RC-40579,TH-60571
+2026-06-05,12272.0,INR,Harbour Appliances,Harbour Appliances,RC-40580,TH-60589
+2026-06-05,7398.6,INR,Orchid Electricals,Orchid Electricals,RC-40581,TH-60716
+2026-06-05,12673.2,INR,Hilltop Household,Hilltop Household,RC-40582,TH-60734
+2026-06-05,18762.0,INR,Vivid Traders,Vivid Traders,RC-40583,TH-60770
+2026-06-05,12602.4,INR,Hilltop Household,Hilltop Household,RC-40584,TH-60801
+2026-06-05,4625.6,INR,Pearl City Household,Pearl City Household,RC-40585,TH-60813
+2026-06-06,10561.0,INR,Star Stores,Star Stores,RC-40586,TH-60164
+2026-06-06,4625.6,INR,Anbu Stores,Anbu Stores,RC-40587,TH-60428
+2026-06-06,5782.0,INR,Sunrise Traders,Sunrise Traders,RC-40588,TH-60559
+2026-06-06,21063.0,INR,Temple Town Electricals,Temple Town Electricals,RC-40589,TH-60596
+2026-06-06,17841.6,INR,Pearl City Household,Pearl City Household,RC-40590,TH-60611
+2026-06-06,15340.0,INR,Royal Electricals,Royal Electricals,RC-40591,TH-60636
+2026-06-06,30031.0,INR,Metro Household,Metro Household,RC-40592,TH-60665
+2026-06-06,3964.8,INR,Orchid Electricals,Orchid Electricals,RC-40593,TH-60688
+2026-06-06,14514.0,INR,Garden City Electricals,Garden City Electricals,RC-40594,TH-60738
+2026-06-08,31683.0,INR,Greenfield Stores,Greenfield Stores,RC-40595,TH-60189
+2026-06-08,15340.0,INR,Star Traders,Star Traders,RC-40596,TH-60192
+2026-06-08,7021.0,INR,Lakeview Electricals,Lakeview Electricals,RC-40597,TH-60222
+2026-06-08,5782.0,INR,Greenfield Household,Greenfield Household,RC-40598,TH-60239
+2026-06-08,5782.0,INR,Sunrise Household,Sunrise Household,RC-40599,TH-60300
+2026-06-08,4625.6,INR,Harbour Electricals,Harbour Electricals,RC-40600,TH-60317
+2026-06-08,17641.0,INR,Harbour Stores,Harbour Stores,RC-40601,TH-60318
+2026-06-08,8920.8,INR,Blue Moon Home Mart,Blue Moon Home Mart,RC-40602,TH-60345
+2026-06-08,7021.0,INR,Greenfield Household,Greenfield Household,RC-40603,TH-60377
+2026-06-08,9817.6,INR,Harbour Home Mart,Harbour Home Mart,RC-40604,TH-60384
+2026-06-08,79473.0,INR,Harbour Stores,Harbour Stores,RC-40605,TH-60387
+2026-06-08,10502.0,INR,Star Stores,Star Stores,RC-40606,TH-60388
+2026-06-08,11564.0,INR,Palani Electricals,Palani Electricals,RC-40607,TH-60427
+2026-06-08,9676.0,INR,Royal Appliances,Royal Appliances,RC-40608,TH-60437
+2026-06-08,14042.0,INR,Royal Appliances,Royal Appliances,RC-40609,TH-60440
+2026-06-08,10584.6,INR,Sunrise Traders,Sunrise Traders,RC-40610,TH-60446
+2026-06-08,9676.0,INR,Temple Town Stores,Temple Town Stores,RC-40611,TH-60484
+2026-06-08,9251.2,INR,Anbu Home Mart,Anbu Home Mart,RC-40612,TH-60502
+2026-06-08,22302.0,INR,Sri Lakshmi Home Mart,Sri Lakshmi Home Mart,RC-40613,TH-60521
+2026-06-08,19824.0,INR,Temple Town Electricals,Temple Town Electricals,RC-40614,TH-60524
+2026-06-08,8460.6,INR,Royal Traders,Royal Traders,RC-40615,TH-60579
+2026-06-08,36993.0,INR,Blue Moon Electricals,Blue Moon Electricals,RC-40616,TH-60598
+2026-06-08,36993.0,INR,Anbu Appliances,Anbu Appliances,RC-40617,TH-60620
+2026-06-08,16897.6,INR,Orchid Electricals,Orchid Electricals,RC-40618,TH-60643
+2026-06-08,5628.6,INR,Orchid Electricals,Orchid Electricals,RC-40619,TH-60649
+2026-06-08,18408.0,INR,Vivid Traders,Vivid Traders,RC-40620,TH-60757
+2026-06-08,11611.2,INR,Nilgiri Electricals,Nilgiri Electricals,RC-40621,TH-60832
+2026-06-09,28225.6,INR,Lakeview Household,Lakeview Household,RC-40622,TH-60203
+2026-06-09,33453.0,INR,Harbour Home Mart,Harbour Home Mart,RC-40623,TH-60215
+2026-06-09,5805.6,INR,Sunrise Household,Sunrise Household,RC-40624,TH-60340
+2026-06-09,10572.8,INR,Metro Stores,Metro Stores,RC-40625,TH-60382
+2026-06-09,15340.0,INR,Palani Traders,Palani Traders,RC-40626,TH-60508
+2026-06-09,12272.0,INR,Palani Home Mart,Palani Home Mart,RC-40627,TH-60527
+2026-06-09,52923.0,INR,Coastal Electricals,Coastal Electricals,RC-40628,TH-60541
+2026-06-09,12272.0,INR,Nilgiri Appliances,Nilgiri Appliances,RC-40629,TH-60648
+2026-06-09,7398.6,INR,Hilltop Household,Hilltop Household,RC-40630,TH-60782
+2026-06-10,15340.0,INR,Star Appliances,Star Appliances,RC-40631,TH-60231
+2026-06-10,4200.8,INR,Star Appliances,Star Appliances,RC-40632,TH-60255
+2026-06-10,28143.0,INR,Harbour Household,Harbour Household,RC-40633,TH-60365
+2026-06-10,52982.0,INR,Palani Stores,Palani Stores,RC-40634,TH-60520
+2026-06-10,24024.8,INR,Royal Appliances,Royal Appliances,RC-40635,TH-60561
+2026-06-10,21063.0,INR,Greenfield Traders,Greenfield Traders,RC-40636,TH-60599
+2026-06-10,17841.6,INR,Temple Town Appliances,Temple Town Appliances,RC-40637,TH-60606
+2026-06-10,19729.6,INR,Garden City Stores,Garden City Stores,RC-40638,TH-60683
+2026-06-11,8460.6,INR,Lakeview Electricals,Lakeview Electricals,RC-40639,TH-60234
+2026-06-11,9515.52,INR,Greenfield Stores,Greenfield Stores,RC-40640,TH-60250
+2026-06-11,42385.6,INR,Blue Moon Home Mart,Blue Moon Home Mart,RC-40641,TH-60399
+2026-06-11,15859.2,INR,Sunrise Home Mart,Sunrise Home Mart,RC-40642,TH-60570
+2026-06-11,17346.0,INR,Greenfield Electricals,Greenfield Electricals,RC-40643,TH-60592
+2026-06-11,2655.0,INR,Orchid Home Mart,Orchid Home Mart,RC-40644,TH-60600
+2026-06-11,2655.0,INR,Palani Appliances,Palani Appliances,RC-40645,TH-60627
+2026-06-11,10584.6,INR,Sri Lakshmi Electricals,Sri Lakshmi Electricals,RC-40646,TH-60668
+2026-06-11,17641.0,INR,Vivid Traders,Vivid Traders,RC-40647,TH-60685
+2026-06-11,10561.0,INR,Garden City Stores,Garden City Stores,RC-40648,TH-60842
+2026-06-11,7504.8,INR,Orchid Electricals,Orchid Electricals,RC-40649,TH-60848
+2026-06-12,16897.6,INR,Lakeview Electricals,Lakeview Electricals,RC-40650,TH-60258
+2026-06-12,14797.2,INR,Vivid Appliances,Vivid Appliances,RC-40651,TH-60259
+2026-06-12,24024.8,INR,Lakeview Household,Lakeview Household,RC-40652,TH-60286
+2026-06-12,42385.6,INR,Coastal Appliances,Coastal Appliances,RC-40653,TH-60291
+2026-06-12,2902.8,INR,Greenfield Stores,Greenfield Stores,RC-40654,TH-60319
+2026-06-12,18408.0,INR,Sunrise Electricals,Sunrise Electricals,RC-40655,TH-60347
+2026-06-12,34975.2,INR,Lakeview Electricals,Lakeview Electricals,RC-40656,TH-60354
+2026-06-12,52923.0,INR,Lakeview Appliances,Lakeview Appliances,RC-40657,TH-60402
+2026-06-12,11564.0,INR,Star Traders,Star Traders,RC-40658,TH-60405
+2026-06-12,30031.0,INR,Star Stores,Star Stores,RC-40659,TH-60433
+2026-06-12,31789.2,INR,Palani Electricals,Palani Electricals,RC-40660,TH-60461
+2026-06-12,3681.6,INR,Orchid Appliances,Orchid Appliances,RC-40661,TH-60566
+2026-06-12,28225.6,INR,Palani Stores,Palani Stores,RC-40662,TH-60578
+2026-06-12,6690.6,INR,Blue Moon Electricals,Blue Moon Electricals,RC-40663,TH-60601
+2026-06-12,16897.6,INR,Sri Lakshmi Home Mart,Sri Lakshmi Home Mart,RC-40664,TH-60633
+2026-06-12,6301.2,INR,Lakeview Stores,Lakeview Stores,RC-40665,TH-60652
+2026-06-12,12272.0,INR,Palani Appliances,Palani Appliances,RC-40666,TH-60656
+2026-06-12,10584.6,INR,Royal Stores,Royal Stores,RC-40667,TH-60669
+2026-06-12,31683.0,INR,Star Home Mart,Star Home Mart,RC-40668,TH-60687
+2026-06-12,6608.0,INR,Harbour Traders,Harbour Traders,RC-40669,TH-60703
+2026-06-12,33453.0,INR,Anbu Household,Anbu Household,RC-40670,TH-60766
+2026-06-13,36816.0,INR,Star Stores,Star Stores,RC-40671,TH-60343
+2026-06-13,7363.2,INR,Garden City Traders,Garden City Traders,RC-40672,TH-60423
+2026-06-13,5805.6,INR,Blue Moon Appliances,Blue Moon Appliances,RC-40673,TH-60442
+2026-06-13,12602.4,INR,Temple Town Appliances,Temple Town Appliances,RC-40674,TH-60564
+2026-06-13,13381.2,INR,Pearl City Stores,Pearl City Stores,RC-40675,TH-60586
+2026-06-13,21122.0,INR,Royal Stores,Royal Stores,RC-40676,TH-60614
+2026-06-13,52982.0,INR,Orchid Home Mart,Orchid Home Mart,RC-40677,TH-60641
+2026-06-13,15009.6,INR,Palani Electricals,Palani Electricals,RC-40678,TH-60645
+2026-06-13,14101.0,INR,Lakeview Stores,Lakeview Stores,RC-40679,TH-60679
+2026-06-13,11233.6,INR,Bharani Appliances,Bharani Appliances,RC-40680,TH-60681
+2026-06-13,35282.0,INR,Greenfield Electricals,Greenfield Electricals,RC-40681,TH-60707
+2026-06-13,5251.0,INR,Garden City Home Mart,Garden City Home Mart,RC-40682,TH-60786
+2026-06-13,2124.0,INR,Metro Household,Metro Household,RC-40683,TH-60888
+2026-06-15,8460.6,INR,Harbour Household,Harbour Household,RC-40684,TH-60270
+2026-06-15,3150.6,INR,Star Stores,Star Stores,RC-40685,TH-60358
+2026-06-15,13381.2,INR,Harbour Electricals,Harbour Electricals,RC-40686,TH-60380
+2026-06-15,7929.6,INR,Star Traders,Star Traders,RC-40687,TH-60391
+2026-06-15,4625.6,INR,Sri Lakshmi Traders,Sri Lakshmi Traders,RC-40688,TH-60403
+2026-06-15,3186.0,INR,Harbour Electricals,Harbour Electricals,RC-40689,TH-60410
+2026-06-15,3469.2,INR,Sunrise Household,Sunrise Household,RC-40690,TH-60415
+2026-06-15,8326.08,INR,Greenfield Home Mart,Greenfield Home Mart,RC-40691,TH-60491
+2026-06-15,22561.6,INR,Lakeview Appliances,Lakeview Appliances,RC-40692,TH-60495
+2026-06-15,63578.4,INR,Star Stores,Star Stores,RC-40693,TH-60499
+2026-06-15,30031.0,INR,Temple Town Electricals,Temple Town Electricals,RC-40694,TH-60505
+2026-06-15,16850.4,INR,Bharani Appliances,Bharani Appliances,RC-40695,TH-60546
+2026-06-15,6372.0,INR,Royal Appliances,Royal Appliances,RC-40696,TH-60560
+2026-06-15,31683.0,INR,Star Home Mart,Star Home Mart,RC-40697,TH-60594
+2026-06-15,42385.6,INR,Temple Town Traders,Temple Town Traders,RC-40698,TH-60639
+2026-06-15,7398.6,INR,Orchid Appliances,Orchid Appliances,RC-40699,TH-60670
+2026-06-15,5286.4,INR,Palani Home Mart,Palani Home Mart,RC-40700,TH-60674
+2026-06-15,15894.6,INR,Harbour Appliances,Harbour Appliances,RC-40701,TH-60708
+2026-06-15,3186.0,INR,Palani Electricals,Palani Electricals,RC-40702,TH-60709
+2026-06-15,14101.0,INR,Temple Town Stores,Temple Town Stores,RC-40703,TH-60719
+2026-06-15,52982.0,INR,Anbu Household,Anbu Household,RC-40704,TH-60756
+2026-06-15,33453.0,INR,Garden City Home Mart,Garden City Home Mart,RC-40705,TH-60759
+2026-06-15,4908.8,INR,Orchid Electricals,Orchid Electricals,RC-40706,TH-60767
+2026-06-15,26491.0,INR,Anbu Appliances,Anbu Appliances,RC-40707,TH-60854
+2026-06-15,17346.0,INR,Harbour Traders,Harbour Traders,RC-40708,TH-60892
+2026-06-15,21169.2,INR,Metro Household,Metro Household,RC-40709,TH-60920
+2026-06-15,5628.6,INR,Garden City Stores,Garden City Stores,RC-40710,TH-60932
+2026-06-16,17841.6,INR,Vivid Electricals,Vivid Electricals,RC-40711,TH-60330
+2026-06-16,10584.6,INR,Bharani Home Mart,Bharani Home Mart,RC-40712,TH-60374
+2026-06-16,8920.8,INR,Star Stores,Star Stores,RC-40713,TH-60411
+2026-06-16,3186.0,INR,Garden City Traders,Garden City Traders,RC-40714,TH-60466
+2026-06-16,13381.2,INR,Lakeview Household,Lakeview Household,RC-40715,TH-60469
+2026-06-16,24662.0,INR,Sri Lakshmi Traders,Sri Lakshmi Traders,RC-40716,TH-60535
+2026-06-16,5805.6,INR,Metro Traders,Metro Traders,RC-40717,TH-60539
+2026-06-16,11233.6,INR,Hilltop Appliances,Hilltop Appliances,RC-40718,TH-60595
+2026-06-16,8401.6,INR,Orchid Stores,Orchid Stores,RC-40719,TH-60626
+2026-06-16,13876.8,INR,Temple Town Electricals,Temple Town Electricals,RC-40720,TH-60628
+2026-06-16,3150.6,INR,Sunrise Traders,Sunrise Traders,RC-40721,TH-60629
+2026-06-16,21169.2,INR,Orchid Traders,Orchid Traders,RC-40722,TH-60647
+2026-06-16,3870.4,INR,Hilltop Appliances,Hilltop Appliances,RC-40723,TH-60686
+2026-06-16,12673.2,INR,Vivid Stores,Vivid Stores,RC-40724,TH-60698
+2026-06-16,18018.6,INR,Vivid Home Mart,Vivid Home Mart,RC-40725,TH-60737
+2026-06-16,5310.0,INR,Temple Town Appliances,Temple Town Appliances,RC-40726,TH-60740
+2026-06-16,46020.0,INR,Metro Household,Metro Household,RC-40727,TH-60828
+2026-06-16,8920.8,INR,Hilltop Traders,Hilltop Traders,RC-40728,
+2026-06-16,24662.0,INR,Garden City Stores,Garden City Stores,RC-40729,TH-60930
+2026-06-16,4625.6,INR,Sunrise Stores,Sunrise Stores,RC-40730,TH-60948
+2026-06-16,2902.8,INR,Orchid Household,Orchid Household,RC-40731,TH-60958
+2026-06-17,21192.8,INR,Coastal Home Mart,Coastal Home Mart,RC-40732,TH-60328
+2026-06-17,5805.6,INR,Royal Home Mart,Royal Home Mart,RC-40733,TH-60359
+2026-06-17,28202.0,INR,Lakeview Electricals,Lakeview Electricals,RC-40734,TH-60379
+2026-06-17,2124.0,INR,Star Traders,Star Traders,RC-40735,TH-60407
+2026-06-17,1593.0,INR,Nilgiri Traders,Nilgiri Traders,RC-40736,TH-60416
+2026-06-17,14514.0,INR,Coastal Household,Coastal Household,RC-40737,TH-60435
+2026-06-17,14726.4,INR,Coastal Electricals,Coastal Electricals,RC-40738,TH-60574
+2026-06-17,3964.8,INR,Orchid Stores,Orchid Stores,RC-40739,TH-60610
+2026-06-17,30031.0,INR,Anbu Home Mart,Anbu Home Mart,RC-40740,TH-60691
+2026-06-17,13216.0,INR,Hilltop Appliances,Hilltop Appliances,RC-40741,TH-60714
+2026-06-17,7965.0,INR,Sri Lakshmi Household,Sri Lakshmi Household,RC-40742,TH-60791
+2026-06-17,3186.0,INR,Garden City Stores,Garden City Stores,RC-40743,TH-60821
+2026-06-17,7504.8,INR,Harbour Traders,Harbour Traders,RC-40744,TH-60840
+2026-06-17,7363.2,INR,Hilltop Household,Hilltop Household,RC-40745,TH-60890
+2026-06-17,30680.0,INR,Metro Electricals,Metro Electricals,RC-40746,TH-60896
+2026-06-18,21169.2,INR,Star Traders,Star Traders,RC-40747,TH-60342
+2026-06-18,2902.8,INR,Sunrise Household,Sunrise Household,RC-40748,TH-60357
+2026-06-18,14514.0,INR,Greenfield Household,Greenfield Household,RC-40749,TH-60412
+2026-06-18,2124.0,INR,Vivid Household,Vivid Household,RC-40750,TH-60514
+2026-06-18,21169.2,INR,Pearl City Traders,Pearl City Traders,RC-40751,TH-60567
+2026-06-18,2902.8,INR,Orchid Traders,Orchid Traders,RC-40752,TH-60603
+2026-06-18,6690.6,INR,Palani Household,Palani Household,RC-40753,TH-60612
+2026-06-18,15009.6,INR,Bharani Appliances,Bharani Appliances,RC-40754,TH-60664
+2026-06-18,7740.8,INR,Blue Moon Electricals,Blue Moon Electricals,RC-40755,TH-60705
+2026-06-18,90093.0,INR,Temple Town Appliances,Temple Town Appliances,RC-40756,TH-60728
+2026-06-18,3186.0,INR,Temple Town Traders,Temple Town Traders,RC-40757,TH-60730
+2026-06-18,72074.4,INR,Temple Town Electricals,Temple Town Electricals,RC-40758,TH-60748
+2026-06-18,26491.0,INR,Coastal Electricals,Coastal Electricals,RC-40759,TH-60778
+2026-06-18,14042.0,INR,Garden City Home Mart,Garden City Home Mart,RC-40760,TH-60859
+2026-06-18,36616.0,INR,Garden City Stores,Garden City Stores,RC-40761,TH-60971
+2026-06-19,7740.8,INR,Bharani Home Mart,Bharani Home Mart,RC-40762,TH-60406
+2026-06-19,63578.4,INR,Garden City Traders,Garden City Traders,RC-40763,TH-60443
+2026-06-19,25346.4,INR,Hilltop Stores,Hilltop Stores,RC-40764,TH-60463
+2026-06-19,9251.2,INR,Pearl City Traders,Pearl City Traders,RC-40765,TH-60558
+2026-06-19,10584.6,INR,Star Home Mart,Star Home Mart,RC-40766,TH-60575
+2026-06-19,24544.0,INR,Sunrise Home Mart,Sunrise Home Mart,RC-40767,TH-60631
+2026-06-19,6372.0,INR,Palani Traders,Palani Traders,RC-40768,TH-60637
+2026-06-19,3964.8,INR,Temple Town Traders,Temple Town Traders,RC-40769,TH-60658
+2026-06-19,19729.6,INR,Temple Town Appliances,Temple Town Appliances,RC-40770,TH-60667
+2026-06-19,90093.0,INR,Palani Household,Palani Household,RC-40771,TH-60721
+2026-06-19,9864.8,INR,Bharani Electricals,Bharani Electricals,RC-40772,TH-60988
+2026-06-19,42303.0,INR,Bharani Traders,Bharani Traders,RC-40773,TH-61019
+2026-06-20,11233.6,INR,Bharani Home Mart,Bharani Home Mart,RC-40774,TH-60368
+2026-06-20,13990.08,INR,Harbour Household,Harbour Household,RC-40775,TH-60459
+2026-06-20,9817.6,INR,Nilgiri Home Mart,Nilgiri Home Mart,RC-40776,TH-60522
+2026-06-20,4908.8,INR,Harbour Household,Harbour Household,RC-40777,TH-60526
+2026-06-20,3186.0,INR,Anbu Traders,Anbu Traders,RC-40778,TH-60538
+2026-06-20,7021.0,INR,Lakeview Stores,Lakeview Stores,RC-40779,TH-60695
+2026-06-20,15340.0,INR,Pearl City Traders,Pearl City Traders,RC-40780,TH-60731
+2026-06-20,3870.4,INR,Hilltop Electricals,Hilltop Electricals,RC-40781,TH-60747
+2026-06-20,14101.0,INR,Coastal Electricals,Coastal Electricals,RC-40782,TH-60798
+2026-06-20,7504.8,INR,Orchid Electricals,Orchid Electricals,RC-40783,TH-60803
+2026-06-20,8590.4,INR,Nilgiri Appliances,Nilgiri Appliances,RC-40784,TH-60919
+2026-06-20,42338.4,INR,Royal Electricals,Royal Electricals,RC-40785,TH-60941
+2026-06-20,3469.2,INR,Nilgiri Appliances,Nilgiri Appliances,RC-40786,TH-60950
+2026-06-20,52982.0,INR,Harbour Traders,Harbour Traders,RC-40787,TH-60984
+2026-06-22,8024.0,INR,Palani Home Mart,Palani Home Mart,RC-40788,TH-59895
+2026-06-22,11564.0,INR,Nilgiri Home Mart,Nilgiri Home Mart,RC-40789,TH-60409
+2026-06-22,2124.0,INR,Sunrise Household,Sunrise Household,RC-40790,TH-60479
+2026-06-22,18762.0,INR,Vivid Electricals,Vivid Electricals,RC-40791,TH-60602
+2026-06-22,48049.6,INR,Sri Lakshmi Home Mart,Sri Lakshmi Home Mart,RC-40792,TH-60608
+2026-06-22,9817.6,INR,Sri Lakshmi Stores,Sri Lakshmi Stores,RC-40793,TH-60609
+2026-06-22,11611.2,INR,Blue Moon Electricals,Blue Moon Electricals,RC-40794,TH-60654
+2026-06-22,6690.6,INR,Palani Household,Palani Household,RC-40795,TH-60729
+2026-06-22,3681.6,INR,Sri Lakshmi Electricals,Sri Lakshmi Electricals,RC-40796,TH-60732
+2026-06-22,8401.6,INR,Temple Town Electricals,Temple Town Electricals,RC-40797,TH-60744
+2026-06-22,5782.0,INR,Pearl City Traders,Pearl City Traders,RC-40798,TH-60750
+2026-06-22,21122.0,INR,Blue Moon Electricals,Blue Moon Electricals,RC-40799,TH-60753
+2026-06-22,31789.2,INR,Anbu Home Mart,Anbu Home Mart,RC-40800,TH-60776
+2026-06-22,36037.2,INR,Hilltop Appliances,Hilltop Appliances,RC-40801,TH-60830
+2026-06-22,90093.0,INR,Star Home Mart,Star Home Mart,RC-40802,TH-60838
+2026-06-22,4212.6,INR,Sri Lakshmi Appliances,Sri Lakshmi Appliances,RC-40803,TH-60850
+2026-06-22,2124.0,INR,Nilgiri Electricals,Nilgiri Electricals,RC-40804,TH-60858
+2026-06-22,21122.0,INR,Garden City Home Mart,Garden City Home Mart,RC-40805,TH-60906
+2026-06-22,45651.84,INR,Orchid Electricals,Orchid Electricals,RC-40806,TH-60910
+2026-06-22,19729.6,INR,Royal Household,Royal Household,RC-40807,TH-60911
+2026-06-22,8401.6,INR,Harbour Traders,Harbour Traders,RC-40808,TH-60923
+2026-06-23,9676.0,INR,Star Appliances,Star Appliances,RC-40809,TH-60482
+2026-06-23,13216.0,INR,Star Traders,Star Traders,RC-40810,TH-60492
+2026-06-23,5616.8,INR,Harbour Electricals,Harbour Electricals,RC-40811,TH-60533
+2026-06-23,11233.6,INR,Sunrise Household,Sunrise Household,RC-40812,TH-60550
+2026-06-23,9817.6,INR,Garden City Appliances,Garden City Appliances,RC-40813,
+2026-06-23,12272.0,INR,Royal Home Mart,Royal Home Mart,RC-40814,TH-60583
+2026-06-23,11151.0,INR,Palani Electricals,Palani Electricals,RC-40815,TH-60632
+2026-06-23,42303.0,INR,Greenfield Household,Greenfield Household,RC-40816,TH-60640
+2026-06-23,5628.6,INR,Temple Town Traders,Temple Town Traders,RC-40817,TH-60660
+2026-06-23,31683.0,INR,Sri Lakshmi Electricals,Sri Lakshmi Electricals,RC-40818,TH-60684
+2026-06-23,52982.0,INR,Temple Town Electricals,Temple Town Electricals,RC-40819,TH-60720
+2026-06-23,10584.6,INR,Sunrise Traders,Sunrise Traders,RC-40820,TH-60725
+2026-06-23,29594.4,INR,Metro Home Mart,Metro Home Mart,RC-40821,TH-60741
+2026-06-23,2655.0,INR,Vivid Home Mart,Vivid Home Mart,RC-40822,TH-60772
+2026-06-23,42385.6,INR,Palani Appliances,Palani Appliances,RC-40823,TH-60789
+2026-06-23,16850.4,INR,Sunrise Traders,Sunrise Traders,RC-40824,TH-60826
+2026-06-23,4838.0,INR,Royal Stores,Royal Stores,RC-40825,TH-60847
+2026-06-23,30680.0,INR,Palani Stores,Palani Stores,RC-40826,TH-60866
+2026-06-23,13381.2,INR,Orchid Household,Orchid Household,RC-40827,TH-60899
+2026-06-23,4212.6,INR,Bharani Electricals,Bharani Electricals,RC-40828,TH-60913
+2026-06-23,22514.4,INR,Hilltop Household,Hilltop Household,RC-40829,TH-60944
+2026-06-24,16921.2,INR,Hilltop Household,Hilltop Household,RC-40830,TH-60074
+2026-06-24,79473.0,INR,Vivid Appliances,Vivid Appliances,RC-40831,TH-60432
+2026-06-24,10572.8,INR,Nilgiri Home Mart,Nilgiri Home Mart,RC-40832,TH-60494
+2026-06-24,60062.0,INR,Star Stores,Star Stores,RC-40833,TH-60642
+2026-06-24,46020.0,INR,Temple Town Appliances,Temple Town Appliances,RC-40834,TH-60693
+2026-06-24,42303.0,INR,Palani Appliances,Palani Appliances,RC-40835,TH-60722
+2026-06-24,8920.8,INR,Lakeview Stores,Lakeview Stores,RC-40836,TH-60726
+2026-06-24,9251.2,INR,Bharani Appliances,Bharani Appliances,RC-40837,TH-60755
+2026-06-24,7929.6,INR,Star Home Mart,Star Home Mart,RC-40838,TH-60760
+2026-06-24,60062.0,INR,Palani Stores,Palani Stores,RC-40839,TH-60816
+2026-06-24,30680.0,INR,Nilgiri Appliances,Nilgiri Appliances,RC-40840,TH-60945
+2026-06-24,5286.4,INR,Vivid Traders,Vivid Traders,RC-40841,TH-60981
+2026-06-24,6690.6,INR,Nilgiri Stores,Nilgiri Stores,RC-40842,TH-60983
+2026-06-24,36037.2,INR,Sri Lakshmi Household,Sri Lakshmi Household,RC-40843,TH-60996
+2026-06-24,2655.0,INR,Pearl City Household,Pearl City Household,RC-40844,TH-61054
+2026-06-24,16897.6,INR,Metro Household,Metro Household,RC-40845,TH-61097
+2026-06-25,18018.6,INR,Sunrise Household,Sunrise Household,RC-40846,TH-60465
+2026-06-25,16921.2,INR,Bharani Stores,Bharani Stores,RC-40847,TH-60474
+2026-06-25,30680.0,INR,Hilltop Stores,Hilltop Stores,RC-40848,TH-60513
+2026-06-25,8425.2,INR,Metro Stores,Metro Stores,RC-40849,TH-60525
+2026-06-25,12331.0,INR,Vivid Electricals,Vivid Electricals,RC-40850,TH-60536
+2026-06-25,12673.2,INR,Harbour Electricals,Harbour Electricals,RC-40851,TH-60557
+2026-06-25,9817.6,INR,Harbour Electricals,Harbour Electricals,RC-40852,TH-60604
+2026-06-25,6608.0,INR,Lakeview Electricals,Lakeview Electricals,RC-40853,TH-60618
+2026-06-25,3681.6,INR,Sri Lakshmi Home Mart,Sri Lakshmi Home Mart,RC-40854,TH-60666
+2026-06-25,15859.2,INR,Orchid Traders,Orchid Traders,RC-40855,TH-60701
+2026-06-25,18408.0,INR,Lakeview Stores,Lakeview Stores,RC-40856,TH-60711
+2026-06-25,52982.0,INR,Metro Traders,Metro Traders,RC-40857,TH-60743
+2026-06-25,11280.8,INR,Sri Lakshmi Electricals,Sri Lakshmi Electricals,RC-40858,TH-60765
+2026-06-25,21169.2,INR,Vivid Stores,Vivid Stores,RC-40859,TH-60777
+2026-06-25,16921.2,INR,Royal Traders,Royal Traders,RC-40860,TH-60829
+2026-06-25,18408.0,INR,Palani Home Mart,Palani Home Mart,RC-40861,TH-60862
+2026-06-25,11280.8,INR,Blue Moon Traders,Blue Moon Traders,RC-40862,TH-60878
+2026-06-25,16897.6,INR,Sri Lakshmi Appliances,Sri Lakshmi Appliances,RC-40863,TH-60898
+2026-06-25,13876.8,INR,Harbour Traders,Harbour Traders,RC-40864,TH-61058
+2026-06-25,6301.2,INR,Orchid Electricals,Orchid Electricals,RC-40865,TH-61075
+2026-06-25,8425.2,INR,Anbu Appliances,Anbu Appliances,RC-40866,TH-61081
+2026-06-26,12331.0,INR,Pearl City Home Mart,Pearl City Home Mart,RC-40867,TH-60456
+2026-06-26,11151.0,INR,Nilgiri Home Mart,Nilgiri Home Mart,RC-40868,TH-60507
+2026-06-26,4200.8,INR,Star Stores,Star Stores,RC-40869,TH-60547
+2026-06-26,9676.0,INR,Anbu Traders,Anbu Traders,RC-40870,TH-60572
+2026-06-26,21169.2,INR,Anbu Traders,Anbu Traders,RC-40871,TH-60619
+2026-06-26,3469.2,INR,Lakeview Household,Lakeview Household,RC-40872,TH-60662
+2026-06-26,46020.0,INR,Star Stores,Star Stores,RC-40873,TH-60678
+2026-06-26,31333.0,INR,Orchid Appliances,Orchid Appliances,RC-40874,TH-60692
+2026-06-26,22561.6,INR,Metro Home Mart,Metro Home Mart,RC-40875,TH-60694
+2026-06-26,52923.0,INR,Royal Appliances,Royal Appliances,RC-40876,TH-60715
+2026-06-26,9864.8,INR,Hilltop Electricals,Hilltop Electricals,RC-40877,TH-60723
+2026-06-26,33453.0,INR,Palani Electricals,Palani Electricals,RC-40878,TH-60773
+2026-06-26,24544.0,INR,Coastal Electricals,Coastal Electricals,RC-40879,TH-60774
+2026-06-26,29594.4,INR,Metro Traders,Metro Traders,RC-40880,TH-60856
+2026-06-26,30031.0,INR,Temple Town Electricals,Temple Town Electricals,RC-40881,TH-60873
+2026-06-26,12673.2,INR,Nilgiri Appliances,Nilgiri Appliances,RC-40882,TH-61036
+2026-06-26,13876.8,INR,Hilltop Household,Hilltop Household,RC-40883,TH-61051
+2026-06-27,22561.6,INR,Anbu Traders,Anbu Traders,RC-40884,TH-60562
+2026-06-27,18762.0,INR,Anbu Stores,Anbu Stores,RC-40885,TH-60717
+2026-06-27,7965.0,INR,Temple Town Stores,Temple Town Stores,RC-40886,TH-60822
+2026-06-27,7929.6,INR,Pearl City Stores,Pearl City Stores,RC-40887,TH-60845
+2026-06-27,6372.0,INR,Hilltop Appliances,Hilltop Appliances,RC-40888,TH-60849
+2026-06-27,11233.6,INR,Lakeview Traders,Lakeview Traders,RC-40889,TH-60868
+2026-06-27,11233.6,INR,Temple Town Appliances,Temple Town Appliances,RC-40890,TH-60875
+2026-06-27,9864.8,INR,Garden City Electricals,Garden City Electricals,RC-40891,TH-60955
+2026-06-27,21063.0,INR,Garden City Home Mart,Garden City Home Mart,RC-40892,TH-60987
+2026-06-27,5616.8,INR,Royal Electricals,Royal Electricals,RC-40893,TH-61071
+2026-06-27,42303.0,INR,Anbu Household,Anbu Household,RC-40894,TH-61094
+2026-06-27,52982.0,INR,Sunrise Stores,Sunrise Stores,RC-40895,TH-61118
+2026-06-27,15009.6,INR,Nilgiri Appliances,Nilgiri Appliances,RC-40896,TH-61134
+2026-06-29,11233.6,INR,Harbour Home Mart,Harbour Home Mart,RC-40897,TH-60506
+2026-06-29,12331.0,INR,Sri Lakshmi Traders,Sri Lakshmi Traders,RC-40898,TH-60512
+2026-06-29,18408.0,INR,Star Stores,Star Stores,RC-40899,TH-60532
+2026-06-29,21169.2,INR,Harbour Electricals,Harbour Electricals,RC-40900,TH-60554
+2026-06-29,7504.8,INR,Vivid Household,Vivid Household,RC-40901,TH-60588
+2026-06-29,21122.0,INR,Vivid Electricals,Vivid Electricals,RC-40902,TH-60593
+2026-06-29,15340.0,INR,Vivid Appliances,Vivid Appliances,RC-40903,TH-60621
+2026-06-29,3469.2,INR,Nilgiri Home Mart,Nilgiri Home Mart,RC-40904,TH-60651
+2026-06-29,31589.2,INR,Sunrise Household,Sunrise Household,RC-40905,TH-60689
+2026-06-29,42338.4,INR,Star Traders,Star Traders,RC-40906,TH-60702
+2026-06-29,8920.8,INR,Orchid Stores,Orchid Stores,RC-40907,TH-60745
+2026-06-29,24662.0,INR,Temple Town Electricals,Temple Town Electricals,RC-40908,TH-60749
+2026-06-29,21063.0,INR,Palani Stores,Palani Stores,RC-40909,TH-60763
+2026-06-29,35282.0,INR,Palani Traders,Palani Traders,RC-40910,TH-60764
+2026-06-29,22302.0,INR,Palani Home Mart,Palani Home Mart,RC-40911,TH-60787
+2026-06-29,9864.8,INR,Metro Traders,Metro Traders,RC-40912,TH-60794
+2026-06-29,21063.0,INR,Star Home Mart,Star Home Mart,RC-40913,TH-60820
+2026-06-29,3870.4,INR,Sri Lakshmi Home Mart,Sri Lakshmi Home Mart,RC-40914,TH-60825
+2026-06-29,2124.0,INR,Palani Appliances,Palani Appliances,RC-40915,TH-60834
+2026-06-29,7965.0,INR,Temple Town Traders,Temple Town Traders,RC-40916,TH-60851
+2026-06-29,24544.0,INR,Anbu Electricals,Anbu Electricals,RC-40917,TH-60900
+2026-06-29,7740.8,INR,Sunrise Stores,Sunrise Stores,RC-40918,TH-60927
+2026-06-29,9676.0,INR,Hilltop Traders,Hilltop Traders,RC-40919,TH-60960
+2026-06-29,11611.2,INR,Hilltop Household,Hilltop Household,RC-40920,TH-61010
+2026-06-29,15340.0,INR,Vivid Traders,Vivid Traders,RC-40921,TH-61028
+2026-06-29,36993.0,INR,Orchid Household,Orchid Household,RC-40922,TH-61043
+2026-06-29,6136.0,INR,Garden City Stores,Garden City Stores,RC-40923,TH-61087
+2026-06-29,14990.0,INR,Bharani Traders,Bharani Traders,RC-40924,TH-61138
+2026-06-30,9676.0,INR,Royal Home Mart,Royal Home Mart,RC-40925,TH-60607
+2026-06-30,5805.6,INR,Vivid Traders,Vivid Traders,RC-40926,TH-60663
+2026-06-30,31683.0,INR,Star Stores,Star Stores,RC-40927,TH-60696
+2026-06-30,8425.2,INR,Temple Town Appliances,Temple Town Appliances,RC-40928,TH-60746
+2026-06-30,28143.0,INR,Lakeview Traders,Lakeview Traders,RC-40929,TH-60796
+2026-06-30,7929.6,INR,Palani Electricals,Palani Electricals,RC-40930,TH-60934
+2026-06-30,33842.4,INR,Coastal Electricals,Coastal Electricals,RC-40931,TH-60940
+2026-06-30,33842.4,INR,Hilltop Traders,Hilltop Traders,RC-40932,TH-61156
+2026-07-01,35282.0,INR,Star Appliances,Star Appliances,RC-40933,TH-60530
+2026-07-01,30031.0,INR,Star Stores,Star Stores,RC-40934,TH-60565
+2026-07-01,15859.2,INR,Star Traders,Star Traders,RC-40935,TH-60597
+2026-07-01,6938.4,INR,Garden City Household,Garden City Household,RC-40936,TH-60634
+2026-07-01,26491.0,INR,Vivid Household,Vivid Household,RC-40937,TH-60661
+2026-07-01,4838.0,INR,Blue Moon Home Mart,Blue Moon Home Mart,RC-40938,TH-60704
+2026-07-01,46020.0,INR,Harbour Electricals,Harbour Electricals,RC-40939,TH-60724
+2026-07-01,18408.0,INR,Sri Lakshmi Home Mart,Sri Lakshmi Home Mart,RC-40940,TH-60779
+2026-07-01,52982.0,INR,Sunrise Home Mart,Sunrise Home Mart,RC-40941,TH-60836
+2026-07-01,7986.24,INR,Star Home Mart,Star Home Mart,RC-40942,TH-60870
+2026-07-01,25346.4,INR,Sunrise Home Mart,Sunrise Home Mart,RC-40943,TH-60881
+2026-07-01,14042.0,INR,Sri Lakshmi Home Mart,Sri Lakshmi Home Mart,RC-40944,TH-60884
+2026-07-01,52982.0,INR,Sunrise Stores,Sunrise Stores,RC-40945,TH-61016
+2026-07-01,46020.0,INR,Pearl City Electricals,Pearl City Electricals,RC-40946,TH-61104
+2026-07-01,7929.6,INR,Sri Lakshmi Appliances,Sri Lakshmi Appliances,RC-40947,TH-61107
+2026-07-02,33842.4,INR,Anbu Appliances,Anbu Appliances,RC-40948,TH-60017
+2026-07-02,10561.0,INR,Coastal Household,Coastal Household,RC-40949,TH-60568
+2026-07-02,46020.0,INR,Vivid Household,Vivid Household,RC-40950,TH-60590
+2026-07-02,5251.0,INR,Greenfield Home Mart,Greenfield Home Mart,RC-40951,TH-60761
+2026-07-02,4248.0,INR,Orchid Stores,Orchid Stores,RC-40952,TH-60790
+2026-07-02,7363.2,INR,Lakeview Stores,Lakeview Stores,RC-40953,TH-60824
+2026-07-02,10572.8,INR,Pearl City Traders,Pearl City Traders,RC-40954,TH-60860
+2026-07-02,7740.8,INR,Royal Appliances,Royal Appliances,RC-40955,TH-60865
+2026-07-02,18762.0,INR,Orchid Traders,Orchid Traders,RC-40956,TH-60931
+2026-07-02,19824.0,INR,Palani Electricals,Palani Electricals,RC-40957,TH-60962
+2026-07-02,36037.2,INR,Sri Lakshmi Home Mart,Sri Lakshmi Home Mart,RC-40958,TH-60970
+2026-07-02,2124.0,INR,Garden City Electricals,Garden City Electricals,RC-40959,TH-61033
+2026-07-02,36037.2,INR,Metro Household,Metro Household,RC-40960,TH-61147
+2026-07-02,13216.0,INR,Anbu Household,Anbu Household,RC-40961,TH-61187
+2026-07-03,28143.0,INR,Garden City Household,Garden City Household,RC-40962,TH-60580
+2026-07-03,11280.8,INR,Sri Lakshmi Traders,Sri Lakshmi Traders,RC-40963,TH-60591
+2026-07-03,9381.0,INR,Star Traders,Star Traders,RC-40964,TH-60638
+2026-07-03,16850.4,INR,Metro Stores,Metro Stores,RC-40965,TH-60752
+2026-07-03,30031.0,INR,Palani Household,Palani Household,RC-40966,TH-60805
+2026-07-03,60062.0,INR,Orchid Appliances,Orchid Appliances,RC-40967,TH-60812
+2026-07-03,31789.2,INR,Royal Stores,Royal Stores,RC-40968,TH-60839
+2026-07-03,2655.0,INR,Temple Town Electricals,Temple Town Electricals,RC-40969,TH-60855
+2026-07-03,7021.0,INR,Royal Appliances,Royal Appliances,RC-40970,TH-60869
+2026-07-03,21169.2,INR,Hilltop Home Mart,Hilltop Home Mart,RC-40971,TH-60879
+2026-07-03,24024.8,INR,Temple Town Electricals,Temple Town Electricals,RC-40972,TH-60894
+2026-07-03,6938.4,INR,Harbour Appliances,Harbour Appliances,RC-40973,TH-60905
+2026-07-03,14797.2,INR,Pearl City Traders,Pearl City Traders,RC-40974,TH-60942
+2026-07-03,18408.0,INR,Anbu Appliances,Anbu Appliances,RC-40975,TH-61011
+2026-07-03,13761.16,INR,Pearl City Appliances,Pearl City Appliances,RC-40976,TH-61059
+2026-07-03,3964.8,INR,Garden City Electricals,Garden City Electricals,RC-40977,TH-61204
+2026-07-04,14042.0,INR,Vivid Traders,Vivid Traders,RC-40978,TH-60370
+2026-07-04,26491.0,INR,Pearl City Home Mart,Pearl City Home Mart,RC-40979,TH-60576
+2026-07-04,31683.0,INR,Sri Lakshmi Stores,Sri Lakshmi Stores,RC-40980,TH-60644
+2026-07-04,16850.4,INR,Sunrise Household,Sunrise Household,RC-40981,TH-60680
+2026-07-04,7929.6,INR,Harbour Electricals,Harbour Electricals,RC-40982,TH-60727
+2026-07-04,12673.2,INR,Metro Traders,Metro Traders,RC-40983,TH-60808
+2026-07-04,26491.0,INR,Lakeview Stores,Lakeview Stores,RC-40984,TH-60827
+2026-07-04,52923.0,INR,Temple Town Electricals,Temple Town Electricals,RC-40985,TH-60843
+2026-07-04,79273.0,INR,Royal Appliances,Royal Appliances,RC-40986,TH-60895
+2026-07-04,22302.0,INR,Royal Stores,Royal Stores,RC-40987,TH-60935
+2026-07-04,21192.8,INR,Coastal Electricals,Coastal Electricals,RC-40988,TH-60938
+2026-07-04,14112.8,INR,Bharani Appliances,Bharani Appliances,RC-40989,TH-60953
+2026-07-04,21192.8,INR,Palani Electricals,Palani Electricals,RC-40990,TH-60978
+2026-07-04,6301.2,INR,Pearl City Traders,Pearl City Traders,RC-40991,TH-60985
+2026-07-04,12673.2,INR,Garden City Stores,Garden City Stores,RC-40992,TH-61012
+2026-07-04,15009.6,INR,Temple Town Home Mart,Temple Town Home Mart,RC-40993,TH-61017
+2026-07-04,46020.0,INR,Bharani Electricals,Bharani Electricals,RC-40994,TH-61044
+2026-07-04,18408.0,INR,Bharani Traders,Bharani Traders,RC-40995,TH-61171
+2026-07-06,9864.8,INR,Greenfield Stores,Greenfield Stores,RC-40996,TH-60615
+2026-07-06,8920.8,INR,Garden City Household,Garden City Household,RC-40997,TH-60616
+2026-07-06,28225.6,INR,Sunrise Electricals,Sunrise Electricals,RC-40998,TH-60646
+2026-07-06,30031.0,INR,Bharani Stores,Bharani Stores,RC-40999,TH-60699
+2026-07-06,60062.0,INR,Lakeview Appliances,Lakeview Appliances,RC-41000,TH-60700
+2026-07-06,36993.0,INR,Nilgiri Home Mart,Nilgiri Home Mart,RC-41001,TH-60781
+2026-07-06,5782.0,INR,Sunrise Household,Sunrise Household,RC-41002,TH-60784
+2026-07-06,12331.0,INR,Lakeview Appliances,Lakeview Appliances,RC-41003,TH-60800
+2026-07-06,15009.6,INR,Hilltop Appliances,Hilltop Appliances,RC-41004,TH-60807
+2026-07-06,10584.6,INR,Coastal Household,Coastal Household,RC-41005,TH-60823
+2026-07-06,48049.6,INR,Hilltop Home Mart,Hilltop Home Mart,RC-41006,TH-60831
+2026-07-06,19729.6,INR,Lakeview Stores,Lakeview Stores,RC-41007,TH-60877
+2026-07-06,24544.0,INR,Sunrise Traders,Sunrise Traders,RC-41008,TH-60883
+2026-07-06,29594.4,INR,Hilltop Appliances,Hilltop Appliances,RC-41009,
+2026-07-06,8401.6,INR,Orchid Stores,Orchid Stores,RC-41010,TH-60889
+2026-07-06,11151.0,INR,Anbu Electricals,Anbu Electricals,RC-41011,TH-60893
+2026-07-06,4838.0,INR,Royal Appliances,Royal Appliances,RC-41012,TH-60912
+2026-07-06,21169.2,INR,Royal Appliances,Royal Appliances,RC-41013,TH-60918
+2026-07-06,19824.0,INR,Sunrise Home Mart,Sunrise Home Mart,RC-41014,TH-60922
+2026-07-06,12272.0,INR,Temple Town Appliances,Temple Town Appliances,RC-41015,TH-60963
+2026-07-06,8425.2,INR,Orchid Appliances,Orchid Appliances,RC-41016,TH-60979
+2026-07-06,6336.6,INR,Temple Town Electricals,Temple Town Electricals,RC-41017,TH-61018
+2026-07-06,24662.0,INR,Star Home Mart,Star Home Mart,RC-41018,TH-61025
+2026-07-06,52923.0,INR,Hilltop Household,Hilltop Household,RC-41019,TH-61041
+2026-07-06,6301.2,INR,Metro Appliances,Metro Appliances,RC-41020,TH-61047
+2026-07-06,4838.0,INR,Sunrise Traders,Sunrise Traders,RC-41021,TH-61048
+2026-07-06,5805.6,INR,Garden City Home Mart,Garden City Home Mart,RC-41022,TH-61083
+2026-07-06,26762.4,INR,Nilgiri Appliances,Nilgiri Appliances,RC-41023,TH-61098
+2026-07-06,9864.8,INR,Garden City Home Mart,Garden City Home Mart,RC-41024,TH-61191
+2026-07-06,18762.0,INR,Nilgiri Stores,Nilgiri Stores,RC-41025,TH-61196
+2026-07-06,9381.0,INR,Royal Electricals,Royal Electricals,RC-41026,TH-61220
+2026-07-06,48049.6,INR,Orchid Electricals,Orchid Electricals,RC-41027,TH-61222
+2026-07-06,7740.8,INR,Nilgiri Stores,Nilgiri Stores,RC-41028,TH-61236
+2026-07-06,17346.0,INR,Nilgiri Appliances,Nilgiri Appliances,RC-41029,TH-61248
+2026-07-07,26491.0,INR,Palani Home Mart,Palani Home Mart,RC-41030,TH-60063
+2026-07-07,7021.0,INR,Lakeview Household,Lakeview Household,RC-41031,TH-60710
+2026-07-07,14112.8,INR,Nilgiri Home Mart,Nilgiri Home Mart,RC-41032,TH-60736
+2026-07-07,14042.0,INR,Harbour Electricals,Harbour Electricals,RC-41033,TH-60769
+2026-07-07,5251.0,INR,Metro Traders,Metro Traders,RC-41034,TH-60947
+2026-07-07,12272.0,INR,Coastal Traders,Coastal Traders,RC-41035,TH-60994
+2026-07-07,4625.6,INR,Star Home Mart,Star Home Mart,RC-41036,TH-61024
+2026-07-07,14726.4,INR,Metro Home Mart,Metro Home Mart,RC-41037,TH-61034
+2026-07-07,42338.4,INR,Blue Moon Electricals,Blue Moon Electricals,RC-41038,TH-61040
+2026-07-07,30680.0,INR,Hilltop Traders,Hilltop Traders,RC-41039,TH-61068
+2026-07-07,9204.0,INR,Bharani Electricals,Bharani Electricals,RC-41040,TH-61122
+2026-07-07,5286.4,INR,Hilltop Household,Hilltop Household,RC-41041,TH-61238
+2026-07-08,22561.6,INR,Blue Moon Stores,Blue Moon Stores,RC-41042,TH-60296
+2026-07-08,14514.0,INR,Harbour Stores,Harbour Stores,RC-41043,TH-60811
+2026-07-08,7504.8,INR,Nilgiri Traders,Nilgiri Traders,RC-41044,TH-60861
+2026-07-08,24544.0,INR,Palani Electricals,Palani Electricals,RC-41045,TH-60917
+2026-07-08,3186.0,INR,Blue Moon Traders,Blue Moon Traders,RC-41046,TH-60952
+2026-07-08,12673.2,INR,Star Home Mart,Star Home Mart,RC-41047,TH-60998
+2026-07-08,5628.6,INR,Pearl City Stores,Pearl City Stores,RC-41048,TH-60999
+2026-07-08,10584.6,INR,Temple Town Traders,Temple Town Traders,RC-41049,TH-61035
+2026-07-08,5782.0,INR,Nilgiri Household,Nilgiri Household,RC-41050,TH-61139
+2026-07-08,4838.0,INR,Metro Electricals,Metro Electricals,RC-41051,TH-61142
+2026-07-08,46020.0,INR,Nilgiri Electricals,Nilgiri Electricals,RC-41052,TH-61176
+2026-07-08,19824.0,INR,Vivid Traders,Vivid Traders,RC-41053,TH-61195
+2026-07-09,31683.0,INR,Bharani Home Mart,Bharani Home Mart,RC-41054,TH-60671
+2026-07-09,79473.0,INR,Star Household,Star Household,RC-41055,TH-60682
+2026-07-09,7740.8,INR,Greenfield Home Mart,Greenfield Home Mart,RC-41056,TH-60706
+2026-07-09,12272.0,INR,Temple Town Household,Temple Town Household,RC-41057,TH-60771
+2026-07-09,12272.0,INR,Lakeview Appliances,Lakeview Appliances,RC-41058,TH-60806
+2026-07-09,7398.6,INR,Coastal Electricals,Coastal Electricals,RC-41059,TH-60882
+2026-07-09,6336.6,INR,Pearl City Traders,Pearl City Traders,RC-41060,TH-60943
+2026-07-09,6966.72,INR,Lakeview Stores,Lakeview Stores,RC-41061,TH-60949
+2026-07-09,10561.0,INR,Palani Traders,Palani Traders,RC-41062,TH-61000
+2026-07-09,18408.0,INR,Pearl City Stores,Pearl City Stores,RC-41063,TH-61015
+2026-07-09,21169.2,INR,Palani Electricals,Palani Electricals,RC-41064,TH-61077
+2026-07-09,26762.4,INR,Royal Household,Royal Household,RC-41065,TH-61099
+2026-07-09,24544.0,INR,Sri Lakshmi Appliances,Sri Lakshmi Appliances,RC-41066,TH-61256
+2026-07-09,7965.0,INR,Orchid Electricals,Orchid Electricals,RC-41067,TH-61310
+2026-07-10,22514.4,INR,Anbu Appliances,Anbu Appliances,RC-41068,TH-60489
+2026-07-10,17841.6,INR,Garden City Household,Garden City Household,RC-41069,TH-60785
+2026-07-10,36993.0,INR,Pearl City Stores,Pearl City Stores,RC-41070,TH-61004
+2026-07-10,35282.0,INR,Palani Stores,Palani Stores,RC-41071,TH-61006
+2026-07-10,11151.0,INR,Metro Traders,Metro Traders,RC-41072,TH-61030
+2026-07-10,5782.0,INR,Orchid Appliances,Orchid Appliances,RC-41073,TH-61046
+2026-07-10,18018.6,INR,Orchid Stores,Orchid Stores,RC-41074,TH-61066
+2026-07-10,28143.0,INR,Garden City Home Mart,Garden City Home Mart,RC-41075,TH-61164
+2026-07-10,22561.6,INR,Garden City Home Mart,Garden City Home Mart,RC-41076,TH-61167
+2026-07-10,21192.8,INR,Nilgiri Appliances,Nilgiri Appliances,RC-41077,TH-61214
+2026-07-10,2655.0,INR,Greenfield Appliances,Greenfield Appliances,RC-41078,TH-61290
+2026-07-11,14101.0,INR,Harbour Household,Harbour Household,RC-41079,TH-60676
+2026-07-11,5805.6,INR,Lakeview Appliances,Lakeview Appliances,RC-41080,TH-60713
+2026-07-11,9676.0,INR,Lakeview Electricals,Lakeview Electricals,RC-41081,TH-60815
+2026-07-11,1593.0,INR,Vivid Household,Vivid Household,RC-41082,TH-60837
+2026-07-11,48049.6,INR,Royal Home Mart,Royal Home Mart,RC-41083,TH-60863
+2026-07-11,2655.0,INR,Harbour Home Mart,Harbour Home Mart,RC-41084,TH-60903
+2026-07-11,72074.4,INR,Palani Electricals,Palani Electricals,RC-41085,TH-60904
+2026-07-11,16897.6,INR,Star Home Mart,Star Home Mart,RC-41086,TH-60933
+2026-07-11,6301.2,INR,Temple Town Electricals,Temple Town Electricals,RC-41087,TH-60936
+2026-07-11,6136.0,INR,Blue Moon Electricals,Blue Moon Electricals,RC-41088,TH-61005
+2026-07-11,4248.0,INR,Royal Stores,Royal Stores,RC-41089,TH-61056
+2026-07-11,12602.4,INR,Palani Traders,Palani Traders,RC-41090,TH-61057
+2026-07-11,18762.0,INR,Temple Town Electricals,Temple Town Electricals,RC-41091,TH-61112
+2026-07-11,22302.0,INR,Garden City Home Mart,Garden City Home Mart,RC-41092,TH-61269
+2026-07-11,15894.6,INR,Pearl City Household,Pearl City Household,RC-41093,TH-61318
+2026-07-13,10502.0,INR,Star Traders,Star Traders,RC-41094,TH-60733
+2026-07-13,4838.0,INR,Greenfield Household,Greenfield Household,RC-41095,TH-60735
+2026-07-13,11280.8,INR,Harbour Electricals,Harbour Electricals,RC-41096,TH-60739
+2026-07-13,9251.2,INR,Lakeview Household,Lakeview Household,RC-41097,TH-60742
+2026-07-13,16897.6,INR,Sri Lakshmi Stores,Sri Lakshmi Stores,RC-41098,TH-60751
+2026-07-13,14797.2,INR,Nilgiri Traders,Nilgiri Traders,RC-41099,TH-60768
+2026-07-13,18408.0,INR,Vivid Household,Vivid Household,RC-41100,TH-60792
+2026-07-13,26491.0,INR,Greenfield Household,Greenfield Household,RC-41101,TH-60814
+2026-07-13,42303.0,INR,Blue Moon Appliances,Blue Moon Appliances,RC-41102,TH-60835
+2026-07-13,90093.0,INR,Nilgiri Traders,Nilgiri Traders,RC-41103,TH-60844
+2026-07-13,30680.0,INR,Vivid Household,Vivid Household,RC-41104,TH-60864
+2026-07-13,9381.0,INR,Star Stores,Star Stores,RC-41105,TH-60915
+2026-07-13,42338.4,INR,Blue Moon Electricals,Blue Moon Electricals,RC-41106,TH-60939
+2026-07-13,5805.6,INR,Star Electricals,Star Electricals,RC-41107,TH-60965
+2026-07-13,5251.0,INR,Star Home Mart,Star Home Mart,RC-41108,TH-60969
+2026-07-13,25346.4,INR,Sri Lakshmi Home Mart,Sri Lakshmi Home Mart,RC-41109,TH-61003
+2026-07-13,15859.2,INR,Royal Stores,Royal Stores,RC-41110,TH-61009
+2026-07-13,15009.6,INR,Palani Household,Palani Household,RC-41111,TH-61029
+2026-07-13,14514.0,INR,Greenfield Traders,Greenfield Traders,RC-41112,TH-61038
+2026-07-13,4248.0,INR,Pearl City Traders,Pearl City Traders,RC-41113,TH-61039
+2026-07-13,36037.2,INR,Star Home Mart,Star Home Mart,RC-41114,TH-61053
+2026-07-13,4838.0,INR,Sunrise Traders,Sunrise Traders,RC-41115,TH-61069
+2026-07-13,29594.4,INR,Lakeview Stores,Lakeview Stores,RC-41116,TH-61088
+2026-07-13,16921.2,INR,Sunrise Traders,Sunrise Traders,RC-41117,TH-61100
+2026-07-13,3964.8,INR,Pearl City Traders,Pearl City Traders,RC-41118,TH-61102
+2026-07-13,42385.6,INR,Sri Lakshmi Home Mart,Sri Lakshmi Home Mart,RC-41119,TH-61111
+2026-07-13,8401.6,INR,Pearl City Traders,Pearl City Traders,RC-41120,TH-61130
+2026-07-13,72074.4,INR,Coastal Traders,Coastal Traders,RC-41121,TH-61140
+2026-07-13,30680.0,INR,Anbu Appliances,Anbu Appliances,RC-41122,TH-61150
+2026-07-13,11151.0,INR,Harbour Traders,Harbour Traders,RC-41123,TH-61159
+2026-07-13,16897.6,INR,Sri Lakshmi Household,Sri Lakshmi Household,RC-41124,TH-61160
+2026-07-13,12602.4,INR,Sunrise Stores,Sunrise Stores,RC-41125,TH-61239
+2026-07-13,14797.2,INR,Anbu Appliances,Anbu Appliances,RC-41126,TH-61313
+2026-07-13,9204.0,INR,Anbu Appliances,Anbu Appliances,RC-41127,TH-61340
+2026-07-14,36993.0,INR,Vivid Traders,Vivid Traders,RC-41128,TH-60498
+2026-07-14,5628.6,INR,Nilgiri Traders,Nilgiri Traders,RC-41129,TH-60718
+2026-07-14,4200.8,INR,Metro Stores,Metro Stores,RC-41130,TH-60754
+2026-07-14,11280.8,INR,Lakeview Electricals,Lakeview Electricals,RC-41131,TH-60907
+2026-07-14,47088.61,INR,Pearl City Appliances,Pearl City Appliances,RC-41132,TH-61282
+2026-07-15,30031.0,INR,Hilltop Household,Hilltop Household,RC-41133,TH-60039
+2026-07-15,18408.0,INR,Sunrise Household,Sunrise Household,RC-41134,TH-60793
+2026-07-15,33842.4,INR,Sri Lakshmi Traders,Sri Lakshmi Traders,RC-41135,TH-60795
+2026-07-15,14042.0,INR,Garden City Appliances,Garden City Appliances,RC-41136,TH-60802
+2026-07-15,5782.0,INR,Nilgiri Traders,Nilgiri Traders,RC-41137,TH-60817
+2026-07-15,14726.4,INR,Blue Moon Home Mart,Blue Moon Home Mart,RC-41138,TH-60867
+2026-07-15,22561.6,INR,Metro Stores,Metro Stores,RC-41139,TH-60924
+2026-07-15,14101.0,INR,Sunrise Household,Sunrise Household,RC-41140,TH-60926
+2026-07-15,6938.4,INR,Royal Appliances,Royal Appliances,RC-41141,TH-60976
+2026-07-15,3150.6,INR,Palani Appliances,Palani Appliances,RC-41142,TH-60982
+2026-07-15,63578.4,INR,Lakeview Stores,Lakeview Stores,RC-41143,TH-60995
+2026-07-15,31789.2,INR,Sunrise Traders,Sunrise Traders,RC-41144,TH-61080
+2026-07-15,2655.0,INR,Blue Moon Traders,Blue Moon Traders,RC-41145,
+2026-07-15,12272.0,INR,Sunrise Home Mart,Sunrise Home Mart,RC-41146,TH-61169
+2026-07-15,14797.2,INR,Sri Lakshmi Home Mart,Sri Lakshmi Home Mart,RC-41147,TH-61173
+2026-07-15,29594.4,INR,Harbour Traders,Harbour Traders,RC-41148,TH-61178
+2026-07-15,11151.0,INR,Bharani Electricals,Bharani Electricals,RC-41149,TH-61260
+2026-07-15,35282.0,INR,Garden City Home Mart,Garden City Home Mart,RC-41150,TH-61262
+2026-07-15,6136.0,INR,Pearl City Household,Pearl City Household,RC-41151,TH-61372
+2026-07-15,9381.0,INR,Garden City Home Mart,Garden City Home Mart,RC-41152,TH-61374
+2026-07-15,30680.0,INR,Garden City Stores,Garden City Stores,RC-41153,TH-61382
+2026-07-15,21169.2,INR,Harbour Traders,Harbour Traders,RC-41154,TH-61403
+2026-07-16,6372.0,INR,Sunrise Appliances,Sunrise Appliances,RC-41155,TH-60775
+2026-07-16,12331.0,INR,Greenfield Household,Greenfield Household,RC-41156,TH-60780
+2026-07-16,63578.4,INR,Star Stores,Star Stores,RC-41157,TH-60874
+2026-07-16,9817.6,INR,Blue Moon Appliances,Blue Moon Appliances,RC-41158,TH-60959
+2026-07-16,7965.0,INR,Blue Moon Electricals,Blue Moon Electricals,RC-41159,TH-61022
+2026-07-16,28143.0,INR,Royal Stores,Royal Stores,RC-41160,TH-61027
+2026-07-16,8401.6,INR,Royal Stores,Royal Stores,RC-41161,TH-61052
+2026-07-16,6372.0,INR,Greenfield Electricals,Greenfield Electricals,RC-41162,TH-61124
+2026-07-16,13876.8,INR,Orchid Traders,Orchid Traders,RC-41163,TH-61180
+2026-07-16,42303.0,INR,Anbu Household,Anbu Household,RC-41164,TH-61200
+2026-07-16,22514.4,INR,Nilgiri Appliances,Nilgiri Appliances,RC-41165,TH-61339
+2026-07-17,3870.4,INR,Nilgiri Home Mart,Nilgiri Home Mart,RC-41166,TH-60783
+2026-07-17,21063.0,INR,Nilgiri Traders,Nilgiri Traders,RC-41167,TH-60818
+2026-07-17,8448.8,INR,Harbour Stores,Harbour Stores,RC-41168,TH-60819
+2026-07-17,15753.0,INR,Metro Stores,Metro Stores,RC-41169,TH-60902
+2026-07-17,5628.6,INR,Garden City Traders,Garden City Traders,RC-41170,TH-60954
+2026-07-17,42303.0,INR,Sri Lakshmi Traders,Sri Lakshmi Traders,RC-41171,TH-60980
+2026-07-17,8425.2,INR,Blue Moon Household,Blue Moon Household,RC-41172,TH-60991
+2026-07-17,22561.6,INR,Metro Home Mart,Metro Home Mart,RC-41173,TH-61014
+2026-07-17,6136.0,INR,Temple Town Electricals,Temple Town Electricals,RC-41174,TH-61023
+2026-07-17,63578.4,INR,Temple Town Electricals,Temple Town Electricals,RC-41175,TH-61026
+2026-07-17,22302.0,INR,Palani Household,Palani Household,RC-41176,TH-61095
+2026-07-17,2124.0,INR,Anbu Electricals,Anbu Electricals,RC-41177,
+2026-07-17,36816.0,INR,Royal Stores,Royal Stores,RC-41178,TH-61108
+2026-07-17,8448.8,INR,Orchid Stores,Orchid Stores,RC-41179,TH-61120
+2026-07-17,28202.0,INR,Metro Home Mart,Metro Home Mart,RC-41180,TH-61128
+2026-07-17,7965.0,INR,Orchid Appliances,Orchid Appliances,RC-41181,TH-61151
+2026-07-17,14042.0,INR,Royal Stores,Royal Stores,RC-41182,TH-61157
+2026-07-17,1593.0,INR,Orchid Traders,Orchid Traders,RC-41183,TH-61207
+2026-07-17,7021.0,INR,Sunrise Traders,Sunrise Traders,RC-41184,TH-61215
+2026-07-18,42385.6,INR,Star Traders,Star Traders,RC-41185,TH-60804
+2026-07-18,2655.0,INR,Sri Lakshmi Traders,Sri Lakshmi Traders,RC-41186,TH-60809
+2026-07-18,9381.0,INR,Metro Stores,Metro Stores,RC-41187,TH-60897
+2026-07-18,5310.0,INR,Sunrise Household,Sunrise Household,RC-41188,TH-60909
+2026-07-18,4200.8,INR,Lakeview Electricals,Lakeview Electricals,RC-41189,
+2026-07-18,11233.6,INR,Sunrise Electricals,Sunrise Electricals,RC-41190,TH-60986
+2026-07-18,12272.0,INR,Metro Traders,Metro Traders,RC-41191,TH-61007
+2026-07-18,2124.0,INR,Blue Moon Traders,Blue Moon Traders,RC-41192,TH-61032
+2026-07-18,15894.6,INR,Hilltop Electricals,Hilltop Electricals,RC-41193,TH-61045
+2026-07-18,3681.6,INR,Royal Stores,Royal Stores,RC-41194,TH-61076
+2026-07-18,21063.0,INR,Blue Moon Electricals,Blue Moon Electricals,RC-41195,TH-61116
+2026-07-18,46020.0,INR,Pearl City Stores,Pearl City Stores,RC-41196,TH-61121
+2026-07-18,30680.0,INR,Harbour Appliances,Harbour Appliances,RC-41197,TH-61170
+2026-07-18,17841.6,INR,Orchid Electricals,Orchid Electricals,RC-41198,TH-61353
+2026-07-18,7504.8,INR,Garden City Home Mart,Garden City Home Mart,RC-41199,TH-61361
+2026-07-18,6336.6,INR,Nilgiri Household,Nilgiri Household,RC-41200,TH-61365
+2026-07-20,7740.8,INR,Hilltop Household,Hilltop Household,RC-41201,TH-60544
+2026-07-20,11611.2,INR,Garden City Appliances,Garden City Appliances,RC-41202,TH-60810
+2026-07-20,6301.2,INR,Garden City Appliances,Garden City Appliances,RC-41203,TH-60833
+2026-07-20,11611.2,INR,Hilltop Stores,Hilltop Stores,RC-41204,TH-60951
+2026-07-20,10584.6,INR,Nilgiri Home Mart,Nilgiri Home Mart,RC-41205,TH-60968
+2026-07-20,14101.0,INR,Blue Moon Appliances,Blue Moon Appliances,RC-41206,TH-61001
+2026-07-20,90093.0,INR,Sunrise Traders,Sunrise Traders,RC-41207,TH-61067
+2026-07-20,4248.0,INR,Orchid Stores,Orchid Stores,RC-41208,TH-61070
+2026-07-20,12272.0,INR,Pearl City Stores,Pearl City Stores,RC-41209,TH-61092
+2026-07-20,10572.8,INR,Sunrise Home Mart,Sunrise Home Mart,RC-41210,TH-61109
+2026-07-20,52982.0,INR,Temple Town Appliances,Temple Town Appliances,RC-41211,TH-61199
+2026-07-20,11257.2,INR,Blue Moon Traders,Blue Moon Traders,RC-41212,TH-61212
+2026-07-20,22514.4,INR,Orchid Appliances,Orchid Appliances,RC-41213,TH-61221
+2026-07-20,11233.6,INR,Vivid Traders,Vivid Traders,RC-41214,TH-61281
+2026-07-20,21122.0,INR,Sri Lakshmi Household,Sri Lakshmi Household,RC-41215,TH-61283
+2026-07-20,6608.0,INR,Greenfield Appliances,Greenfield Appliances,RC-41216,
+2026-07-20,12602.4,INR,Pearl City Household,Pearl City Household,RC-41217,TH-61325
+2026-07-20,9381.0,INR,Garden City Stores,Garden City Stores,RC-41218,TH-61327
+2026-07-20,4838.0,INR,Garden City Electricals,Garden City Electricals,RC-41219,TH-61424
+2026-07-21,31683.0,INR,Harbour Traders,Harbour Traders,RC-41220,TH-60928
+2026-07-21,24662.0,INR,Vivid Household,Vivid Household,RC-41221,TH-60964
+2026-07-21,21063.0,INR,Hilltop Home Mart,Hilltop Home Mart,RC-41222,TH-61078
+2026-07-21,21192.8,INR,Palani Household,Palani Household,RC-41223,TH-61090
+2026-07-21,15340.0,INR,Palani Home Mart,Palani Home Mart,RC-41224,TH-61154
+2026-07-21,31683.0,INR,Temple Town Appliances,Temple Town Appliances,RC-41225,TH-61230
+2026-07-21,21169.2,INR,Anbu Home Mart,Anbu Home Mart,RC-41226,TH-61231
+2026-07-21,16921.2,INR,Greenfield Electricals,Greenfield Electricals,RC-41227,TH-61241
+2026-07-21,11280.8,INR,Royal Traders,Royal Traders,RC-41228,TH-61253
+2026-07-21,5616.8,INR,Temple Town Traders,Temple Town Traders,RC-41229,
+2026-07-21,28202.0,INR,Vivid Traders,Vivid Traders,RC-41230,TH-61314
+2026-07-22,46020.0,INR,Harbour Electricals,Harbour Electricals,RC-41231,TH-60857
+2026-07-22,7965.0,INR,Sri Lakshmi Stores,Sri Lakshmi Stores,RC-41232,TH-60876
+2026-07-22,13876.8,INR,Metro Stores,Metro Stores,RC-41233,TH-60956
+2026-07-22,8448.8,INR,Star Traders,Star Traders,RC-41234,TH-60974
+2026-07-22,21063.0,INR,Star Appliances,Star Appliances,RC-41235,TH-60989
+2026-07-22,17841.6,INR,Garden City Household,Garden City Household,RC-41236,TH-60992
+2026-07-22,6608.0,INR,Star Stores,Star Stores,RC-41237,TH-61065
+2026-07-22,60062.0,INR,Hilltop Appliances,Hilltop Appliances,RC-41238,TH-61186
+2026-07-22,12331.0,INR,Harbour Appliances,Harbour Appliances,RC-41239,TH-61218
+2026-07-22,17641.0,INR,Royal Traders,Royal Traders,RC-41240,TH-61255
+2026-07-22,36993.0,INR,Nilgiri Electricals,Nilgiri Electricals,RC-41241,TH-61295
+2026-07-22,3870.4,INR,Metro Electricals,Metro Electricals,RC-41242,TH-61320
+2026-07-22,4200.8,INR,Garden City Home Mart,Garden City Home Mart,RC-41243,TH-61375
+2026-07-22,22561.6,INR,Pearl City Household,Pearl City Household,RC-41244,TH-61432
+2026-07-23,14042.0,INR,Palani Home Mart,Palani Home Mart,RC-41245,TH-60350
+2026-07-23,9204.0,INR,Star Traders,Star Traders,RC-41246,TH-60885
+2026-07-23,5310.0,INR,Star Stores,Star Stores,RC-41247,TH-60916
+2026-07-23,13381.2,INR,Vivid Appliances,Vivid Appliances,RC-41248,TH-60937
+2026-07-23,6938.4,INR,Vivid Appliances,Vivid Appliances,RC-41249,TH-60946
+2026-07-23,5251.0,INR,Lakeview Appliances,Lakeview Appliances,RC-41250,TH-60972
+2026-07-23,12272.0,INR,Blue Moon Appliances,Blue Moon Appliances,RC-41251,TH-60975
+2026-07-23,11280.8,INR,Blue Moon Appliances,Blue Moon Appliances,RC-41252,TH-60990
+2026-07-23,9381.0,INR,Lakeview Household,Lakeview Household,RC-41253,TH-61042
+2026-07-23,9381.0,INR,Sunrise Appliances,Sunrise Appliances,RC-41254,TH-61062
+2026-07-23,7398.6,INR,Hilltop Electricals,Hilltop Electricals,RC-41255,TH-61162
+2026-07-23,7740.8,INR,Temple Town Appliances,Temple Town Appliances,RC-41256,TH-61184
+2026-07-23,6938.4,INR,Palani Stores,Palani Stores,RC-41257,TH-61185
+2026-07-23,21063.0,INR,Coastal Stores,Coastal Stores,RC-41258,TH-61202
+2026-07-23,10561.0,INR,Garden City Home Mart,Garden City Home Mart,RC-41259,TH-61445
+2026-07-24,4248.0,INR,Anbu Home Mart,Anbu Home Mart,RC-41260,TH-60341
+2026-07-24,11257.2,INR,Lakeview Household,Lakeview Household,RC-41261,TH-60925
+2026-07-24,14726.4,INR,Sunrise Household,Sunrise Household,RC-41262,TH-60967
+2026-07-24,26491.0,INR,Pearl City Home Mart,Pearl City Home Mart,RC-41263,TH-61002
+2026-07-24,11233.6,INR,Anbu Traders,Anbu Traders,RC-41264,TH-61037
+2026-07-24,6372.0,INR,Star Household,Star Household,RC-41265,TH-61060
+2026-07-24,6301.2,INR,Star Electricals,Star Electricals,RC-41266,TH-61082
+2026-07-24,4838.0,INR,Bharani Appliances,Bharani Appliances,RC-41267,TH-61131
+2026-07-24,15753.0,INR,Hilltop Appliances,Hilltop Appliances,RC-41268,TH-61144
+2026-07-24,5310.0,INR,Temple Town Appliances,Temple Town Appliances,RC-41269,TH-61205
+2026-07-24,16850.4,INR,Temple Town Traders,Temple Town Traders,RC-41270,TH-61217
+2026-07-24,14112.8,INR,Bharani Appliances,Bharani Appliances,RC-41271,TH-61264
+2026-07-24,24544.0,INR,Vivid Traders,Vivid Traders,RC-41272,TH-61495
+2026-07-24,7198.6,INR,Garden City Home Mart,Garden City Home Mart,RC-41273,TH-61525
+2026-07-25,3870.4,INR,Royal Home Mart,Royal Home Mart,RC-41274,TH-60901
+2026-07-25,26491.0,INR,Bharani Home Mart,Bharani Home Mart,RC-41275,TH-60908
+2026-07-25,3681.6,INR,Bharani Stores,Bharani Stores,RC-41276,TH-60914
+2026-07-25,9204.0,INR,Sri Lakshmi Stores,Sri Lakshmi Stores,RC-41277,TH-60973
+2026-07-25,14101.0,INR,Star Traders,Star Traders,RC-41278,TH-61084
+2026-07-25,19824.0,INR,Palani Household,Palani Household,RC-41279,TH-61137
+2026-07-25,30031.0,INR,Temple Town Appliances,Temple Town Appliances,RC-41280,TH-61244
+2026-07-25,18018.6,INR,Sri Lakshmi Appliances,Sri Lakshmi Appliances,RC-41281,TH-61381
+2026-07-25,16850.4,INR,Metro Household,Metro Household,RC-41282,TH-61522
+2026-07-27,5805.6,INR,Anbu Appliances,Anbu Appliances,RC-41283,TH-60445
+2026-07-27,6301.2,INR,Royal Home Mart,Royal Home Mart,RC-41284,TH-60921
+2026-07-27,9251.2,INR,Harbour Electricals,Harbour Electricals,RC-41285,TH-60966
+2026-07-27,4838.0,INR,Harbour Stores,Harbour Stores,RC-41286,TH-61050
+2026-07-27,9204.0,INR,Greenfield Household,Greenfield Household,RC-41287,TH-61055
+2026-07-27,2902.8,INR,Metro Traders,Metro Traders,RC-41288,TH-61158
+2026-07-27,11257.2,INR,Sri Lakshmi Home Mart,Sri Lakshmi Home Mart,RC-41289,TH-61166
+2026-07-27,6136.0,INR,Orchid Traders,Orchid Traders,RC-41290,TH-61181
+2026-07-27,10561.0,INR,Palani Household,Palani Household,RC-41291,TH-61183
+2026-07-27,7398.6,INR,Pearl City Stores,Pearl City Stores,RC-41292,TH-61194
+2026-07-27,3870.4,INR,Palani Stores,Palani Stores,RC-41293,TH-61210
+2026-07-27,11611.2,INR,Coastal Electricals,Coastal Electricals,RC-41294,TH-61216
+2026-07-27,15859.2,INR,Blue Moon Traders,Blue Moon Traders,RC-41295,TH-61246
+2026-07-27,31683.0,INR,Palani Household,Palani Household,RC-41296,
+2026-07-27,5286.4,INR,Temple Town Appliances,Temple Town Appliances,RC-41297,TH-61280
+2026-07-27,5251.0,INR,Pearl City Traders,Pearl City Traders,RC-41298,TH-61309
+2026-07-27,12331.0,INR,Sri Lakshmi Electricals,Sri Lakshmi Electricals,RC-41299,TH-61331
+2026-07-27,5251.0,INR,Orchid Electricals,Orchid Electricals,RC-41300,TH-61507
+2026-07-28,8024.0,INR,Anbu Electricals,Anbu Electricals,RC-41301,TH-59839
+2026-07-28,17841.6,INR,Nilgiri Home Mart,Nilgiri Home Mart,RC-41302,TH-61101
+2026-07-28,79473.0,INR,Hilltop Stores,Hilltop Stores,RC-41303,TH-61148
+2026-07-28,1593.0,INR,Coastal Electricals,Coastal Electricals,RC-41304,TH-61153
+2026-07-28,28143.0,INR,Palani Appliances,Palani Appliances,RC-41305,TH-61245
+2026-07-28,6690.6,INR,Temple Town Traders,Temple Town Traders,RC-41306,TH-61252
+2026-07-28,42338.4,INR,Palani Stores,Palani Stores,RC-41307,TH-61268
+2026-07-28,52923.0,INR,Palani Household,Palani Household,RC-41308,TH-61299
+2026-07-28,7740.8,INR,Star Electricals,Star Electricals,RC-41309,TH-61300
+2026-07-28,15753.0,INR,Temple Town Traders,Temple Town Traders,RC-41310,TH-61354
+2026-07-28,18408.0,INR,Blue Moon Electricals,Blue Moon Electricals,RC-41311,TH-61369
+2026-07-28,17641.0,INR,Orchid Household,Orchid Household,RC-41312,TH-61409
+2026-07-28,12602.4,INR,Orchid Electricals,Orchid Electricals,RC-41313,TH-61420
+2026-07-28,17346.0,INR,Bharani Traders,Bharani Traders,RC-41314,TH-61453
+2026-07-28,17841.6,INR,Pearl City Electricals,Pearl City Electricals,RC-41315,TH-61492
+2026-07-29,7504.8,INR,Star Household,Star Household,RC-41316,TH-61085
+2026-07-29,3681.6,INR,Sunrise Appliances,Sunrise Appliances,RC-41317,TH-61106
+2026-07-29,3964.8,INR,Palani Household,Palani Household,RC-41318,TH-61201
+2026-07-29,6136.0,INR,Royal Traders,Royal Traders,RC-41319,TH-61227
+2026-07-29,24662.0,INR,Lakeview Stores,Lakeview Stores,RC-41320,TH-61272
+2026-07-29,5251.0,INR,Coastal Traders,Coastal Traders,RC-41321,TH-61303
+2026-07-29,12602.4,INR,Blue Moon Electricals,Blue Moon Electricals,RC-41322,TH-61348
+2026-07-29,8425.2,INR,Temple Town Electricals,Temple Town Electricals,RC-41323,TH-61358
+2026-07-29,8460.6,INR,Nilgiri Household,Nilgiri Household,RC-41324,TH-61418
+2026-07-29,5616.8,INR,Pearl City Electricals,Pearl City Electricals,RC-41325,TH-61419
+2026-07-29,14726.4,INR,Royal Electricals,Royal Electricals,RC-41326,TH-61487
+2026-07-29,7965.0,INR,Orchid Household,Orchid Household,RC-41327,TH-61527
+2026-07-29,30680.0,INR,Orchid Household,Orchid Household,RC-41328,TH-61532
+2026-07-29,33453.0,INR,Orchid Electricals,Orchid Electricals,RC-41329,TH-61559
+2026-07-30,17346.0,INR,Harbour Stores,Harbour Stores,RC-41330,TH-61133
+2026-07-30,14112.8,INR,Royal Home Mart,Royal Home Mart,RC-41331,TH-61168
+2026-07-30,11151.0,INR,Lakeview Stores,Lakeview Stores,RC-41332,TH-61198
+2026-07-30,12272.0,INR,Palani Traders,Palani Traders,RC-41333,TH-61243
+2026-07-30,17841.6,INR,Temple Town Appliances,Temple Town Appliances,RC-41334,TH-61351
+2026-07-30,13216.0,INR,Palani Home Mart,Palani Home Mart,RC-41335,TH-61356
+2026-07-30,28225.6,INR,Orchid Household,Orchid Household,RC-41336,TH-61467
+2026-07-30,8425.2,INR,Harbour Traders,Harbour Traders,RC-41337,TH-61497
+2026-07-31,63578.4,INR,Hilltop Stores,Hilltop Stores,RC-41338,TH-61093
+2026-07-31,17641.0,INR,Lakeview Electricals,Lakeview Electricals,RC-41339,TH-61096
+2026-07-31,4625.6,INR,Vivid Electricals,Vivid Electricals,RC-41340,TH-61136
+2026-07-31,2124.0,INR,Palani Home Mart,Palani Home Mart,RC-41341,TH-61203
+2026-07-31,60062.0,INR,Hilltop Electricals,Hilltop Electricals,RC-41342,TH-61261
+2026-07-31,21063.0,INR,Palani Household,Palani Household,RC-41343,TH-61276
+2026-07-31,35282.0,INR,Pearl City Stores,Pearl City Stores,RC-41344,TH-61277
+2026-07-31,26491.0,INR,Palani Traders,Palani Traders,RC-41345,TH-61294
+2026-07-31,79473.0,INR,Greenfield Traders,Greenfield Traders,RC-41346,TH-61311
+2026-07-31,31789.2,INR,Palani Appliances,Palani Appliances,RC-41347,TH-61326
+2026-07-31,8920.8,INR,Blue Moon Electricals,Blue Moon Electricals,RC-41348,TH-61344
+2026-07-31,9817.6,INR,Temple Town Appliances,Temple Town Appliances,RC-41349,TH-61387
+2026-07-31,29594.4,INR,Temple Town Electricals,Temple Town Electricals,RC-41350,TH-61394
+2026-07-31,8425.2,INR,Royal Stores,Royal Stores,RC-41351,TH-61415
+2026-07-31,15753.0,INR,Pearl City Electricals,Pearl City Electricals,RC-41352,TH-61447
+2026-08-01,19824.0,INR,Star Household,Star Household,RC-41353,TH-60997
+2026-08-01,11257.2,INR,Pearl City Home Mart,Pearl City Home Mart,RC-41354,TH-61163
+2026-08-01,16897.6,INR,Coastal Electricals,Coastal Electricals,RC-41355,TH-61211
+2026-08-01,22561.6,INR,Sunrise Traders,Sunrise Traders,RC-41356,TH-61233
+2026-08-01,12602.4,INR,Temple Town Appliances,Temple Town Appliances,RC-41357,TH-61315
+2026-08-01,6690.6,INR,Temple Town Stores,Temple Town Stores,RC-41358,TH-61352
+2026-08-01,9817.6,INR,Vivid Traders,Vivid Traders,RC-41359,TH-61428
+2026-08-01,10572.8,INR,Royal Electricals,Royal Electricals,RC-41360,TH-61523
+2026-08-03,14112.8,INR,Sunrise Household,Sunrise Household,RC-41361,TH-61008
+2026-08-03,18762.0,INR,Lakeview Appliances,Lakeview Appliances,RC-41362,TH-61020
+2026-08-03,28143.0,INR,Harbour Electricals,Harbour Electricals,RC-41363,TH-61021
+2026-08-03,6608.0,INR,Royal Home Mart,Royal Home Mart,RC-41364,TH-61031
+2026-08-03,16921.2,INR,Bharani Stores,Bharani Stores,RC-41365,TH-61061
+2026-08-03,6301.2,INR,Sunrise Electricals,Sunrise Electricals,RC-41366,TH-61063
+2026-08-03,18762.0,INR,Sunrise Electricals,Sunrise Electricals,RC-41367,TH-61079
+2026-08-03,17841.6,INR,Harbour Electricals,Harbour Electricals,RC-41368,TH-61089
+2026-08-03,24024.8,INR,Vivid Appliances,Vivid Appliances,RC-41369,TH-61119
+2026-08-03,3681.6,INR,Star Traders,Star Traders,RC-41370,TH-61126
+2026-08-03,2902.8,INR,Sunrise Household,Sunrise Household,RC-41371,TH-61149
+2026-08-03,22561.6,INR,Garden City Traders,Garden City Traders,RC-41372,TH-61172
+2026-08-03,36993.0,INR,Lakeview Household,Lakeview Household,RC-41373,TH-61192
+2026-08-03,5286.4,INR,Sri Lakshmi Stores,Sri Lakshmi Stores,RC-41374,TH-61213
+2026-08-03,3964.8,INR,Sri Lakshmi Electricals,Sri Lakshmi Electricals,RC-41375,TH-61224
+2026-08-03,48049.6,INR,Coastal Traders,Coastal Traders,RC-41376,TH-61287
+2026-08-03,4248.0,INR,Lakeview Stores,Lakeview Stores,RC-41377,TH-61291
+2026-08-03,6372.0,INR,Royal Appliances,Royal Appliances,RC-41378,TH-61292
+2026-08-03,3964.8,INR,Temple Town Stores,Temple Town Stores,RC-41379,TH-61307
+2026-08-03,7398.6,INR,Blue Moon Household,Blue Moon Household,RC-41380,TH-61342
+2026-08-03,2902.8,INR,Pearl City Stores,Pearl City Stores,RC-41381,TH-61350
+2026-08-03,5782.0,INR,Bharani Appliances,Bharani Appliances,RC-41382,TH-61404
+2026-08-03,9676.0,INR,Palani Home Mart,Palani Home Mart,RC-41383,TH-61410
+2026-08-03,22561.6,INR,Vivid Stores,Vivid Stores,RC-41384,TH-61421
+2026-08-03,63578.4,INR,Blue Moon Traders,Blue Moon Traders,RC-41385,TH-61455
+2026-08-03,10502.0,INR,Orchid Electricals,Orchid Electricals,RC-41386,TH-61603
+2026-08-03,31789.2,INR,Metro Household,Metro Household,RC-41387,TH-61648
+2026-08-03,15340.0,INR,Anbu Appliances,Anbu Appliances,RC-41388,TH-61671
+2026-08-04,79473.0,INR,Vivid Appliances,Vivid Appliances,RC-41389,TH-61064
+2026-08-04,7740.8,INR,Greenfield Home Mart,Greenfield Home Mart,RC-41390,TH-61073
+2026-08-04,42338.4,INR,Hilltop Stores,Hilltop Stores,RC-41391,TH-61074
+2026-08-04,89743.0,INR,Greenfield Household,Greenfield Household,RC-41392,TH-61086
+2026-08-04,4908.8,INR,Vivid Appliances,Vivid Appliances,RC-41393,TH-61132
+2026-08-04,52923.0,INR,Lakeview Household,Lakeview Household,RC-41394,TH-61141
+2026-08-04,33453.0,INR,Pearl City Home Mart,Pearl City Home Mart,RC-41395,TH-61219
+2026-08-04,21122.0,INR,Metro Stores,Metro Stores,RC-41396,TH-61223
+2026-08-04,15340.0,INR,Palani Traders,Palani Traders,RC-41397,TH-61302
+2026-08-04,14101.0,INR,Anbu Appliances,Anbu Appliances,RC-41398,TH-61483
+2026-08-05,5310.0,INR,Palani Home Mart,Palani Home Mart,RC-41399,TH-60363
+2026-08-05,8448.8,INR,Garden City Traders,Garden City Traders,RC-41400,TH-61251
+2026-08-05,22561.6,INR,Royal Stores,Royal Stores,RC-41401,TH-61274
+2026-08-05,7021.0,INR,Hilltop Appliances,Hilltop Appliances,RC-41402,TH-61333
+2026-08-05,19729.6,INR,Orchid Traders,Orchid Traders,RC-41403,TH-61336
+2026-08-05,5782.0,INR,Temple Town Appliances,Temple Town Appliances,RC-41404,TH-61412
+2026-08-05,8920.8,INR,Orchid Appliances,Orchid Appliances,RC-41405,TH-61462
+2026-08-05,3399.82,INR,Pearl City Appliances,Pearl City Appliances,RC-41406,TH-61490
+2026-08-05,8401.6,INR,Nilgiri Appliances,Nilgiri Appliances,RC-41407,TH-61535
+2026-08-05,5251.0,INR,Greenfield Appliances,Greenfield Appliances,RC-41408,TH-61605
+2026-08-05,7363.2,INR,Pearl City Household,Pearl City Household,RC-41409,TH-61608
+2026-08-05,52982.0,INR,Sri Lakshmi Household,Sri Lakshmi Household,RC-41410,TH-61702
+2026-08-05,9864.8,INR,Sunrise Stores,Sunrise Stores,RC-41411,TH-61703
+2026-08-06,11151.0,INR,Palani Home Mart,Palani Home Mart,RC-41412,TH-60625
+2026-08-06,26762.4,INR,Star Household,Star Household,RC-41413,TH-61103
+2026-08-06,4200.8,INR,Royal Home Mart,Royal Home Mart,RC-41414,TH-61115
+2026-08-06,18408.0,INR,Star Traders,Star Traders,RC-41415,TH-61165
+2026-08-06,8920.8,INR,Hilltop Stores,Hilltop Stores,RC-41416,TH-61190
+2026-08-06,33842.4,INR,Sri Lakshmi Stores,Sri Lakshmi Stores,RC-41417,TH-61197
+2026-08-06,6336.6,INR,Star Household,Star Household,RC-41418,TH-61240
+2026-08-06,7021.0,INR,Sri Lakshmi Electricals,Sri Lakshmi Electricals,RC-41419,TH-61371
+2026-08-06,9676.0,INR,Blue Moon Traders,Blue Moon Traders,RC-41420,TH-61435
+2026-08-06,15894.6,INR,Bharani Appliances,Bharani Appliances,RC-41421,TH-61439
+2026-08-07,35282.0,INR,Bharani Stores,Bharani Stores,RC-41422,TH-61110
+2026-08-07,9817.6,INR,Harbour Electricals,Harbour Electricals,RC-41423,TH-61127
+2026-08-07,14101.0,INR,Garden City Appliances,Garden City Appliances,RC-41424,TH-61129
+2026-08-07,17641.0,INR,Sri Lakshmi Traders,Sri Lakshmi Traders,RC-41425,TH-61143
+2026-08-07,8460.6,INR,Greenfield Household,Greenfield Household,RC-41426,TH-61193
+2026-08-07,14726.4,INR,Lakeview Household,Lakeview Household,RC-41427,TH-61229
+2026-08-07,21192.8,INR,Greenfield Household,Greenfield Household,RC-41428,TH-61250
+2026-08-07,13381.2,INR,Harbour Stores,Harbour Stores,RC-41429,TH-61257
+2026-08-07,5805.6,INR,Bharani Household,Bharani Household,RC-41430,TH-61279
+2026-08-07,19729.6,INR,Lakeview Traders,Lakeview Traders,RC-41431,TH-61321
+2026-08-07,13216.0,INR,Orchid Appliances,Orchid Appliances,RC-41432,TH-61335
+2026-08-07,26762.4,INR,Temple Town Traders,Temple Town Traders,RC-41433,TH-61364
+2026-08-07,2124.0,INR,Pearl City Stores,Pearl City Stores,RC-41434,TH-61398
+2026-08-07,29594.4,INR,Sunrise Home Mart,Sunrise Home Mart,RC-41435,TH-61451
+2026-08-07,24662.0,INR,Palani Electricals,Palani Electricals,RC-41436,TH-61457
+2026-08-07,3186.0,INR,Bharani Electricals,Bharani Electricals,RC-41437,TH-61547
+2026-08-07,3150.6,INR,Orchid Household,Orchid Household,RC-41438,TH-61746
+2026-08-08,4248.0,INR,Lakeview Appliances,Lakeview Appliances,RC-41439,TH-61145
+2026-08-08,21122.0,INR,Lakeview Appliances,Lakeview Appliances,RC-41440,TH-61175
+2026-08-08,46020.0,INR,Lakeview Appliances,Lakeview Appliances,RC-41441,TH-61177
+2026-08-08,63578.4,INR,Sri Lakshmi Traders,Sri Lakshmi Traders,RC-41442,TH-61228
+2026-08-08,90093.0,INR,Greenfield Home Mart,Greenfield Home Mart,RC-41443,TH-61232
+2026-08-08,21169.2,INR,Coastal Home Mart,Coastal Home Mart,RC-41444,TH-61275
+2026-08-08,24544.0,INR,Vivid Appliances,Vivid Appliances,RC-41445,TH-61289
+2026-08-08,42385.6,INR,Sunrise Household,Sunrise Household,RC-41446,TH-61293
+2026-08-08,26491.0,INR,Sri Lakshmi Traders,Sri Lakshmi Traders,RC-41447,TH-61304
+2026-08-08,10572.8,INR,Star Home Mart,Star Home Mart,RC-41448,TH-61376
+2026-08-08,3964.8,INR,Sri Lakshmi Electricals,Sri Lakshmi Electricals,RC-41449,TH-61390
+2026-08-08,15009.6,INR,Palani Electricals,Palani Electricals,RC-41450,TH-61395
+2026-08-08,24024.8,INR,Palani Electricals,Palani Electricals,RC-41451,TH-61407
+2026-08-08,14112.8,INR,Star Home Mart,Star Home Mart,RC-41452,TH-61470
+2026-08-08,14101.0,INR,Vivid Stores,Vivid Stores,RC-41453,TH-61472
+2026-08-08,9676.0,INR,Sri Lakshmi Electricals,Sri Lakshmi Electricals,RC-41454,TH-61516
+2026-08-08,24662.0,INR,Metro Household,Metro Household,RC-41455,TH-61549
+2026-08-08,42385.6,INR,Metro Household,Metro Household,RC-41456,TH-61577
+2026-08-08,15340.0,INR,Royal Household,Royal Household,RC-41457,TH-61580
+2026-08-08,4200.8,INR,Pearl City Household,Pearl City Household,RC-41458,TH-61617
+2026-08-08,6372.0,INR,Sri Lakshmi Household,Sri Lakshmi Household,RC-41459,TH-61645
+2026-08-08,26491.0,INR,Pearl City Household,Pearl City Household,RC-41460,TH-61719
+2026-08-10,9817.6,INR,Vivid Traders,Vivid Traders,RC-41461,TH-60177
+2026-08-10,21192.8,INR,Coastal Stores,Coastal Stores,RC-41462,TH-60846
+2026-08-10,36816.0,INR,Anbu Appliances,Anbu Appliances,RC-41463,TH-60977
+2026-08-10,4248.0,INR,Coastal Home Mart,Coastal Home Mart,RC-41464,TH-61117
+2026-08-10,10561.0,INR,Harbour Home Mart,Harbour Home Mart,RC-41465,TH-61155
+2026-08-10,6938.4,INR,Harbour Stores,Harbour Stores,RC-41466,TH-61182
+2026-08-10,7965.0,INR,Star Traders,Star Traders,RC-41467,TH-61189
+2026-08-10,2124.0,INR,Lakeview Electricals,Lakeview Electricals,RC-41468,TH-61206
+2026-08-10,48049.6,INR,Lakeview Household,Lakeview Household,RC-41469,TH-61254
+2026-08-10,2655.0,INR,Star Traders,Star Traders,RC-41470,TH-61273
+2026-08-10,12331.0,INR,Nilgiri Traders,Nilgiri Traders,RC-41471,TH-61296
+2026-08-10,18018.6,INR,Star Stores,Star Stores,RC-41472,TH-61308
+2026-08-10,16921.2,INR,Metro Home Mart,Metro Home Mart,RC-41473,TH-61323
+2026-08-10,5616.8,INR,Sri Lakshmi Home Mart,Sri Lakshmi Home Mart,RC-41474,TH-61341
+2026-08-10,11257.2,INR,Sunrise Home Mart,Sunrise Home Mart,RC-41475,TH-61360
+2026-08-10,18018.6,INR,Blue Moon Electricals,Blue Moon Electricals,RC-41476,TH-61373
+2026-08-10,19824.0,INR,Hilltop Home Mart,Hilltop Home Mart,RC-41477,TH-61400
+2026-08-10,9817.6,INR,Royal Stores,Royal Stores,RC-41478,TH-61406
+2026-08-10,4838.0,INR,Temple Town Traders,Temple Town Traders,RC-41479,TH-61434
+2026-08-10,13381.2,INR,Pearl City Traders,Pearl City Traders,RC-41480,TH-61442
+2026-08-10,12602.4,INR,Bharani Appliances,Bharani Appliances,RC-41481,TH-61446
+2026-08-10,11233.6,INR,Star Home Mart,Star Home Mart,RC-41482,TH-61452
+2026-08-10,6690.6,INR,Palani Home Mart,Palani Home Mart,RC-41483,TH-61460
+2026-08-10,16921.2,INR,Temple Town Appliances,Temple Town Appliances,RC-41484,TH-61479
+2026-08-10,17641.0,INR,Harbour Appliances,Harbour Appliances,RC-41485,TH-61510
+2026-08-10,24544.0,INR,Royal Stores,Royal Stores,RC-41486,TH-61515
+2026-08-10,21192.8,INR,Anbu Electricals,Anbu Electricals,RC-41487,TH-61540
+2026-08-10,12331.0,INR,Greenfield Traders,Greenfield Traders,RC-41488,TH-61546
+2026-08-10,2124.0,INR,Orchid Household,Orchid Household,RC-41489,TH-61572
+2026-08-10,30458.16,INR,Pearl City Household,Pearl City Household,RC-41490,TH-61578
+2026-08-10,36816.0,INR,Orchid Electricals,Orchid Electricals,RC-41491,TH-61616
+2026-08-10,3681.6,INR,Sunrise Stores,Sunrise Stores,RC-41492,TH-61728
+2026-08-10,8425.2,INR,Anbu Household,Anbu Household,RC-41493,TH-61765
+2026-08-11,24024.8,INR,Star Traders,Star Traders,RC-41494,TH-61123
+2026-08-11,4212.6,INR,Greenfield Household,Greenfield Household,RC-41495,TH-61237
+2026-08-11,5805.6,INR,Greenfield Stores,Greenfield Stores,RC-41496,TH-61316
+2026-08-11,36816.0,INR,Lakeview Household,Lakeview Household,RC-41497,TH-61317
+2026-08-11,3186.0,INR,Star Home Mart,Star Home Mart,RC-41498,TH-61388
+2026-08-11,24544.0,INR,Orchid Stores,Orchid Stores,RC-41499,TH-61437
+2026-08-11,9381.0,INR,Temple Town Appliances,Temple Town Appliances,RC-41500,TH-61458
+2026-08-11,7965.0,INR,Bharani Appliances,Bharani Appliances,RC-41501,TH-61459
+2026-08-11,26491.0,INR,Sri Lakshmi Home Mart,Sri Lakshmi Home Mart,RC-41502,TH-61466
+2026-08-11,14112.8,INR,Temple Town Traders,Temple Town Traders,RC-41503,TH-61558
+2026-08-11,15894.6,INR,Pearl City Traders,Pearl City Traders,RC-41504,TH-61565
+2026-08-11,17346.0,INR,Greenfield Electricals,Greenfield Electricals,RC-41505,TH-61567
+2026-08-11,8448.8,INR,Garden City Stores,Garden City Stores,RC-41506,TH-61754
+2026-08-11,6690.6,INR,Orchid Household,Orchid Household,RC-41507,TH-61782
+2026-08-12,21063.0,INR,Bharani Stores,Bharani Stores,RC-41508,TH-61146
+2026-08-12,7504.8,INR,Sri Lakshmi Traders,Sri Lakshmi Traders,RC-41509,TH-61152
+2026-08-12,15753.0,INR,Lakeview Electricals,Lakeview Electricals,RC-41510,TH-61179
+2026-08-12,9817.6,INR,Sri Lakshmi Traders,Sri Lakshmi Traders,RC-41511,TH-61301
+2026-08-12,60062.0,INR,Garden City Household,Garden City Household,RC-41512,TH-61357
+2026-08-12,8425.2,INR,Harbour Electricals,Harbour Electricals,RC-41513,TH-61368
+2026-08-12,6608.0,INR,Nilgiri Traders,Nilgiri Traders,RC-41514,TH-61378
+2026-08-12,21169.2,INR,Pearl City Stores,Pearl City Stores,RC-41515,TH-61380
+2026-08-12,13876.8,INR,Palani Stores,Palani Stores,RC-41516,TH-61426
+2026-08-12,4908.8,INR,Star Home Mart,Star Home Mart,RC-41517,TH-61473
+2026-08-12,31683.0,INR,Pearl City Stores,Pearl City Stores,RC-41518,TH-61474
+2026-08-12,42385.6,INR,Pearl City Traders,Pearl City Traders,RC-41519,TH-61480
+2026-08-12,18408.0,INR,Royal Stores,Royal Stores,RC-41520,TH-61485
+2026-08-12,12602.4,INR,Blue Moon Electricals,Blue Moon Electricals,RC-41521,TH-61493
+2026-08-12,12673.2,INR,Temple Town Traders,Temple Town Traders,RC-41522,TH-61501
+2026-08-12,90093.0,INR,Temple Town Home Mart,Temple Town Home Mart,RC-41523,TH-61537
+2026-08-12,9251.2,INR,Orchid Electricals,Orchid Electricals,RC-41524,TH-61600
+2026-08-12,3469.2,INR,Sri Lakshmi Household,Sri Lakshmi Household,RC-41525,TH-61602
+2026-08-12,26491.0,INR,Hilltop Traders,Hilltop Traders,RC-41526,TH-61667
+2026-08-12,46020.0,INR,Sri Lakshmi Appliances,Sri Lakshmi Appliances,RC-41527,TH-61678
+2026-08-12,9251.2,INR,Bharani Electricals,Bharani Electricals,RC-41528,TH-61738
+2026-08-12,19729.6,INR,Hilltop Traders,Hilltop Traders,RC-41529,TH-61784
+2026-08-12,3964.8,INR,Pearl City Electricals,Pearl City Electricals,RC-41530,TH-61791
+2026-08-13,7965.0,INR,Garden City Household,Garden City Household,RC-41531,TH-60799
+2026-08-13,42338.4,INR,Harbour Electricals,Harbour Electricals,RC-41532,TH-61234
+2026-08-13,2124.0,INR,Vivid Appliances,Vivid Appliances,RC-41533,TH-61235
+2026-08-13,9204.0,INR,Hilltop Stores,Hilltop Stores,RC-41534,TH-61328
+2026-08-13,5310.0,INR,Vivid Electricals,Vivid Electricals,RC-41535,TH-61384
+2026-08-13,13381.2,INR,Hilltop Home Mart,Hilltop Home Mart,RC-41536,TH-61393
+2026-08-13,1593.0,INR,Pearl City Traders,Pearl City Traders,RC-41537,TH-61443
+2026-08-13,6136.0,INR,Temple Town Electricals,Temple Town Electricals,RC-41538,TH-61448
+2026-08-13,7740.8,INR,Pearl City Stores,Pearl City Stores,RC-41539,TH-61475
+2026-08-13,13990.08,INR,Temple Town Appliances,Temple Town Appliances,RC-41540,TH-61478
+2026-08-13,10561.0,INR,Palani Electricals,Palani Electricals,RC-41541,TH-61513
+2026-08-13,22514.4,INR,Pearl City Stores,Pearl City Stores,RC-41542,TH-61548
+2026-08-13,36993.0,INR,Royal Traders,Royal Traders,RC-41543,TH-61569
+2026-08-13,18408.0,INR,Pearl City Household,Pearl City Household,RC-41544,TH-61595
+2026-08-13,28225.6,INR,Anbu Home Mart,Anbu Home Mart,RC-41545,TH-61604
+2026-08-13,14797.2,INR,Nilgiri Stores,Nilgiri Stores,RC-41546,TH-61626
+2026-08-13,14726.4,INR,Bharani Traders,Bharani Traders,RC-41547,TH-61659
+2026-08-14,21192.8,INR,Vivid Traders,Vivid Traders,RC-41548,TH-60569
+2026-08-14,16897.6,INR,Sunrise Household,Sunrise Household,RC-41549,TH-61188
+2026-08-14,15859.2,INR,Star Stores,Star Stores,RC-41550,TH-61259
+2026-08-14,90093.0,INR,Coastal Appliances,Coastal Appliances,RC-41551,TH-61338
+2026-08-14,5805.6,INR,Sri Lakshmi Electricals,Sri Lakshmi Electricals,RC-41552,TH-61397
+2026-08-14,14726.4,INR,Coastal Electricals,Coastal Electricals,RC-41553,TH-61402
+2026-08-14,11564.0,INR,Temple Town Electricals,Temple Town Electricals,RC-41554,TH-61411
+2026-08-14,12673.2,INR,Temple Town Traders,Temple Town Traders,RC-41555,TH-61425
+2026-08-14,13381.2,INR,Sunrise Traders,Sunrise Traders,RC-41556,TH-61486
+2026-08-14,4625.6,INR,Orchid Traders,Orchid Traders,RC-41557,TH-61511
+2026-08-14,17641.0,INR,Pearl City Traders,Pearl City Traders,RC-41558,TH-61534
+2026-08-14,7965.0,INR,Palani Household,Palani Household,RC-41559,TH-61596
+2026-08-14,90093.0,INR,Sunrise Traders,Sunrise Traders,RC-41560,TH-61625
+2026-08-14,15753.0,INR,Pearl City Electricals,Pearl City Electricals,RC-41561,TH-61628
+2026-08-14,15859.2,INR,Pearl City Household,Pearl City Household,RC-41562,TH-61642
+2026-08-14,24024.8,INR,Garden City Electricals,Garden City Electricals,RC-41563,TH-61706
+2026-08-15,11611.2,INR,Anbu Appliances,Anbu Appliances,RC-41564,TH-60418
+2026-08-15,6608.0,INR,Greenfield Household,Greenfield Household,RC-41565,TH-61208
+2026-08-15,60062.0,INR,Star Household,Star Household,RC-41566,TH-61258
+2026-08-15,13876.8,INR,Blue Moon Home Mart,Blue Moon Home Mart,RC-41567,TH-61286
+2026-08-15,9381.0,INR,Garden City Appliances,Garden City Appliances,RC-41568,TH-61330
+2026-08-15,15611.4,INR,Nilgiri Home Mart,Nilgiri Home Mart,RC-41569,TH-61332
+2026-08-15,18408.0,INR,Lakeview Appliances,Lakeview Appliances,RC-41570,TH-61359
+2026-08-15,52923.0,INR,Lakeview Stores,Lakeview Stores,RC-41571,TH-61413
+2026-08-15,15340.0,INR,Blue Moon Electricals,Blue Moon Electricals,RC-41572,TH-61423
+2026-08-15,14101.0,INR,Star Home Mart,Star Home Mart,RC-41573,TH-61496
+2026-08-15,13216.0,INR,Hilltop Appliances,Hilltop Appliances,RC-41574,TH-61503
+2026-08-15,22514.4,INR,Royal Stores,Royal Stores,RC-41575,TH-61539
+2026-08-15,14726.4,INR,Coastal Electricals,Coastal Electricals,RC-41576,TH-61551
+2026-08-15,6372.0,INR,Orchid Household,Orchid Household,RC-41577,TH-61686
+2026-08-15,8460.6,INR,Orchid Electricals,Orchid Electricals,RC-41578,TH-61757
+2026-08-15,46020.0,INR,Orchid Electricals,Orchid Electricals,RC-41579,TH-61796
+2026-08-15,15859.2,INR,Garden City Stores,Garden City Stores,RC-41580,TH-61822
+2026-08-15,22302.0,INR,Orchid Electricals,Orchid Electricals,RC-41581,TH-61841
+2026-08-17,9864.8,INR,Sri Lakshmi Electricals,Sri Lakshmi Electricals,RC-41582,TH-60198
+2026-08-17,18018.6,INR,Lakeview Home Mart,Lakeview Home Mart,RC-41583,TH-60961
+2026-08-17,7021.0,INR,Greenfield Stores,Greenfield Stores,RC-41584,TH-61209
+2026-08-17,11280.8,INR,Sunrise Appliances,Sunrise Appliances,RC-41585,TH-61225
+2026-08-17,16897.6,INR,Sri Lakshmi Stores,Sri Lakshmi Stores,RC-41586,TH-61242
+2026-08-17,14514.0,INR,Sri Lakshmi Traders,Sri Lakshmi Traders,RC-41587,TH-61249
+2026-08-17,10572.8,INR,Sunrise Appliances,Sunrise Appliances,RC-41588,TH-61266
+2026-08-17,28143.0,INR,Greenfield Household,Greenfield Household,RC-41589,TH-61319
+2026-08-17,5782.0,INR,Bharani Stores,Bharani Stores,RC-41590,TH-61322
+2026-08-17,3150.6,INR,Star Stores,Star Stores,RC-41591,TH-61324
+2026-08-17,31683.0,INR,Blue Moon Home Mart,Blue Moon Home Mart,RC-41592,TH-61347
+2026-08-17,3469.2,INR,Sri Lakshmi Stores,Sri Lakshmi Stores,RC-41593,TH-61383
+2026-08-17,13216.0,INR,Metro Stores,Metro Stores,RC-41594,TH-61392
+2026-08-17,11257.2,INR,Harbour Home Mart,Harbour Home Mart,RC-41595,TH-61401
+2026-08-17,22561.6,INR,Pearl City Stores,Pearl City Stores,RC-41596,TH-61433
+2026-08-17,11564.0,INR,Sri Lakshmi Stores,Sri Lakshmi Stores,RC-41597,TH-61440
+2026-08-17,10584.6,INR,Hilltop Home Mart,Hilltop Home Mart,RC-41598,TH-61477
+2026-08-17,3469.2,INR,Temple Town Traders,Temple Town Traders,RC-41599,TH-61484
+2026-08-17,28143.0,INR,Orchid Home Mart,Orchid Home Mart,RC-41600,TH-61512
+2026-08-17,48049.6,INR,Royal Appliances,Royal Appliances,RC-41601,TH-61517
+2026-08-17,26491.0,INR,Sri Lakshmi Home Mart,Sri Lakshmi Home Mart,RC-41602,TH-61528
+2026-08-17,6136.0,INR,Orchid Stores,Orchid Stores,RC-41603,TH-61553
+2026-08-17,18408.0,INR,Coastal Electricals,Coastal Electricals,RC-41604,TH-61611
+2026-08-17,8448.8,INR,Orchid Electricals,Orchid Electricals,RC-41605,TH-61701
+2026-08-17,7398.6,INR,Nilgiri Appliances,Nilgiri Appliances,RC-41606,TH-61709
+2026-08-17,31153.42,INR,Pearl City Appliances,Pearl City Appliances,RC-41607,TH-61724
+2026-08-17,63578.4,INR,Anbu Appliances,Anbu Appliances,RC-41608,TH-61772
+2026-08-17,10572.8,INR,Orchid Electricals,Orchid Electricals,RC-41609,TH-61860
+2026-08-18,9817.6,INR,Vivid Traders,Vivid Traders,RC-41610,TH-61114
+2026-08-18,33453.0,INR,Star Appliances,Star Appliances,RC-41611,TH-61343
+2026-08-18,33842.4,INR,Lakeview Household,Lakeview Household,RC-41612,TH-61405
+2026-08-18,4625.6,INR,Star Appliances,Star Appliances,RC-41613,TH-61417
+2026-08-18,17841.6,INR,Sunrise Household,Sunrise Household,RC-41614,TH-61449
+2026-08-18,4908.8,INR,Coastal Stores,Coastal Stores,RC-41615,TH-61468
+2026-08-18,25346.4,INR,Orchid Appliances,Orchid Appliances,RC-41616,TH-61491
+2026-08-18,36037.2,INR,Bharani Appliances,Bharani Appliances,RC-41617,TH-61500
+2026-08-18,8460.6,INR,Royal Appliances,Royal Appliances,RC-41618,TH-61593
+2026-08-18,48049.6,INR,Sri Lakshmi Home Mart,Sri Lakshmi Home Mart,RC-41619,TH-61610
+2026-08-18,14101.0,INR,Royal Stores,Royal Stores,RC-41620,TH-61624
+2026-08-18,14726.4,INR,Metro Traders,Metro Traders,RC-41621,TH-61657
+2026-08-18,5310.0,INR,Nilgiri Household,Nilgiri Household,RC-41622,TH-61758
+2026-08-18,24024.8,INR,Garden City Home Mart,Garden City Home Mart,RC-41623,TH-61767
+2026-08-18,21122.0,INR,Anbu Appliances,Anbu Appliances,RC-41624,TH-61829
+2026-08-19,14797.2,INR,Sri Lakshmi Stores,Sri Lakshmi Stores,RC-41625,TH-61297
+2026-08-19,14042.0,INR,Lakeview Electricals,Lakeview Electricals,RC-41626,TH-61362
+2026-08-19,3150.6,INR,Star Appliances,Star Appliances,RC-41627,TH-61370
+2026-08-19,14797.2,INR,Sunrise Household,Sunrise Household,RC-41628,TH-61416
+2026-08-19,5616.8,INR,Sunrise Household,Sunrise Household,RC-41629,TH-61430
+2026-08-19,3681.6,INR,Palani Electricals,Palani Electricals,RC-41630,TH-61555
+2026-08-19,17641.0,INR,Royal Traders,Royal Traders,RC-41631,TH-61583
+2026-08-19,30680.0,INR,Pearl City Household,Pearl City Household,RC-41632,TH-61766
+2026-08-19,2655.0,INR,Orchid Electricals,Orchid Electricals,RC-41633,TH-61840
+2026-08-20,6608.0,INR,Harbour Home Mart,Harbour Home Mart,RC-41634,TH-61271
+2026-08-20,6690.6,INR,Vivid Household,Vivid Household,RC-41635,TH-61337
+2026-08-20,4908.8,INR,Sunrise Household,Sunrise Household,RC-41636,TH-61345
+2026-08-20,14726.4,INR,Temple Town Appliances,Temple Town Appliances,RC-41637,TH-61556
+2026-08-20,28225.6,INR,Blue Moon Traders,Blue Moon Traders,RC-41638,TH-61563
+2026-08-20,25346.4,INR,Royal Appliances,Royal Appliances,RC-41639,TH-61640
+2026-08-20,6136.0,INR,Temple Town Stores,Temple Town Stores,RC-41640,TH-61666
+2026-08-20,13216.0,INR,Harbour Appliances,Harbour Appliances,RC-41641,TH-61699
+2026-08-20,18762.0,INR,Orchid Electricals,Orchid Electricals,RC-41642,TH-61700
+2026-08-20,35282.0,INR,Metro Household,Metro Household,RC-41643,TH-61713
+2026-08-20,26762.4,INR,Metro Appliances,Metro Appliances,RC-41644,TH-61842
+2026-08-21,12272.0,INR,Anbu Appliances,Anbu Appliances,RC-41645,TH-60390
+2026-08-21,13216.0,INR,Sri Lakshmi Electricals,Sri Lakshmi Electricals,RC-41646,TH-60797
+2026-08-21,13381.2,INR,Palani Home Mart,Palani Home Mart,RC-41647,TH-61013
+2026-08-21,6372.0,INR,Greenfield Household,Greenfield Household,RC-41648,TH-61305
+2026-08-21,12272.0,INR,Vivid Appliances,Vivid Appliances,RC-41649,TH-61312
+2026-08-21,7021.0,INR,Harbour Home Mart,Harbour Home Mart,RC-41650,TH-61346
+2026-08-21,22302.0,INR,Nilgiri Stores,Nilgiri Stores,RC-41651,TH-61349
+2026-08-21,16897.6,INR,Nilgiri Home Mart,Nilgiri Home Mart,RC-41652,TH-61389
+2026-08-21,9451.8,INR,Anbu Traders,Anbu Traders,RC-41653,TH-61396
+2026-08-21,19729.6,INR,Greenfield Stores,Greenfield Stores,RC-41654,TH-61399
+2026-08-21,6136.0,INR,Star Stores,Star Stores,RC-41655,TH-61431
+2026-08-21,21122.0,INR,Blue Moon Traders,Blue Moon Traders,RC-41656,TH-61536
+2026-08-21,1593.0,INR,Palani Traders,Palani Traders,RC-41657,TH-61597
+2026-08-21,15009.6,INR,Sunrise Home Mart,Sunrise Home Mart,RC-41658,TH-61615
+2026-08-21,15753.0,INR,Temple Town Home Mart,Temple Town Home Mart,RC-41659,TH-61673
+2026-08-21,7021.0,INR,Palani Household,Palani Household,RC-41660,TH-61691
+2026-08-22,6136.0,INR,Blue Moon Home Mart,Blue Moon Home Mart,RC-41661,TH-61298
+2026-08-22,14726.4,INR,Hilltop Stores,Hilltop Stores,RC-41662,TH-61385
+2026-08-22,12673.2,INR,Star Traders,Star Traders,RC-41663,TH-61391
+2026-08-22,10502.0,INR,Bharani Home Mart,Bharani Home Mart,RC-41664,TH-61465
+2026-08-22,5628.6,INR,Anbu Traders,Anbu Traders,RC-41665,TH-61488
+2026-08-22,29594.4,INR,Harbour Stores,Harbour Stores,RC-41666,TH-61506
+2026-08-22,36816.0,INR,Blue Moon Electricals,Blue Moon Electricals,RC-41667,TH-61520
+2026-08-22,4212.6,INR,Royal Stores,Royal Stores,RC-41668,TH-61621
+2026-08-22,7965.0,INR,Coastal Electricals,Coastal Electricals,RC-41669,TH-61635
+2026-08-22,11611.2,INR,Bharani Appliances,Bharani Appliances,RC-41670,TH-61643
+2026-08-22,13216.0,INR,Palani Household,Palani Household,RC-41671,TH-61680
+2026-08-22,5286.4,INR,Metro Home Mart,Metro Home Mart,RC-41672,TH-61688
+2026-08-22,14514.0,INR,Royal Appliances,Royal Appliances,RC-41673,TH-61694
+2026-08-22,24662.0,INR,Palani Electricals,Palani Electricals,RC-41674,TH-61698
+2026-08-24,26491.0,INR,Sri Lakshmi Electricals,Sri Lakshmi Electricals,RC-41675,TH-60309
+2026-08-24,28202.0,INR,Anbu Electricals,Anbu Electricals,RC-41676,TH-61263
+2026-08-24,2902.8,INR,Greenfield Household,Greenfield Household,RC-41677,TH-61355
+2026-08-24,15340.0,INR,Lakeview Appliances,Lakeview Appliances,RC-41678,TH-61366
+2026-08-24,29594.4,INR,Vivid Appliances,Vivid Appliances,RC-41679,TH-61367
+2026-08-24,3870.4,INR,Greenfield Household,Greenfield Household,RC-41680,TH-61454
+2026-08-24,26491.0,INR,Greenfield Home Mart,Greenfield Home Mart,RC-41681,TH-61481
+2026-08-24,15894.6,INR,Lakeview Electricals,Lakeview Electricals,RC-41682,TH-61482
+2026-08-24,33842.4,INR,Greenfield Home Mart,Greenfield Home Mart,RC-41683,TH-61499
+2026-08-24,3469.2,INR,Bharani Household,Bharani Household,RC-41684,TH-61524
+2026-08-24,21169.2,INR,Temple Town Electricals,Temple Town Electricals,RC-41685,TH-61529
+2026-08-24,8425.2,INR,Metro Traders,Metro Traders,RC-41686,TH-61533
+2026-08-24,14101.0,INR,Vivid Home Mart,Vivid Home Mart,RC-41687,TH-61545
+2026-08-24,13876.8,INR,Sri Lakshmi Electricals,Sri Lakshmi Electricals,RC-41688,TH-61554
+2026-08-24,28143.0,INR,Orchid Traders,Orchid Traders,RC-41689,TH-61620
+2026-08-24,7740.8,INR,Coastal Stores,Coastal Stores,RC-41690,TH-61629
+2026-08-24,8448.8,INR,Orchid Home Mart,Orchid Home Mart,RC-41691,TH-61653
+2026-08-24,24544.0,INR,Temple Town Electricals,Temple Town Electricals,RC-41692,TH-61658
+2026-08-24,10572.8,INR,Bharani Appliances,Bharani Appliances,RC-41693,TH-61670
+2026-08-24,30680.0,INR,Bharani Appliances,Bharani Appliances,RC-41694,TH-61692
+2026-08-24,14042.0,INR,Royal Stores,Royal Stores,RC-41695,TH-61705
+2026-08-24,6938.4,INR,Temple Town Appliances,Temple Town Appliances,RC-41696,TH-61729
+2026-08-24,26762.4,INR,Temple Town Traders,Temple Town Traders,RC-41697,TH-61764
+2026-08-24,13381.2,INR,Hilltop Household,Hilltop Household,RC-41698,TH-61795
+2026-08-24,9864.8,INR,Orchid Electricals,Orchid Electricals,RC-41699,TH-61885
+2026-08-24,48049.6,INR,Garden City Home Mart,Garden City Home Mart,RC-41700,TH-61912
+2026-08-24,5286.4,INR,Anbu Appliances,Anbu Appliances,RC-41701,TH-61914
+2026-08-24,6336.6,INR,Pearl City Electricals,Pearl City Electricals,RC-41702,TH-61936
+2026-08-25,63578.4,INR,Bharani Home Mart,Bharani Home Mart,RC-41703,TH-61386
+2026-08-25,9381.0,INR,Lakeview Household,Lakeview Household,RC-41704,TH-61408
+2026-08-25,13381.2,INR,Lakeview Household,Lakeview Household,RC-41705,TH-61429
+2026-08-25,22514.4,INR,Temple Town Household,Temple Town Household,RC-41706,TH-61436
+2026-08-25,15340.0,INR,Pearl City Home Mart,Pearl City Home Mart,RC-41707,TH-61438
+2026-08-25,35282.0,INR,Sri Lakshmi Traders,Sri Lakshmi Traders,RC-41708,TH-61456
+2026-08-25,1593.0,INR,Harbour Stores,Harbour Stores,RC-41709,TH-61469
+2026-08-25,22514.4,INR,Sunrise Appliances,Sunrise Appliances,RC-41710,TH-61502
+2026-08-25,72074.4,INR,Coastal Stores,Coastal Stores,RC-41711,TH-61669
+2026-08-25,2124.0,INR,Anbu Home Mart,Anbu Home Mart,RC-41712,TH-61781
+2026-08-25,63578.4,INR,Vivid Stores,Vivid Stores,RC-41713,TH-61792
+2026-08-25,42303.0,INR,Pearl City Household,Pearl City Household,RC-41714,TH-61946
+2026-08-25,14514.0,INR,Nilgiri Household,Nilgiri Household,RC-41715,TH-61983
+2026-08-26,13216.0,INR,Greenfield Stores,Greenfield Stores,RC-41716,TH-61518
+2026-08-26,25346.4,INR,Harbour Stores,Harbour Stores,RC-41717,TH-61531
+2026-08-26,26762.4,INR,Greenfield Stores,Greenfield Stores,RC-41718,TH-61552
+2026-08-26,17641.0,INR,Harbour Electricals,Harbour Electricals,RC-41719,TH-61564
+2026-08-26,1593.0,INR,Coastal Appliances,Coastal Appliances,RC-41720,TH-61574
+2026-08-26,48049.6,INR,Bharani Stores,Bharani Stores,RC-41721,TH-61576
+2026-08-26,9676.0,INR,Sri Lakshmi Electricals,Sri Lakshmi Electricals,RC-41722,TH-61672
+2026-08-26,8920.8,INR,Palani Electricals,Palani Electricals,RC-41723,TH-61687
+2026-08-26,42303.0,INR,Royal Appliances,Royal Appliances,RC-41724,TH-61717
+2026-08-26,63578.4,INR,Sri Lakshmi Home Mart,Sri Lakshmi Home Mart,RC-41725,TH-61720
+2026-08-26,26762.4,INR,Greenfield Electricals,Greenfield Electricals,RC-41726,TH-61730
+2026-08-26,79473.0,INR,Metro Traders,Metro Traders,RC-41727,TH-61735
+2026-08-26,6336.6,INR,Pearl City Traders,Pearl City Traders,RC-41728,TH-61736
+2026-08-26,18408.0,INR,Coastal Traders,Coastal Traders,RC-41729,TH-61783
+2026-08-26,16850.4,INR,Vivid Stores,Vivid Stores,RC-41730,TH-61788
+2026-08-26,27852.0,INR,Sri Lakshmi Household,Sri Lakshmi Household,RC-41731,TH-61834
+2026-08-26,8401.6,INR,Garden City Stores,Garden City Stores,RC-41732,TH-61868
+2026-08-26,90093.0,INR,Garden City Stores,Garden City Stores,RC-41733,TH-61887
+2026-08-27,11611.2,INR,Nilgiri Home Mart,Nilgiri Home Mart,RC-41734,TH-61450
+2026-08-27,7929.6,INR,Lakeview Home Mart,Lakeview Home Mart,RC-41735,TH-61654
+2026-08-27,33453.0,INR,Temple Town Electricals,Temple Town Electricals,RC-41736,TH-61664
+2026-08-27,31683.0,INR,Anbu Home Mart,Anbu Home Mart,RC-41737,TH-61727
+2026-08-27,18762.0,INR,Blue Moon Traders,Blue Moon Traders,RC-41738,TH-61770
+2026-08-27,11257.2,INR,Palani Household,Palani Household,RC-41739,TH-61777
+2026-08-27,5782.0,INR,Royal Appliances,Royal Appliances,RC-41740,TH-61820
+2026-08-27,3681.6,INR,Pearl City Household,Pearl City Household,RC-41741,TH-61906
+2026-08-27,42303.0,INR,Pearl City Electricals,Pearl City Electricals,RC-41742,TH-61920
+2026-08-27,12602.4,INR,Sunrise Stores,Sunrise Stores,RC-41743,TH-62013
+2026-08-28,18408.0,INR,Harbour Household,Harbour Household,RC-41744,TH-61427
+2026-08-28,24662.0,INR,Lakeview Electricals,Lakeview Electricals,RC-41745,TH-61444
+2026-08-28,21122.0,INR,Sunrise Household,Sunrise Household,RC-41746,TH-61570
+2026-08-28,3870.4,INR,Palani Stores,Palani Stores,RC-41747,TH-61606
+2026-08-28,52923.0,INR,Temple Town Home Mart,Temple Town Home Mart,RC-41748,TH-61631
+2026-08-28,7398.6,INR,Palani Electricals,Palani Electricals,RC-41749,TH-61647
+2026-08-28,3469.2,INR,Royal Appliances,Royal Appliances,RC-41750,TH-61649
+2026-08-28,11257.2,INR,Blue Moon Electricals,Blue Moon Electricals,RC-41751,TH-61656
+2026-08-28,9817.6,INR,Temple Town Stores,Temple Town Stores,RC-41752,TH-61677
+2026-08-28,10584.6,INR,Coastal Electricals,Coastal Electricals,RC-41753,TH-61684
+2026-08-28,30680.0,INR,Lakeview Stores,Lakeview Stores,RC-41754,TH-61690
+2026-08-28,21122.0,INR,Lakeview Home Mart,Lakeview Home Mart,RC-41755,TH-61715
+2026-08-28,3870.4,INR,Hilltop Appliances,Hilltop Appliances,RC-41756,TH-61768
+2026-08-28,5310.0,INR,Hilltop Electricals,Hilltop Electricals,RC-41757,TH-61794
+2026-08-28,5616.8,INR,Anbu Household,Anbu Household,RC-41758,TH-61926
+2026-08-28,19729.6,INR,Orchid Electricals,Orchid Electricals,RC-41759,TH-61950
+2026-08-29,14797.2,INR,Anbu Appliances,Anbu Appliances,RC-41760,TH-60762
+2026-08-29,9817.6,INR,Blue Moon Home Mart,Blue Moon Home Mart,RC-41761,TH-61414
+2026-08-29,10561.0,INR,Harbour Home Mart,Harbour Home Mart,RC-41762,TH-61441
+2026-08-29,8460.6,INR,Garden City Appliances,Garden City Appliances,RC-41763,TH-61562
+2026-08-29,28202.0,INR,Greenfield Electricals,Greenfield Electricals,RC-41764,TH-61632
+2026-08-29,3186.0,INR,Star Electricals,Star Electricals,RC-41765,TH-61637
+2026-08-29,7021.0,INR,Vivid Stores,Vivid Stores,RC-41766,TH-61708
+2026-08-29,31789.2,INR,Star Home Mart,Star Home Mart,RC-41767,TH-61726
+2026-08-29,5310.0,INR,Pearl City Stores,Pearl City Stores,RC-41768,TH-61739
+2026-08-29,13216.0,INR,Coastal Traders,Coastal Traders,RC-41769,TH-61762
+2026-08-29,7740.8,INR,Anbu Home Mart,Anbu Home Mart,RC-41770,TH-61787
+2026-08-29,3469.2,INR,Orchid Appliances,Orchid Appliances,RC-41771,TH-61810
+2026-08-29,13216.0,INR,Palani Electricals,Palani Electricals,RC-41772,TH-61839
+2026-08-29,14112.8,INR,Pearl City Household,Pearl City Household,RC-41773,TH-61952
+2026-08-29,14514.0,INR,Royal Household,Royal Household,RC-41774,TH-61966
+2026-08-29,14101.0,INR,Garden City Home Mart,Garden City Home Mart,RC-41775,TH-61991
+2026-08-31,13381.2,INR,Sunrise Electricals,Sunrise Electricals,RC-41776,TH-61422
+2026-08-31,5310.0,INR,Vivid Appliances,Vivid Appliances,RC-41777,TH-61463
+2026-08-31,42385.6,INR,Royal Home Mart,Royal Home Mart,RC-41778,TH-61476
+2026-08-31,22514.4,INR,Coastal Household,Coastal Household,RC-41779,TH-61542
+2026-08-31,12331.0,INR,Nilgiri Home Mart,Nilgiri Home Mart,RC-41780,TH-61573
+2026-08-31,5616.8,INR,Royal Home Mart,Royal Home Mart,RC-41781,TH-61584
+2026-08-31,36037.2,INR,Coastal Appliances,Coastal Appliances,RC-41782,TH-61589
+2026-08-31,6372.0,INR,Blue Moon Home Mart,Blue Moon Home Mart,RC-41783,TH-61636
+2026-08-31,18408.0,INR,Pearl City Traders,Pearl City Traders,RC-41784,TH-61641
+2026-08-31,11611.2,INR,Bharani Appliances,Bharani Appliances,RC-41785,TH-61662
+2026-08-31,6136.0,INR,Lakeview Electricals,Lakeview Electricals,RC-41786,TH-61663
+2026-08-31,36816.0,INR,Palani Home Mart,Palani Home Mart,RC-41787,TH-61685
+2026-08-31,31789.2,INR,Greenfield Electricals,Greenfield Electricals,RC-41788,TH-61718
+2026-08-31,19824.0,INR,Royal Appliances,Royal Appliances,RC-41789,TH-61721
+2026-08-31,30031.0,INR,Anbu Stores,Anbu Stores,RC-41790,TH-61732
+2026-08-31,90093.0,INR,Temple Town Traders,Temple Town Traders,RC-41791,TH-61802
+2026-08-31,6608.0,INR,Royal Appliances,Royal Appliances,RC-41792,TH-61806
+2026-08-31,48049.6,INR,Temple Town Traders,Temple Town Traders,RC-41793,TH-61818
+2026-08-31,28202.0,INR,Pearl City Traders,Pearl City Traders,RC-41794,TH-61847
+2026-08-31,35282.0,INR,Sri Lakshmi Home Mart,Sri Lakshmi Home Mart,RC-41795,TH-61863
+2026-08-31,22561.6,INR,Harbour Traders,Harbour Traders,RC-41796,TH-61873
+2026-08-31,42385.6,INR,Garden City Home Mart,Garden City Home Mart,RC-41797,TH-61894
+2026-08-31,26491.0,INR,Hilltop Household,Hilltop Household,RC-41798,TH-61951
+2026-08-31,14042.0,INR,Pearl City Electricals,Pearl City Electricals,RC-41799,TH-61956
+2026-08-31,2902.8,INR,Royal Electricals,Royal Electricals,RC-41800,TH-61958
+2026-08-31,12673.2,INR,Garden City Stores,Garden City Stores,RC-41801,TH-61962
+2026-08-31,6938.4,INR,Harbour Traders,Harbour Traders,RC-41802,
+2026-08-31,12272.0,INR,Nilgiri Appliances,Nilgiri Appliances,RC-41803,TH-61984
+2026-08-31,30031.0,INR,Orchid Electricals,Orchid Electricals,RC-41804,TH-62019
+2026-09-01,8920.8,INR,Vivid Home Mart,Vivid Home Mart,RC-41805,TH-60108
+2026-09-01,7363.2,INR,Bharani Household,Bharani Household,RC-41806,TH-61461
+2026-09-01,18018.6,INR,Lakeview Appliances,Lakeview Appliances,RC-41807,TH-61464
+2026-09-01,5805.6,INR,Nilgiri Home Mart,Nilgiri Home Mart,RC-41808,TH-61489
+2026-09-01,6372.0,INR,Blue Moon Home Mart,Blue Moon Home Mart,RC-41809,TH-61498
+2026-09-01,5616.8,INR,Sri Lakshmi Stores,Sri Lakshmi Stores,RC-41810,TH-61505
+2026-09-01,15009.6,INR,Star Stores,Star Stores,RC-41811,TH-61526
+2026-09-01,13876.8,INR,Blue Moon Home Mart,Blue Moon Home Mart,RC-41812,TH-61530
+2026-09-01,8920.8,INR,Lakeview Electricals,Lakeview Electricals,RC-41813,TH-61543
+2026-09-01,14101.0,INR,Greenfield Traders,Greenfield Traders,RC-41814,TH-61716
+2026-09-01,15340.0,INR,Palani Household,Palani Household,RC-41815,TH-61837
+2026-09-01,9251.2,INR,Vivid Traders,Vivid Traders,RC-41816,TH-61982
+2026-09-01,8401.6,INR,Royal Household,Royal Household,RC-41817,TH-62021
+2026-09-02,5251.0,INR,Anbu Appliances,Anbu Appliances,RC-41818,TH-60537
+2026-09-02,12673.2,INR,Sri Lakshmi Stores,Sri Lakshmi Stores,RC-41819,TH-61471
+2026-09-02,6136.0,INR,Vivid Appliances,Vivid Appliances,RC-41820,TH-61509
+2026-09-02,21063.0,INR,Harbour Electricals,Harbour Electricals,RC-41821,TH-61568
+2026-09-02,17641.0,INR,Sunrise Electricals,Sunrise Electricals,RC-41822,TH-61587
+2026-09-02,14514.0,INR,Temple Town Household,Temple Town Household,RC-41823,TH-61644
+2026-09-02,7929.6,INR,Greenfield Home Mart,Greenfield Home Mart,RC-41824,TH-61650
+2026-09-02,1593.0,INR,Vivid Appliances,Vivid Appliances,RC-41825,TH-61651
+2026-09-02,6336.6,INR,Anbu Electricals,Anbu Electricals,RC-41826,TH-61695
+2026-09-02,16921.2,INR,Palani Electricals,Palani Electricals,RC-41827,TH-61707
+2026-09-02,26762.4,INR,Palani Household,Palani Household,RC-41828,TH-61712
+2026-09-02,9381.0,INR,Blue Moon Household,Blue Moon Household,RC-41829,TH-61742
+2026-09-02,48049.6,INR,Coastal Electricals,Coastal Electricals,RC-41830,TH-61798
+2026-09-02,2124.0,INR,Anbu Home Mart,Anbu Home Mart,RC-41831,TH-61826
+2026-09-02,3870.4,INR,Temple Town Appliances,Temple Town Appliances,RC-41832,TH-61848
+2026-09-02,13216.0,INR,Bharani Appliances,Bharani Appliances,RC-41833,TH-61890
+2026-09-02,6372.0,INR,Metro Appliances,Metro Appliances,RC-41834,TH-61979
+2026-09-02,10502.0,INR,Pearl City Household,Pearl City Household,RC-41835,TH-61995
+2026-09-03,11233.6,INR,Sri Lakshmi Traders,Sri Lakshmi Traders,RC-41836,TH-61521
+2026-09-03,9864.8,INR,Temple Town Household,Temple Town Household,RC-41837,TH-61579
+2026-09-03,18408.0,INR,Vivid Electricals,Vivid Electricals,RC-41838,TH-61588
+2026-09-03,15009.6,INR,Harbour Electricals,Harbour Electricals,RC-41839,TH-61661
+2026-09-03,8920.8,INR,Nilgiri Traders,Nilgiri Traders,RC-41840,TH-61693
+2026-09-03,3681.6,INR,Sunrise Home Mart,Sunrise Home Mart,RC-41841,TH-61740
+2026-09-03,26491.0,INR,Sunrise Traders,Sunrise Traders,RC-41842,TH-61752
+2026-09-03,7965.0,INR,Pearl City Traders,Pearl City Traders,RC-41843,TH-61812
+2026-09-03,7929.6,INR,Sri Lakshmi Electricals,Sri Lakshmi Electricals,RC-41844,TH-61819
+2026-09-03,36993.0,INR,Metro Traders,Metro Traders,RC-41845,TH-61861
+2026-09-03,6301.2,INR,Palani Household,Palani Household,RC-41846,TH-61869
+2026-09-03,36037.2,INR,Vivid Stores,Vivid Stores,RC-41847,TH-61895
+2026-09-03,3150.6,INR,Temple Town Electricals,Temple Town Electricals,RC-41848,TH-61919
+2026-09-03,7398.6,INR,Pearl City Electricals,Pearl City Electricals,RC-41849,TH-61938
+2026-09-03,9864.8,INR,Harbour Traders,Harbour Traders,RC-41850,TH-62004
+2026-09-03,60062.0,INR,Garden City Stores,Garden City Stores,RC-41851,TH-62008
+2026-09-03,3681.6,INR,Nilgiri Appliances,Nilgiri Appliances,RC-41852,TH-62077
+2026-09-03,2455.0,INR,Bharani Electricals,Bharani Electricals,RC-41853,TH-62124
+2026-09-04,13216.0,INR,Vivid Traders,Vivid Traders,RC-41854,TH-61226
+2026-09-04,5286.4,INR,Royal Home Mart,Royal Home Mart,RC-41855,TH-61494
+2026-09-04,16850.4,INR,Star Traders,Star Traders,RC-41856,TH-61519
+2026-09-04,9817.6,INR,Lakeview Electricals,Lakeview Electricals,RC-41857,TH-61571
+2026-09-04,90093.0,INR,Star Traders,Star Traders,RC-41858,TH-61575
+2026-09-04,33453.0,INR,Sunrise Electricals,Sunrise Electricals,RC-41859,TH-61646
+2026-09-04,5616.8,INR,Sri Lakshmi Home Mart,Sri Lakshmi Home Mart,RC-41860,TH-61734
+2026-09-04,7021.0,INR,Palani Household,Palani Household,RC-41861,TH-61755
+2026-09-04,3186.0,INR,Coastal Electricals,Coastal Electricals,RC-41862,TH-61878
+2026-09-04,21122.0,INR,Orchid Traders,Orchid Traders,RC-41863,TH-61881
+2026-09-04,18408.0,INR,Palani Stores,Palani Stores,RC-41864,TH-61918
+2026-09-04,15753.0,INR,Orchid Appliances,Orchid Appliances,RC-41865,TH-61923
+2026-09-04,15340.0,INR,Garden City Electricals,Garden City Electricals,RC-41866,TH-61961
+2026-09-04,4212.6,INR,Pearl City Electricals,Pearl City Electricals,RC-41867,TH-61996
+2026-09-04,8448.8,INR,Pearl City Household,Pearl City Household,RC-41868,TH-62045
+2026-09-04,8448.8,INR,Nilgiri Household,Nilgiri Household,RC-41869,TH-62097
+2026-09-05,13876.8,INR,Sri Lakshmi Electricals,Sri Lakshmi Electricals,RC-41870,TH-60891
+2026-09-05,25346.4,INR,Bharani Home Mart,Bharani Home Mart,RC-41871,TH-61508
+2026-09-05,13876.8,INR,Blue Moon Appliances,Blue Moon Appliances,RC-41872,TH-61550
+2026-09-05,36816.0,INR,Sri Lakshmi Traders,Sri Lakshmi Traders,RC-41873,TH-61598
+2026-09-05,9864.8,INR,Lakeview Household,Lakeview Household,RC-41874,TH-61612
+2026-09-05,6372.0,INR,Lakeview Electricals,Lakeview Electricals,RC-41875,TH-61622
+2026-09-05,36993.0,INR,Star Appliances,Star Appliances,RC-41876,TH-61711
+2026-09-05,79473.0,INR,Lakeview Traders,Lakeview Traders,RC-41877,TH-61808
+2026-09-05,29594.4,INR,Pearl City Traders,Pearl City Traders,RC-41878,TH-61815
+2026-09-05,8448.8,INR,Anbu Electricals,Anbu Electricals,RC-41879,TH-61836
+2026-09-05,13216.0,INR,Palani Household,Palani Household,RC-41880,TH-61954
+2026-09-05,36993.0,INR,Pearl City Electricals,Pearl City Electricals,RC-41881,TH-62035
+2026-09-05,11611.2,INR,Orchid Household,Orchid Household,RC-41882,TH-62105
+2026-09-07,6608.0,INR,Coastal Stores,Coastal Stores,RC-41883,TH-60334
+2026-09-07,36993.0,INR,Coastal Stores,Coastal Stores,RC-41884,TH-60434
+2026-09-07,3150.6,INR,Anbu Traders,Anbu Traders,RC-41885,TH-61541
+2026-09-07,31789.2,INR,Harbour Home Mart,Harbour Home Mart,RC-41886,TH-61557
+2026-09-07,7021.0,INR,Metro Stores,Metro Stores,RC-41887,TH-61560
+2026-09-07,15859.2,INR,Vivid Household,Vivid Household,RC-41888,TH-61581
+2026-09-07,35282.0,INR,Greenfield Stores,Greenfield Stores,RC-41889,TH-61585
+2026-09-07,5616.8,INR,Harbour Home Mart,Harbour Home Mart,RC-41890,TH-61599
+2026-09-07,6372.0,INR,Harbour Electricals,Harbour Electricals,RC-41891,TH-61609
+2026-09-07,42338.4,INR,Sunrise Electricals,Sunrise Electricals,RC-41892,TH-61619
+2026-09-07,11257.2,INR,Sunrise Electricals,Sunrise Electricals,RC-41893,TH-61674
+2026-09-07,7965.0,INR,Harbour Electricals,Harbour Electricals,RC-41894,TH-61676
+2026-09-07,7929.6,INR,Metro Stores,Metro Stores,RC-41895,TH-61681
+2026-09-07,14112.8,INR,Lakeview Appliances,Lakeview Appliances,RC-41896,TH-61683
+2026-09-07,4838.0,INR,Anbu Traders,Anbu Traders,RC-41897,TH-61710
+2026-09-07,4212.6,INR,Vivid Appliances,Vivid Appliances,RC-41898,TH-61723
+2026-09-07,7398.6,INR,Temple Town Appliances,Temple Town Appliances,RC-41899,TH-61741
+2026-09-07,6301.2,INR,Metro Home Mart,Metro Home Mart,RC-41900,TH-61751
+2026-09-07,5251.0,INR,Sunrise Traders,Sunrise Traders,RC-41901,TH-61756
+2026-09-07,36993.0,INR,Temple Town Appliances,Temple Town Appliances,RC-41902,TH-61778
+2026-09-07,14726.4,INR,Orchid Traders,Orchid Traders,RC-41903,TH-61785
+2026-09-07,72074.4,INR,Orchid Appliances,Orchid Appliances,RC-41904,TH-61786
+2026-09-07,9817.6,INR,Sri Lakshmi Electricals,Sri Lakshmi Electricals,RC-41905,TH-61856
+2026-09-07,17641.0,INR,Temple Town Electricals,Temple Town Electricals,RC-41906,TH-61862
+2026-09-07,7965.0,INR,Harbour Appliances,Harbour Appliances,RC-41907,TH-61872
+2026-09-07,24544.0,INR,Palani Electricals,Palani Electricals,RC-41908,TH-61883
+2026-09-07,16921.2,INR,Temple Town Traders,Temple Town Traders,RC-41909,TH-61933
+2026-09-07,10572.8,INR,Temple Town Appliances,Temple Town Appliances,RC-41910,TH-61947
+2026-09-07,3150.6,INR,Vivid Traders,Vivid Traders,RC-41911,TH-62007
+2026-09-07,36993.0,INR,Orchid Electricals,Orchid Electricals,RC-41912,TH-62130
+2026-09-07,6136.0,INR,Orchid Electricals,Orchid Electricals,RC-41913,TH-62169
+2026-09-08,10561.0,INR,Hilltop Household,Hilltop Household,RC-41914,TH-60349
+2026-09-08,22561.6,INR,Anbu Electricals,Anbu Electricals,RC-41915,TH-60657
+2026-09-08,12272.0,INR,Vivid Electricals,Vivid Electricals,RC-41916,TH-61544
+2026-09-08,18408.0,INR,Sunrise Appliances,Sunrise Appliances,RC-41917,TH-61607
+2026-09-08,24662.0,INR,Star Stores,Star Stores,RC-41918,TH-61613
+2026-09-08,52982.0,INR,Blue Moon Home Mart,Blue Moon Home Mart,RC-41919,TH-61696
+2026-09-08,3681.6,INR,Blue Moon Stores,Blue Moon Stores,RC-41920,TH-61773
+2026-09-08,7398.6,INR,Temple Town Appliances,Temple Town Appliances,RC-41921,TH-61803
+2026-09-08,18018.6,INR,Anbu Home Mart,Anbu Home Mart,RC-41922,TH-61831
+2026-09-08,8448.8,INR,Coastal Stores,Coastal Stores,RC-41923,TH-61849
+2026-09-08,79473.0,INR,Sri Lakshmi Electricals,Sri Lakshmi Electricals,RC-41924,TH-61859
+2026-09-08,35282.0,INR,Blue Moon Traders,Blue Moon Traders,RC-41925,TH-61900
+2026-09-08,24662.0,INR,Palani Household,Palani Household,RC-41926,TH-61915
+2026-09-08,31683.0,INR,Temple Town Home Mart,Temple Town Home Mart,RC-41927,TH-61976
+2026-09-08,22514.4,INR,Temple Town Appliances,Temple Town Appliances,RC-41928,TH-61977
+2026-09-08,11151.0,INR,Temple Town Traders,Temple Town Traders,RC-41929,TH-61986
+2026-09-08,17641.0,INR,Pearl City Household,Pearl City Household,RC-41930,TH-62046
+2026-09-08,42385.6,INR,Garden City Stores,Garden City Stores,RC-41931,TH-62168
+2026-09-09,4248.0,INR,Garden City Appliances,Garden City Appliances,RC-41932,TH-61582
+2026-09-09,12673.2,INR,Coastal Appliances,Coastal Appliances,RC-41933,TH-61623
+2026-09-09,19824.0,INR,Star Stores,Star Stores,RC-41934,TH-61639
+2026-09-09,5805.6,INR,Lakeview Household,Lakeview Household,RC-41935,TH-61722
+2026-09-09,21428.8,INR,Vivid Electricals,Vivid Electricals,RC-41936,TH-61743
+2026-09-09,7740.8,INR,Harbour Home Mart,Harbour Home Mart,RC-41937,TH-61745
+2026-09-09,13876.8,INR,Nilgiri Home Mart,Nilgiri Home Mart,RC-41938,TH-61769
+2026-09-09,9864.8,INR,Pearl City Traders,Pearl City Traders,RC-41939,TH-61801
+2026-09-09,19824.0,INR,Blue Moon Traders,Blue Moon Traders,RC-41940,TH-61845
+2026-09-09,19824.0,INR,Sri Lakshmi Electricals,Sri Lakshmi Electricals,RC-41941,TH-61882
+2026-09-09,14042.0,INR,Harbour Appliances,Harbour Appliances,RC-41942,TH-61892
+2026-09-09,5782.0,INR,Pearl City Traders,Pearl City Traders,RC-41943,TH-61913
+2026-09-09,7363.2,INR,Star Home Mart,Star Home Mart,RC-41944,TH-61957
+2026-09-10,31789.2,INR,Nilgiri Traders,Nilgiri Traders,RC-41945,TH-60395
+2026-09-10,63578.4,INR,Lakeview Appliances,Lakeview Appliances,RC-41946,TH-61590
+2026-09-10,63578.4,INR,Star Appliances,Star Appliances,RC-41947,TH-61591
+2026-09-10,22302.0,INR,Temple Town Household,Temple Town Household,RC-41948,TH-61601
+2026-09-10,17641.0,INR,Blue Moon Home Mart,Blue Moon Home Mart,RC-41949,TH-61633
+2026-09-10,6690.6,INR,Lakeview Electricals,Lakeview Electricals,RC-41950,TH-61638
+2026-09-10,6136.0,INR,Star Appliances,Star Appliances,RC-41951,TH-61655
+2026-09-10,15753.0,INR,Harbour Electricals,Harbour Electricals,RC-41952,TH-61682
+2026-09-10,3150.6,INR,Greenfield Home Mart,Greenfield Home Mart,RC-41953,TH-61749
+2026-09-10,52982.0,INR,Nilgiri Home Mart,Nilgiri Home Mart,RC-41954,TH-61759
+2026-09-10,4200.8,INR,Sunrise Traders,Sunrise Traders,RC-41955,TH-61824
+2026-09-10,7021.0,INR,Sri Lakshmi Home Mart,Sri Lakshmi Home Mart,RC-41956,TH-61866
+2026-09-10,7021.0,INR,Orchid Appliances,Orchid Appliances,RC-41957,TH-61964
+2026-09-10,15894.6,INR,Star Home Mart,Star Home Mart,RC-41958,TH-61974
+2026-09-10,9204.0,INR,Hilltop Home Mart,Hilltop Home Mart,RC-41959,TH-62012
+2026-09-10,22561.6,INR,Hilltop Traders,Hilltop Traders,RC-41960,TH-62072
+2026-09-10,15894.6,INR,Pearl City Household,Pearl City Household,RC-41961,TH-62101
+2026-09-10,9251.2,INR,Sri Lakshmi Household,Sri Lakshmi Household,RC-41962,TH-62243
+2026-09-11,8448.8,INR,Sri Lakshmi Traders,Sri Lakshmi Traders,RC-41963,TH-61679
+2026-09-11,90093.0,INR,Nilgiri Home Mart,Nilgiri Home Mart,RC-41964,TH-61747
+2026-09-11,11233.6,INR,Temple Town Electricals,Temple Town Electricals,RC-41965,TH-61807
+2026-09-11,21169.2,INR,Royal Home Mart,Royal Home Mart,RC-41966,TH-61816
+2026-09-11,9864.8,INR,Metro Traders,Metro Traders,RC-41967,TH-61879
+2026-09-11,14726.4,INR,Star Home Mart,Star Home Mart,RC-41968,TH-61889
+2026-09-11,8460.6,INR,Orchid Home Mart,Orchid Home Mart,RC-41969,TH-61934
+2026-09-11,33453.0,INR,Temple Town Home Mart,Temple Town Home Mart,RC-41970,TH-62036
+2026-09-11,9864.8,INR,Vivid Traders,Vivid Traders,RC-41971,TH-62047
+2026-09-11,12555.2,INR,Anbu Appliances,Anbu Appliances,RC-41972,TH-62140
+2026-09-11,35282.0,INR,Metro Household,Metro Household,RC-41973,TH-62145
+2026-09-11,26762.4,INR,Sunrise Stores,Sunrise Stores,RC-41974,TH-62162
+2026-09-11,4908.8,INR,Royal Electricals,Royal Electricals,RC-41975,TH-62174
+2026-09-11,13216.0,INR,Metro Electricals,Metro Electricals,RC-41976,TH-62201
+2026-09-11,12331.0,INR,Hilltop Household,Hilltop Household,RC-41977,TH-62210
+2026-09-12,6938.4,INR,Anbu Home Mart,Anbu Home Mart,RC-41978,TH-60617
+2026-09-12,7504.8,INR,Coastal Home Mart,Coastal Home Mart,RC-41979,TH-61592
+2026-09-12,4625.6,INR,Sri Lakshmi Stores,Sri Lakshmi Stores,RC-41980,TH-61634
+2026-09-12,8401.6,INR,Vivid Household,Vivid Household,RC-41981,TH-61668
+2026-09-12,4212.6,INR,Greenfield Home Mart,Greenfield Home Mart,RC-41982,TH-61789
+2026-09-12,5286.4,INR,Harbour Stores,Harbour Stores,RC-41983,TH-61793
+2026-09-12,3469.2,INR,Star Household,Star Household,RC-41984,TH-61805
+2026-09-12,8448.8,INR,Greenfield Stores,Greenfield Stores,RC-41985,TH-61811
+2026-09-12,33842.4,INR,Greenfield Traders,Greenfield Traders,RC-41986,TH-61827
+2026-09-12,42303.0,INR,Metro Traders,Metro Traders,RC-41987,TH-61852
+2026-09-12,6608.0,INR,Temple Town Appliances,Temple Town Appliances,RC-41988,TH-61898
+2026-09-12,10502.0,INR,Metro Traders,Metro Traders,RC-41989,TH-61911
+2026-09-12,9204.0,INR,Palani Traders,Palani Traders,RC-41990,TH-61943
+2026-09-12,11280.8,INR,Harbour Appliances,Harbour Appliances,RC-41991,TH-62040
+2026-09-12,9817.6,INR,Anbu Household,Anbu Household,RC-41992,TH-62063
+2026-09-12,10561.0,INR,Garden City Stores,Garden City Stores,RC-41993,TH-62136
+2026-09-12,4200.8,INR,Metro Electricals,Metro Electricals,RC-41994,TH-62241
+2026-09-12,26491.0,INR,Garden City Stores,Garden City Stores,RC-41995,TH-62271
+2026-09-14,7965.0,INR,Sri Lakshmi Electricals,Sri Lakshmi Electricals,RC-41996,TH-61329
+2026-09-14,28225.6,INR,Anbu Electricals,Anbu Electricals,RC-41997,TH-61538
+2026-09-14,52982.0,INR,Lakeview Appliances,Lakeview Appliances,RC-41998,TH-61630
+2026-09-14,42303.0,INR,Harbour Electricals,Harbour Electricals,RC-41999,TH-61652
+2026-09-14,35282.0,INR,Vivid Household,Vivid Household,RC-42000,TH-61660
+2026-09-14,60062.0,INR,Sunrise Electricals,Sunrise Electricals,RC-42001,TH-61753
+2026-09-14,11151.0,INR,Sri Lakshmi Traders,Sri Lakshmi Traders,RC-42002,TH-61774
+2026-09-14,24024.8,INR,Garden City Household,Garden City Household,RC-42003,TH-61797
+2026-09-14,8448.8,INR,Garden City Appliances,Garden City Appliances,RC-42004,TH-61814
+2026-09-14,8920.8,INR,Hilltop Home Mart,Hilltop Home Mart,RC-42005,TH-61846
+2026-09-14,9817.6,INR,Greenfield Home Mart,Greenfield Home Mart,RC-42006,TH-61855
+2026-09-14,42385.6,INR,Temple Town Appliances,Temple Town Appliances,RC-42007,TH-61857
+2026-09-14,15009.6,INR,Orchid Stores,Orchid Stores,RC-42008,TH-61876
+2026-09-14,30031.0,INR,Blue Moon Electricals,Blue Moon Electricals,RC-42009,TH-61893
+2026-09-14,25346.4,INR,Sri Lakshmi Home Mart,Sri Lakshmi Home Mart,RC-42010,TH-61916
+2026-09-14,5805.6,INR,Sri Lakshmi Home Mart,Sri Lakshmi Home Mart,RC-42011,TH-61917
+2026-09-14,33842.4,INR,Palani Home Mart,Palani Home Mart,RC-42012,TH-61942
+2026-09-14,15859.2,INR,Sri Lakshmi Home Mart,Sri Lakshmi Home Mart,RC-42013,TH-61965
+2026-09-14,22514.4,INR,Pearl City Stores,Pearl City Stores,RC-42014,TH-61971
+2026-09-14,2655.0,INR,Metro Traders,Metro Traders,RC-42015,TH-61972
+2026-09-14,12673.2,INR,Coastal Electricals,Coastal Electricals,RC-42016,TH-62069
+2026-09-14,14797.2,INR,Blue Moon Electricals,Blue Moon Electricals,RC-42017,TH-62083
+2026-09-14,5782.0,INR,Hilltop Household,Hilltop Household,RC-42018,TH-62161
+2026-09-14,48049.6,INR,Garden City Stores,Garden City Stores,RC-42019,TH-62205
+2026-09-14,6773.2,INR,Harbour Traders,Harbour Traders,RC-42020,TH-62233
+2026-09-14,9204.0,INR,Pearl City Household,Pearl City Household,RC-42021,TH-62252
+2026-09-14,21063.0,INR,Bharani Electricals,Bharani Electricals,RC-42022,TH-62255
+2026-09-14,3469.2,INR,Nilgiri Electricals,Nilgiri Electricals,RC-42023,TH-62297
+2026-09-15,29594.4,INR,Harbour Stores,Harbour Stores,RC-42024,TH-61665
+2026-09-15,33842.4,INR,Sri Lakshmi Traders,Sri Lakshmi Traders,RC-42025,TH-61689
+2026-09-15,8401.6,INR,Harbour Electricals,Harbour Electricals,RC-42026,TH-61731
+2026-09-15,79473.0,INR,Blue Moon Home Mart,Blue Moon Home Mart,RC-42027,TH-61733
+2026-09-15,28143.0,INR,Nilgiri Home Mart,Nilgiri Home Mart,RC-42028,TH-61744
+2026-09-15,35282.0,INR,Vivid Appliances,Vivid Appliances,RC-42029,TH-61771
+2026-09-15,10572.8,INR,Lakeview Stores,Lakeview Stores,RC-42030,TH-61944
+2026-09-15,52923.0,INR,Hilltop Electricals,Hilltop Electricals,RC-42031,TH-61970
+2026-09-15,15753.0,INR,Temple Town Appliances,Temple Town Appliances,RC-42032,TH-61999
+2026-09-15,6608.0,INR,Orchid Stores,Orchid Stores,RC-42033,TH-62001
+2026-09-15,30031.0,INR,Blue Moon Electricals,Blue Moon Electricals,RC-42034,TH-62031
+2026-09-15,3150.6,INR,Coastal Stores,Coastal Stores,RC-42035,TH-62074
+2026-09-15,24544.0,INR,Pearl City Electricals,Pearl City Electricals,RC-42036,TH-62175
+2026-09-15,31683.0,INR,Garden City Home Mart,Garden City Home Mart,RC-42037,TH-62196
+2026-09-15,34782.0,INR,Orchid Electricals,Orchid Electricals,RC-42038,TH-62275
+2026-09-16,33453.0,INR,Royal Home Mart,Royal Home Mart,RC-42039,TH-61675
+2026-09-16,16897.6,INR,Lakeview Appliances,Lakeview Appliances,RC-42040,TH-61809
+2026-09-16,46020.0,INR,Vivid Household,Vivid Household,RC-42041,TH-61867
+2026-09-16,29594.4,INR,Coastal Home Mart,Coastal Home Mart,RC-42042,TH-61886
+2026-09-16,4838.0,INR,Blue Moon Electricals,Blue Moon Electricals,RC-42043,TH-61901
+2026-09-16,6301.2,INR,Temple Town Home Mart,Temple Town Home Mart,RC-42044,TH-61927
+2026-09-16,3681.6,INR,Star Home Mart,Star Home Mart,RC-42045,TH-61930
+2026-09-16,18018.6,INR,Hilltop Appliances,Hilltop Appliances,RC-42046,TH-61968
+2026-09-16,3870.4,INR,Anbu Home Mart,Anbu Home Mart,RC-42047,TH-62033
+2026-09-16,8920.8,INR,Star Electricals,Star Electricals,RC-42048,TH-62048
+2026-09-16,18408.0,INR,Metro Home Mart,Metro Home Mart,RC-42049,TH-62052
+2026-09-16,9204.0,INR,Star Home Mart,Star Home Mart,RC-42050,TH-62061
+2026-09-16,26762.4,INR,Palani Household,Palani Household,RC-42051,TH-62087
+2026-09-16,6336.6,INR,Coastal Electricals,Coastal Electricals,RC-42052,TH-62104
+2026-09-16,21192.8,INR,Temple Town Traders,Temple Town Traders,RC-42053,TH-62106
+2026-09-16,18408.0,INR,Nilgiri Appliances,Nilgiri Appliances,RC-42054,TH-62114
+2026-09-16,2124.0,INR,Garden City Stores,Garden City Stores,RC-42055,
+2026-09-16,9204.0,INR,Harbour Traders,Harbour Traders,RC-42056,TH-62240
+2026-09-17,9251.2,INR,Vivid Household,Vivid Household,RC-42057,TH-61725
+2026-09-17,7021.0,INR,Garden City Household,Garden City Household,RC-42058,TH-61833
+2026-09-17,6372.0,INR,Coastal Home Mart,Coastal Home Mart,RC-42059,TH-61844
+2026-09-17,2836.0,INR,Hilltop Home Mart,Hilltop Home Mart,RC-42060,TH-61897
+2026-09-17,21063.0,INR,Anbu Stores,Anbu Stores,RC-42061,TH-61932
+2026-09-17,2902.8,INR,Sri Lakshmi Home Mart,Sri Lakshmi Home Mart,RC-42062,TH-61935
+2026-09-17,1593.0,INR,Hilltop Electricals,Hilltop Electricals,RC-42063,TH-61948
+2026-09-17,28202.0,INR,Temple Town Electricals,Temple Town Electricals,RC-42064,TH-62006
+2026-09-17,19729.6,INR,Greenfield Electricals,Greenfield Electricals,RC-42065,TH-62051
+2026-09-17,12673.2,INR,Sri Lakshmi Home Mart,Sri Lakshmi Home Mart,RC-42066,TH-62110
+2026-09-17,79473.0,INR,Palani Household,Palani Household,RC-42067,TH-62125
+2026-09-17,5628.6,INR,Nilgiri Electricals,Nilgiri Electricals,RC-42068,TH-62127
+2026-09-17,31789.2,INR,Pearl City Electricals,Pearl City Electricals,RC-42069,TH-62178
+2026-09-17,21063.0,INR,Orchid Household,Orchid Household,RC-42070,TH-62276
+2026-09-18,12602.4,INR,Nilgiri Traders,Nilgiri Traders,RC-42071,TH-61284
+2026-09-18,10584.6,INR,Lakeview Electricals,Lakeview Electricals,RC-42072,TH-61704
+2026-09-18,72074.4,INR,Sunrise Appliances,Sunrise Appliances,RC-42073,TH-61763
+2026-09-18,79473.0,INR,Blue Moon Home Mart,Blue Moon Home Mart,RC-42074,TH-61775
+2026-09-18,11257.2,INR,Star Traders,Star Traders,RC-42075,TH-61880
+2026-09-18,36037.2,INR,Anbu Stores,Anbu Stores,RC-42076,TH-61899
+2026-09-18,4248.0,INR,Greenfield Home Mart,Greenfield Home Mart,RC-42077,TH-61909
+2026-09-18,31683.0,INR,Orchid Appliances,Orchid Appliances,RC-42078,TH-61921
+2026-09-18,13876.8,INR,Hilltop Appliances,Hilltop Appliances,RC-42079,TH-61939
+2026-09-18,7740.8,INR,Blue Moon Electricals,Blue Moon Electricals,RC-42080,TH-61975
+2026-09-18,13381.2,INR,Sri Lakshmi Home Mart,Sri Lakshmi Home Mart,RC-42081,TH-61981
+2026-09-18,5782.0,INR,Royal Stores,Royal Stores,RC-42082,TH-61985
+2026-09-18,7398.6,INR,Temple Town Electricals,Temple Town Electricals,RC-42083,TH-61994
+2026-09-18,7504.8,INR,Blue Moon Traders,Blue Moon Traders,RC-42084,TH-62032
+2026-09-18,16897.6,INR,Palani Traders,Palani Traders,RC-42085,TH-62060
+2026-09-18,3150.6,INR,Temple Town Appliances,Temple Town Appliances,RC-42086,TH-62096
+2026-09-18,21169.2,INR,Pearl City Stores,Pearl City Stores,RC-42087,TH-62109
+2026-09-18,8448.8,INR,Sunrise Traders,Sunrise Traders,RC-42088,TH-62120
+2026-09-18,3469.2,INR,Palani Electricals,Palani Electricals,RC-42089,TH-62138
+2026-09-18,15340.0,INR,Anbu Appliances,Anbu Appliances,RC-42090,TH-62139
+2026-09-18,3681.6,INR,Nilgiri Appliances,Nilgiri Appliances,RC-42091,TH-62157
+2026-09-18,16921.2,INR,Anbu Appliances,Anbu Appliances,RC-42092,TH-62215
+2026-09-18,22514.4,INR,Nilgiri Stores,Nilgiri Stores,RC-42093,TH-62289
+2026-09-18,28143.0,INR,Royal Electricals,Royal Electricals,RC-42094,TH-62362
+2026-09-19,26491.0,INR,Vivid Traders,Vivid Traders,RC-42095,TH-61813
+2026-09-19,24024.8,INR,Star Traders,Star Traders,RC-42096,TH-61821
+2026-09-19,7363.2,INR,Coastal Appliances,Coastal Appliances,RC-42097,TH-61854
+2026-09-19,7965.0,INR,Lakeview Household,Lakeview Household,RC-42098,TH-61871
+2026-09-19,6608.0,INR,Vivid Electricals,Vivid Electricals,RC-42099,TH-61925
+2026-09-19,5628.6,INR,Star Electricals,Star Electricals,RC-42100,TH-61928
+2026-09-19,33842.4,INR,Sunrise Electricals,Sunrise Electricals,RC-42101,TH-61937
+2026-09-19,16921.2,INR,Temple Town Traders,Temple Town Traders,RC-42102,TH-61955
+2026-09-19,28143.0,INR,Royal Appliances,Royal Appliances,RC-42103,TH-61960
+2026-09-19,6690.6,INR,Palani Appliances,Palani Appliances,RC-42104,TH-62042
+2026-09-19,6690.6,INR,Sri Lakshmi Home Mart,Sri Lakshmi Home Mart,RC-42105,TH-62049
+2026-09-19,11564.0,INR,Palani Appliances,Palani Appliances,RC-42106,TH-62093
+2026-09-19,4625.6,INR,Metro Electricals,Metro Electricals,RC-42107,TH-62189
+2026-09-19,28143.0,INR,Garden City Home Mart,Garden City Home Mart,RC-42108,TH-62250
+2026-09-21,24662.0,INR,Lakeview Household,Lakeview Household,RC-42109,TH-61750
+2026-09-21,35282.0,INR,Vivid Household,Vivid Household,RC-42110,TH-61760
+2026-09-21,28202.0,INR,Vivid Electricals,Vivid Electricals,RC-42111,TH-61780
+2026-09-21,5805.6,INR,Lakeview Household,Lakeview Household,RC-42112,TH-61799
+2026-09-21,13216.0,INR,Bharani Home Mart,Bharani Home Mart,RC-42113,TH-61800
+2026-09-21,14726.4,INR,Coastal Home Mart,Coastal Home Mart,RC-42114,TH-61804
+2026-09-21,13876.8,INR,Harbour Electricals,Harbour Electricals,RC-42115,TH-61830
+2026-09-21,10584.6,INR,Vivid Household,Vivid Household,RC-42116,TH-61835
+2026-09-21,3150.6,INR,Lakeview Appliances,Lakeview Appliances,RC-42117,TH-61851
+2026-09-21,1593.0,INR,Greenfield Household,Greenfield Household,RC-42118,TH-61864
+2026-09-21,3186.0,INR,Harbour Home Mart,Harbour Home Mart,RC-42119,TH-61875
+2026-09-21,16850.4,INR,Harbour Electricals,Harbour Electricals,RC-42120,TH-61888
+2026-09-21,79473.0,INR,Orchid Traders,Orchid Traders,RC-42121,TH-61945
+2026-09-21,9676.0,INR,Greenfield Electricals,Greenfield Electricals,RC-42122,TH-61949
+2026-09-21,4838.0,INR,Vivid Household,Vivid Household,RC-42123,TH-61953
+2026-09-21,2124.0,INR,Harbour Electricals,Harbour Electricals,RC-42124,TH-61959
+2026-09-21,46020.0,INR,Royal Home Mart,Royal Home Mart,RC-42125,TH-61963
+2026-09-21,6336.6,INR,Temple Town Appliances,Temple Town Appliances,RC-42126,TH-62029
+2026-09-21,29594.4,INR,Coastal Stores,Coastal Stores,RC-42127,TH-62082
+2026-09-21,48049.6,INR,Metro Traders,Metro Traders,RC-42128,TH-62149
+2026-09-21,36993.0,INR,Metro Home Mart,Metro Home Mart,RC-42129,TH-62165
+2026-09-21,11280.8,INR,Sri Lakshmi Electricals,Sri Lakshmi Electricals,RC-42130,TH-62173
+2026-09-21,18018.6,INR,Vivid Traders,Vivid Traders,RC-42131,TH-62251
+2026-09-21,18408.0,INR,Pearl City Household,Pearl City Household,RC-42132,TH-62325
+2026-09-21,11611.2,INR,Orchid Electricals,Orchid Electricals,RC-42133,TH-62328
+2026-09-21,13216.0,INR,Orchid Electricals,Orchid Electricals,RC-42134,TH-62364
+2026-09-22,5251.0,INR,Vivid Appliances,Vivid Appliances,RC-42135,TH-61761
+2026-09-22,18762.0,INR,Lakeview Household,Lakeview Household,RC-42136,TH-61776
+2026-09-22,17346.0,INR,Greenfield Home Mart,Greenfield Home Mart,RC-42137,TH-61904
+2026-09-22,28143.0,INR,Harbour Electricals,Harbour Electricals,RC-42138,TH-61907
+2026-09-22,6690.6,INR,Vivid Household,Vivid Household,RC-42139,TH-61941
+2026-09-22,28143.0,INR,Sri Lakshmi Electricals,Sri Lakshmi Electricals,RC-42140,TH-62034
+2026-09-22,3469.2,INR,Lakeview Home Mart,Lakeview Home Mart,RC-42141,TH-62039
+2026-09-22,19824.0,INR,Sunrise Traders,Sunrise Traders,RC-42142,TH-62056
+2026-09-22,7740.8,INR,Star Home Mart,Star Home Mart,RC-42143,TH-62085
+2026-09-22,1593.0,INR,Sunrise Traders,Sunrise Traders,RC-42144,TH-62113
+2026-09-22,4625.6,INR,Metro Traders,Metro Traders,RC-42145,TH-62164
+2026-09-22,21063.0,INR,Pearl City Traders,Pearl City Traders,RC-42146,TH-62180
+2026-09-22,30680.0,INR,Blue Moon Household,Blue Moon Household,RC-42147,TH-62186
+2026-09-22,9381.0,INR,Sri Lakshmi Electricals,Sri Lakshmi Electricals,RC-42148,TH-62188
+2026-09-22,19729.6,INR,Vivid Traders,Vivid Traders,RC-42149,TH-62260
+2026-09-22,10502.0,INR,Bharani Electricals,Bharani Electricals,RC-42150,TH-62308
+2026-09-22,5628.6,INR,Garden City Home Mart,Garden City Home Mart,RC-42151,TH-62366
+2026-09-22,7965.0,INR,Sri Lakshmi Household,Sri Lakshmi Household,RC-42152,TH-62382
+2026-09-23,36816.0,INR,Harbour Household,Harbour Household,RC-42153,TH-61902
+2026-09-23,18408.0,INR,Star Electricals,Star Electricals,RC-42154,TH-61997
+2026-09-23,52923.0,INR,Hilltop Home Mart,Hilltop Home Mart,RC-42155,TH-62018
+2026-09-23,10561.0,INR,Pearl City Traders,Pearl City Traders,RC-42156,TH-62028
+2026-09-23,7965.0,INR,Royal Appliances,Royal Appliances,RC-42157,TH-62062
+2026-09-23,7740.8,INR,Sri Lakshmi Home Mart,Sri Lakshmi Home Mart,RC-42158,TH-62068
+2026-09-23,6690.6,INR,Temple Town Traders,Temple Town Traders,RC-42159,TH-62092
+2026-09-23,2124.0,INR,Sunrise Traders,Sunrise Traders,RC-42160,TH-62098
+2026-09-23,16850.4,INR,Palani Stores,Palani Stores,RC-42161,TH-62137
+2026-09-23,79473.0,INR,Temple Town Traders,Temple Town Traders,RC-42162,TH-62193
+2026-09-23,26762.4,INR,Sunrise Stores,Sunrise Stores,RC-42163,TH-62292
+2026-09-23,21063.0,INR,Orchid Household,Orchid Household,RC-42164,TH-62332
+2026-09-23,42385.6,INR,Garden City Stores,Garden City Stores,RC-42165,TH-62341
+2026-09-23,11257.2,INR,Garden City Stores,Garden City Stores,RC-42166,TH-62439
+2026-09-24,10584.6,INR,Lakeview Appliances,Lakeview Appliances,RC-42167,TH-61817
+2026-09-24,3681.6,INR,Harbour Electricals,Harbour Electricals,RC-42168,TH-61823
+2026-09-24,19729.6,INR,Sunrise Household,Sunrise Household,RC-42169,TH-61877
+2026-09-24,14797.2,INR,Temple Town Appliances,Temple Town Appliances,RC-42170,TH-62095
+2026-09-24,7740.8,INR,Hilltop Appliances,Hilltop Appliances,RC-42171,TH-62102
+2026-09-24,31789.2,INR,Coastal Traders,Coastal Traders,RC-42172,TH-62148
+2026-09-24,12272.0,INR,Hilltop Electricals,Hilltop Electricals,RC-42173,TH-62181
+2026-09-25,14042.0,INR,Temple Town Household,Temple Town Household,RC-42174,TH-61363
+2026-09-25,4625.6,INR,Nilgiri Home Mart,Nilgiri Home Mart,RC-42175,TH-61838
+2026-09-25,5310.0,INR,Sri Lakshmi Stores,Sri Lakshmi Stores,RC-42176,TH-61940
+2026-09-25,36993.0,INR,Blue Moon Appliances,Blue Moon Appliances,RC-42177,TH-61980
+2026-09-25,30031.0,INR,Sri Lakshmi Stores,Sri Lakshmi Stores,RC-42178,TH-61992
+2026-09-25,21192.8,INR,Temple Town Traders,Temple Town Traders,RC-42179,TH-62014
+2026-09-25,6136.0,INR,Bharani Home Mart,Bharani Home Mart,RC-42180,TH-62015
+2026-09-25,9817.6,INR,Anbu Electricals,Anbu Electricals,RC-42181,TH-62038
+2026-09-25,26762.4,INR,Greenfield Electricals,Greenfield Electricals,RC-42182,TH-62156
+2026-09-25,5251.0,INR,Lakeview Traders,Lakeview Traders,RC-42183,TH-62171
+2026-09-25,3964.8,INR,Coastal Electricals,Coastal Electricals,RC-42184,TH-62179
+2026-09-25,6372.0,INR,Star Electricals,Star Electricals,RC-42185,TH-62182
+2026-09-25,4248.0,INR,Greenfield Appliances,Greenfield Appliances,RC-42186,TH-62261
+2026-09-25,14726.4,INR,Garden City Home Mart,Garden City Home Mart,RC-42187,TH-62361
+2026-09-25,2902.8,INR,Metro Household,Metro Household,RC-42188,TH-62397
+2026-09-25,13381.2,INR,Pearl City Household,Pearl City Household,RC-42189,TH-62405
+2026-09-25,5286.4,INR,Nilgiri Household,Nilgiri Household,RC-42190,TH-62430
+2026-09-26,17841.6,INR,Harbour Stores,Harbour Stores,RC-42191,TH-61870
+2026-09-26,12272.0,INR,Greenfield Home Mart,Greenfield Home Mart,RC-42192,TH-61973
+2026-09-26,35282.0,INR,Lakeview Appliances,Lakeview Appliances,RC-42193,TH-62016
+2026-09-26,15009.6,INR,Temple Town Electricals,Temple Town Electricals,RC-42194,TH-62070
+2026-09-26,5251.0,INR,Orchid Appliances,Orchid Appliances,RC-42195,TH-62079
+2026-09-26,3186.0,INR,Palani Electricals,Palani Electricals,RC-42196,TH-62089
+2026-09-26,16921.2,INR,Sunrise Home Mart,Sunrise Home Mart,RC-42197,TH-62150
+2026-09-26,42338.4,INR,Royal Appliances,Royal Appliances,RC-42198,TH-62172
+2026-09-26,36816.0,INR,Temple Town Appliances,Temple Town Appliances,RC-42199,TH-62198
+2026-09-26,19824.0,INR,Vivid Stores,Vivid Stores,RC-42200,TH-62222
+2026-09-26,25346.4,INR,Vivid Stores,Vivid Stores,RC-42201,TH-62227
+2026-09-26,9204.0,INR,Pearl City Traders,Pearl City Traders,RC-42202,
+2026-09-26,22561.6,INR,Sri Lakshmi Household,Sri Lakshmi Household,RC-42203,TH-62339
+2026-09-26,21122.0,INR,Garden City Home Mart,Garden City Home Mart,RC-42204,TH-62353
+2026-09-28,18018.6,INR,Greenfield Household,Greenfield Household,RC-42205,TH-61850
+2026-09-28,48049.6,INR,Lakeview Household,Lakeview Household,RC-42206,TH-61908
+2026-09-28,22561.6,INR,Harbour Home Mart,Harbour Home Mart,RC-42207,TH-61988
+2026-09-28,4200.8,INR,Metro Stores,Metro Stores,RC-42208,TH-62020
+2026-09-28,15894.6,INR,Blue Moon Home Mart,Blue Moon Home Mart,RC-42209,TH-62037
+2026-09-28,31683.0,INR,Garden City Household,Garden City Household,RC-42210,TH-62044
+2026-09-28,8460.6,INR,Metro Traders,Metro Traders,RC-42211,TH-62053
+2026-09-28,42303.0,INR,Palani Appliances,Palani Appliances,RC-42212,TH-62057
+2026-09-28,4200.8,INR,Sri Lakshmi Home Mart,Sri Lakshmi Home Mart,RC-42213,TH-62071
+2026-09-28,4625.6,INR,Temple Town Electricals,Temple Town Electricals,RC-42214,TH-62073
+2026-09-28,7965.0,INR,Sri Lakshmi Home Mart,Sri Lakshmi Home Mart,RC-42215,TH-62078
+2026-09-28,12331.0,INR,Temple Town Traders,Temple Town Traders,RC-42216,TH-62081
+2026-09-28,9381.0,INR,Coastal Stores,Coastal Stores,RC-42217,TH-62084
+2026-09-28,29594.4,INR,Palani Stores,Palani Stores,RC-42218,TH-62107
+2026-09-28,35282.0,INR,Coastal Electricals,Coastal Electricals,RC-42219,TH-62134
+2026-09-28,2655.0,INR,Pearl City Stores,Pearl City Stores,RC-42220,TH-62146
+2026-09-28,18762.0,INR,Lakeview Stores,Lakeview Stores,RC-42221,TH-62219
+2026-09-28,12602.4,INR,Temple Town Traders,Temple Town Traders,RC-42222,TH-62223
+2026-09-28,3150.6,INR,Temple Town Traders,Temple Town Traders,RC-42223,TH-62229
+2026-09-28,11280.8,INR,Royal Stores,Royal Stores,RC-42224,TH-62238
+2026-09-28,7929.6,INR,Coastal Electricals,Coastal Electricals,RC-42225,TH-62257
+2026-09-28,7363.2,INR,Anbu Stores,Anbu Stores,RC-42226,TH-62284
+2026-09-28,10572.8,INR,Sri Lakshmi Appliances,Sri Lakshmi Appliances,RC-42227,TH-62300
+2026-09-28,31789.2,INR,Garden City Home Mart,Garden City Home Mart,RC-42228,TH-62376
+2026-09-28,33842.4,INR,Nilgiri Appliances,Nilgiri Appliances,RC-42229,TH-62392
+2026-09-28,12673.2,INR,Vivid Traders,Vivid Traders,RC-42230,TH-62406
+2026-09-28,24544.0,INR,Royal Electricals,Royal Electricals,RC-42231,TH-62424
+2026-09-29,13876.8,INR,Coastal Stores,Coastal Stores,RC-42232,TH-61161
+2026-09-29,15894.6,INR,Vivid Traders,Vivid Traders,RC-42233,TH-61247
+2026-09-29,8401.6,INR,Anbu Appliances,Anbu Appliances,RC-42234,TH-61790
+2026-09-29,11233.6,INR,Sunrise Household,Sunrise Household,RC-42235,TH-61853
+2026-09-29,7504.8,INR,Blue Moon Appliances,Blue Moon Appliances,RC-42236,TH-61865
+2026-09-29,6690.6,INR,Star Traders,Star Traders,RC-42237,TH-61903
+2026-09-29,8425.2,INR,Pearl City Traders,Pearl City Traders,RC-42238,TH-62115
+2026-09-29,33453.0,INR,Temple Town Electricals,Temple Town Electricals,RC-42239,TH-62154
+2026-09-29,28225.6,INR,Temple Town Traders,Temple Town Traders,RC-42240,TH-62199
+2026-09-29,11611.2,INR,Nilgiri Electricals,Nilgiri Electricals,RC-42241,TH-62412
+2026-09-29,36816.0,INR,Hilltop Household,Hilltop Household,RC-42242,TH-62514
+2026-09-30,36993.0,INR,Anbu Home Mart,Anbu Home Mart,RC-42243,TH-60675
+2026-09-30,31683.0,INR,Coastal Stores,Coastal Stores,RC-42244,TH-61737
+2026-09-30,9251.2,INR,Harbour Electricals,Harbour Electricals,RC-42245,TH-61910
+2026-09-30,3681.6,INR,Royal Home Mart,Royal Home Mart,RC-42246,TH-62065
+2026-09-30,36993.0,INR,Harbour Stores,Harbour Stores,RC-42247,TH-62076
+2026-09-30,22561.6,INR,Blue Moon Electricals,Blue Moon Electricals,RC-42248,TH-62100
+2026-09-30,48049.6,INR,Harbour Electricals,Harbour Electricals,RC-42249,TH-62103
+2026-09-30,46020.0,INR,Sunrise Traders,Sunrise Traders,RC-42250,TH-62213
+2026-09-30,8401.6,INR,Nilgiri Stores,Nilgiri Stores,RC-42251,TH-62394
+2026-09-30,46020.0,INR,Garden City Home Mart,Garden City Home Mart,RC-42252,TH-62395
+2026-09-30,9864.8,INR,Garden City Stores,Garden City Stores,RC-42253,TH-62422
+2026-09-30,3964.8,INR,Garden City Home Mart,Garden City Home Mart,RC-42254,TH-62447
