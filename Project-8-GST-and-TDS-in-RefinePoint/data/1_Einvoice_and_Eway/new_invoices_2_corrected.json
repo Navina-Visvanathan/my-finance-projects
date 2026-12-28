@@ -1,0 +1,498 @@
+[
+ {
+  "Version": "1.1",
+  "TranDtls": {
+   "TaxSch": "GST",
+   "SupTyp": "B2B",
+   "RegRev": "N",
+   "IgstOnIntra": "N"
+  },
+  "DocDtls": {
+   "Typ": "INV",
+   "No": "NK/26-27/1601",
+   "Dt": "08/10/2026"
+  },
+  "SellerDtls": {
+   "Gstin": "29ZZZCN2604K1ZP",
+   "LglNm": "Nandavana Kitchenware Pvt Ltd",
+   "Addr1": "Plot 14, Peenya Industrial Area",
+   "Loc": "Bengaluru",
+   "Pin": 560058,
+   "Stcd": "29"
+  },
+  "BuyerDtls": {
+   "Gstin": "29ZZYFL9914J1Z5",
+   "LglNm": "Lotus Retail & Co",
+   "Pos": "29",
+   "Addr1": "12 Market Road",
+   "Loc": "Mysuru",
+   "Pin": 570001,
+   "Stcd": "29"
+  },
+  "ItemList": [
+   {
+    "SlNo": "1",
+    "PrdDesc": "Mixer grinder",
+    "IsServc": "N",
+    "HsnCd": "85094010",
+    "Qty": 20,
+    "Unit": "NOS",
+    "UnitPrice": 2400,
+    "TotAmt": 48000.0,
+    "Discount": 0,
+    "AssAmt": 48000.0,
+    "GstRt": 18,
+    "IgstAmt": 0.0,
+    "CgstAmt": 4320.0,
+    "SgstAmt": 4320.0,
+    "CesAmt": 0,
+    "TotItemVal": 56640.0
+   }
+  ],
+  "ValDtls": {
+   "AssVal": 48000.0,
+   "CgstVal": 4320.0,
+   "SgstVal": 4320.0,
+   "IgstVal": 0.0,
+   "CesVal": 0,
+   "Discount": 0,
+   "OthChrg": 0,
+   "RndOffAmt": 0,
+   "TotInvVal": 56640.0
+  }
+ },
+ {
+  "Version": "1.1",
+  "TranDtls": {
+   "TaxSch": "GST",
+   "SupTyp": "B2B",
+   "RegRev": "N",
+   "IgstOnIntra": "N"
+  },
+  "DocDtls": {
+   "Typ": "INV",
+   "No": "NK/26-27/1602",
+   "Dt": "08/10/2026"
+  },
+  "SellerDtls": {
+   "Gstin": "29ZZZCN2604K1ZP",
+   "LglNm": "Nandavana Kitchenware Pvt Ltd",
+   "Addr1": "Plot 14, Peenya Industrial Area",
+   "Loc": "Bengaluru",
+   "Pin": 560058,
+   "Stcd": "29"
+  },
+  "BuyerDtls": {
+   "Gstin": "33ZZXFQ9913L1Z9",
+   "LglNm": "Quality Retail LLP",
+   "Pos": "33",
+   "Addr1": "12 Market Road",
+   "Loc": "Chennai",
+   "Pin": 600001,
+   "Stcd": "33"
+  },
+  "ItemList": [
+   {
+    "SlNo": "1",
+    "PrdDesc": "Stainless steel vessels",
+    "IsServc": "N",
+    "HsnCd": "73239390",
+    "Qty": 60,
+    "Unit": "NOS",
+    "UnitPrice": 850,
+    "TotAmt": 51000.0,
+    "Discount": 0,
+    "AssAmt": 51000.0,
+    "GstRt": 5,
+    "IgstAmt": 2550.0,
+    "CgstAmt": 0.0,
+    "SgstAmt": 0.0,
+    "CesAmt": 0,
+    "TotItemVal": 53550.0
+   }
+  ],
+  "ValDtls": {
+   "AssVal": 51000.0,
+   "CgstVal": 0.0,
+   "SgstVal": 0.0,
+   "IgstVal": 2550.0,
+   "CesVal": 0,
+   "Discount": 0,
+   "OthChrg": 0,
+   "RndOffAmt": 0,
+   "TotInvVal": 53550.0
+  }
+ },
+ {
+  "Version": "1.1",
+  "TranDtls": {
+   "TaxSch": "GST",
+   "SupTyp": "B2B",
+   "RegRev": "N",
+   "IgstOnIntra": "N"
+  },
+  "DocDtls": {
+   "Typ": "INV",
+   "No": "NK/26-27/1603",
+   "Dt": "08/10/2026"
+  },
+  "SellerDtls": {
+   "Gstin": "29ZZZCN2604K1ZP",
+   "LglNm": "Nandavana Kitchenware Pvt Ltd",
+   "Addr1": "Plot 14, Peenya Industrial Area",
+   "Loc": "Bengaluru",
+   "Pin": 560058,
+   "Stcd": "29"
+  },
+  "BuyerDtls": {
+   "Gstin": "29ZZLPO7192M1ZM",
+   "LglNm": "Orchid Appliances",
+   "Pos": "29",
+   "Addr1": "12 Market Road",
+   "Loc": "Mysuru",
+   "Pin": 570001,
+   "Stcd": "29"
+  },
+  "ItemList": [
+   {
+    "SlNo": "1",
+    "PrdDesc": "Induction cooktop",
+    "IsServc": "N",
+    "HsnCd": "85166000",
+    "Qty": 15,
+    "Unit": "NOS",
+    "UnitPrice": 2200,
+    "TotAmt": 33000.0,
+    "Discount": 0,
+    "AssAmt": 33000.0,
+    "GstRt": 18,
+    "IgstAmt": 0.0,
+    "CgstAmt": 2970.0,
+    "SgstAmt": 2970.0,
+    "CesAmt": 0,
+    "TotItemVal": 38940.0
+   }
+  ],
+  "ValDtls": {
+   "AssVal": 33000.0,
+   "CgstVal": 2970.0,
+   "SgstVal": 2970.0,
+   "IgstVal": 0.0,
+   "CesVal": 0,
+   "Discount": 0,
+   "OthChrg": 0,
+   "RndOffAmt": 0,
+   "TotInvVal": 38940.0
+  }
+ },
+ {
+  "Version": "1.1",
+  "TranDtls": {
+   "TaxSch": "GST",
+   "SupTyp": "B2B",
+   "RegRev": "N",
+   "IgstOnIntra": "N"
+  },
+  "DocDtls": {
+   "Typ": "INV",
+   "No": "NK/26-27/1604",
+   "Dt": "08/10/2026"
+  },
+  "SellerDtls": {
+   "Gstin": "29ZZZCN2604K1ZP",
+   "LglNm": "Nandavana Kitchenware Pvt Ltd",
+   "Addr1": "Plot 14, Peenya Industrial Area",
+   "Loc": "Bengaluru",
+   "Pin": 560058,
+   "Stcd": "29"
+  },
+  "BuyerDtls": {
+   "Gstin": "27ZZXCB1648K1ZX",
+   "LglNm": "Brindavan Kitchen World Pvt Ltd",
+   "Pos": "27",
+   "Addr1": "12 Market Road",
+   "Loc": "Mumbai",
+   "Pin": 400001,
+   "Stcd": "27"
+  },
+  "ItemList": [
+   {
+    "SlNo": "1",
+    "PrdDesc": "Electric kettle",
+    "IsServc": "N",
+    "HsnCd": "85167920",
+    "Qty": 40,
+    "Unit": "NOS",
+    "UnitPrice": 900,
+    "TotAmt": 36000.0,
+    "Discount": 0,
+    "AssAmt": 36000.0,
+    "GstRt": 18,
+    "IgstAmt": 6480.0,
+    "CgstAmt": 0.0,
+    "SgstAmt": 0.0,
+    "CesAmt": 0,
+    "TotItemVal": 42480.0
+   }
+  ],
+  "ValDtls": {
+   "AssVal": 36000.0,
+   "CgstVal": 0.0,
+   "SgstVal": 0.0,
+   "IgstVal": 6480.0,
+   "CesVal": 0,
+   "Discount": 0,
+   "OthChrg": 0,
+   "RndOffAmt": 0,
+   "TotInvVal": 42480.0
+  }
+ },
+ {
+  "Version": "1.1",
+  "TranDtls": {
+   "TaxSch": "GST",
+   "SupTyp": "B2B",
+   "RegRev": "N",
+   "IgstOnIntra": "N"
+  },
+  "DocDtls": {
+   "Typ": "INV",
+   "No": "NK/26-27/1605",
+   "Dt": "08/10/2026"
+  },
+  "SellerDtls": {
+   "Gstin": "29ZZZCN2604K1ZP",
+   "LglNm": "Nandavana Kitchenware Pvt Ltd",
+   "Addr1": "Plot 14, Peenya Industrial Area",
+   "Loc": "Bengaluru",
+   "Pin": 560058,
+   "Stcd": "29"
+  },
+  "BuyerDtls": {
+   "Gstin": "29ZZNPU3828C1Z8",
+   "LglNm": "Udaya Stores",
+   "Pos": "29",
+   "Addr1": "12 Market Road",
+   "Loc": "Mysuru",
+   "Pin": 570001,
+   "Stcd": "29"
+  },
+  "ItemList": [
+   {
+    "SlNo": "1",
+    "PrdDesc": "Aluminium cookware",
+    "IsServc": "N",
+    "HsnCd": "76151030",
+    "Qty": 50,
+    "Unit": "NOS",
+    "UnitPrice": 640,
+    "TotAmt": 32000.0,
+    "Discount": 0,
+    "AssAmt": 32000.0,
+    "GstRt": 5,
+    "IgstAmt": 0.0,
+    "CgstAmt": 800.0,
+    "SgstAmt": 800.0,
+    "CesAmt": 0,
+    "TotItemVal": 33600.0
+   }
+  ],
+  "ValDtls": {
+   "AssVal": 32000.0,
+   "CgstVal": 800.0,
+   "SgstVal": 800.0,
+   "IgstVal": 0.0,
+   "CesVal": 0,
+   "Discount": 0,
+   "OthChrg": 0,
+   "RndOffAmt": 0,
+   "TotInvVal": 33600.0
+  }
+ },
+ {
+  "Version": "1.1",
+  "TranDtls": {
+   "TaxSch": "GST",
+   "SupTyp": "B2B",
+   "RegRev": "N",
+   "IgstOnIntra": "N"
+  },
+  "DocDtls": {
+   "Typ": "INV",
+   "No": "NK/26-27/1606",
+   "Dt": "08/10/2026"
+  },
+  "SellerDtls": {
+   "Gstin": "29ZZZCN2604K1ZP",
+   "LglNm": "Nandavana Kitchenware Pvt Ltd",
+   "Addr1": "Plot 14, Peenya Industrial Area",
+   "Loc": "Bengaluru",
+   "Pin": 560058,
+   "Stcd": "29"
+  },
+  "BuyerDtls": {
+   "Gstin": "33ZZUFI8487N1Z5",
+   "LglNm": "Indus Retail & Co",
+   "Pos": "33",
+   "Addr1": "12 Market Road",
+   "Loc": "Chennai",
+   "Pin": 600001,
+   "Stcd": "33"
+  },
+  "ItemList": [
+   {
+    "SlNo": "1",
+    "PrdDesc": "Mixer grinder",
+    "IsServc": "N",
+    "HsnCd": "85094010",
+    "Qty": 12,
+    "Unit": "NOS",
+    "UnitPrice": 2400,
+    "TotAmt": 28800.0,
+    "Discount": 0,
+    "AssAmt": 28800.0,
+    "GstRt": 18,
+    "IgstAmt": 5184.0,
+    "CgstAmt": 0.0,
+    "SgstAmt": 0.0,
+    "CesAmt": 0,
+    "TotItemVal": 33984.0
+   }
+  ],
+  "ValDtls": {
+   "AssVal": 28800.0,
+   "CgstVal": 0.0,
+   "SgstVal": 0.0,
+   "IgstVal": 5184.0,
+   "CesVal": 0,
+   "Discount": 0,
+   "OthChrg": 0,
+   "RndOffAmt": 0,
+   "TotInvVal": 33984.0
+  }
+ },
+ {
+  "Version": "1.1",
+  "TranDtls": {
+   "TaxSch": "GST",
+   "SupTyp": "B2B",
+   "RegRev": "N",
+   "IgstOnIntra": "N"
+  },
+  "DocDtls": {
+   "Typ": "INV",
+   "No": "NK/26-27/1607",
+   "Dt": "08/10/2026"
+  },
+  "SellerDtls": {
+   "Gstin": "29ZZZCN2604K1ZP",
+   "LglNm": "Nandavana Kitchenware Pvt Ltd",
+   "Addr1": "Plot 14, Peenya Industrial Area",
+   "Loc": "Bengaluru",
+   "Pin": 560058,
+   "Stcd": "29"
+  },
+  "BuyerDtls": {
+   "Gstin": "27ZZYCR4482L1Z8",
+   "LglNm": "Rangoli Retail Pvt Ltd",
+   "Pos": "27",
+   "Addr1": "12 Market Road",
+   "Loc": "Mumbai",
+   "Pin": 400001,
+   "Stcd": "27"
+  },
+  "ItemList": [
+   {
+    "SlNo": "1",
+    "PrdDesc": "Stainless steel vessels",
+    "IsServc": "N",
+    "HsnCd": "73239390",
+    "Qty": 80,
+    "Unit": "NOS",
+    "UnitPrice": 450,
+    "TotAmt": 36000.0,
+    "Discount": 0,
+    "AssAmt": 36000.0,
+    "GstRt": 5,
+    "IgstAmt": 1800.0,
+    "CgstAmt": 0.0,
+    "SgstAmt": 0.0,
+    "CesAmt": 0,
+    "TotItemVal": 37800.0
+   }
+  ],
+  "ValDtls": {
+   "AssVal": 36000.0,
+   "CgstVal": 0.0,
+   "SgstVal": 0.0,
+   "IgstVal": 1800.0,
+   "CesVal": 0,
+   "Discount": 0,
+   "OthChrg": 0,
+   "RndOffAmt": 0,
+   "TotInvVal": 37800.0
+  }
+ },
+ {
+  "Version": "1.1",
+  "TranDtls": {
+   "TaxSch": "GST",
+   "SupTyp": "B2B",
+   "RegRev": "N",
+   "IgstOnIntra": "N"
+  },
+  "DocDtls": {
+   "Typ": "INV",
+   "No": "NK/26-27/1608",
+   "Dt": "08/10/2026"
+  },
+  "SellerDtls": {
+   "Gstin": "29ZZZCN2604K1ZP",
+   "LglNm": "Nandavana Kitchenware Pvt Ltd",
+   "Addr1": "Plot 14, Peenya Industrial Area",
+   "Loc": "Bengaluru",
+   "Pin": 560058,
+   "Stcd": "29"
+  },
+  "BuyerDtls": {
+   "Gstin": "29ZZMPJ9441W1ZA",
+   "LglNm": "Jyothi Home Needs",
+   "Pos": "29",
+   "Addr1": "12 Market Road",
+   "Loc": "Mysuru",
+   "Pin": 570001,
+   "Stcd": "29"
+  },
+  "ItemList": [
+   {
+    "SlNo": "1",
+    "PrdDesc": "Electric kettle",
+    "IsServc": "N",
+    "HsnCd": "85167920",
+    "Qty": 25,
+    "Unit": "NOS",
+    "UnitPrice": 900,
+    "TotAmt": 22500.0,
+    "Discount": 0,
+    "AssAmt": 22500.0,
+    "GstRt": 18,
+    "IgstAmt": 0.0,
+    "CgstAmt": 2025.0,
+    "SgstAmt": 2025.0,
+    "CesAmt": 0,
+    "TotItemVal": 26550.0
+   }
+  ],
+  "ValDtls": {
+   "AssVal": 22500.0,
+   "CgstVal": 2025.0,
+   "SgstVal": 2025.0,
+   "IgstVal": 0.0,
+   "CesVal": 0,
+   "Discount": 0,
+   "OthChrg": 0,
+   "RndOffAmt": 0,
+   "TotInvVal": 26550.0
+  }
+ }
+]

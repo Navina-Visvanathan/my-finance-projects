@@ -1,6 +1,6 @@
 # My Finance Projects
 
-**Seven finance projects, from raw data to a clear answer.** Click a project to see the question, my screenshots step by step, the result and the files.
+**Eight finance projects, from raw data to a clear answer.** Click a project to see the question, my screenshots step by step, the result and the files.
 
 All data is simulated and all companies are invented.
 
@@ -13,6 +13,7 @@ All data is simulated and all companies are invented.
 | 5 | [**Three-Currency Nostro Reconciliation**](Project-5-Three-Currency-Nostro-Reconciliation) | Do our dollar, euro and pound accounts agree with the bank? | Pounds agreed to the penny and still **hid six open items**. | Google Sheets |
 | 6 | [**One Company: P2P, O2C and R2R**](Project-6-One-Company-P2P-O2C-R2R) | Is the draft profit real? | It was **₹2.59 lakh too high**. | PostgreSQL, Google Sheets |
 | 7 | [**Full Finance Cycle in RefinePoint**](Project-7-Full-Finance-Cycle-in-RefinePoint) | Can I run buying, selling, expenses and month end in one finance tool? | Yes, and it reached the **same profit** as Project 6. | RefinePoint |
+| 8 | [**GST and TDS in RefinePoint**](Project-8-GST-and-TDS-in-RefinePoint) | Is the GST and TDS correct before we file? | GST to pay in cash is **₹6,58,824**. Two credit decisions I changed moved it by ₹41,400. | RefinePoint |
 
 ## A quick look
 
@@ -21,6 +22,8 @@ All data is simulated and all companies are invented.
 | [![Power BI budget report](Project-1-Budget-Variance-Bridge/images/00_power_bi_report.png)](Project-1-Budget-Variance-Bridge) | [![Power BI collections report](Project-3-Cash-Matching-and-Collections/images/00_power_bi_report.png)](Project-3-Cash-Matching-and-Collections) |
 | **Project 4: proof to zero** | **Project 7: balances prepared with 0.00 unexplained** |
 | [![Proof to zero in Google Sheets](Project-4-USD-Nostro-Reconciliation/images/06_proof_to_zero.png)](Project-4-USD-Nostro-Reconciliation) | [![Prepared balances in RefinePoint](Project-7-Full-Finance-Cycle-in-RefinePoint/images/23c_ten_accounts_prepared.png)](Project-7-Full-Finance-Cycle-in-RefinePoint) |
+| **Project 8: a GST month ready to file** | **Project 8: tax our customers cut, checked against Form 26AS** |
+| [![GST month ready to file in RefinePoint](Project-8-GST-and-TDS-in-RefinePoint/images/16_ready_to_file.png)](Project-8-GST-and-TDS-in-RefinePoint) | [![Form 26AS against Form 16A in RefinePoint](Project-8-GST-and-TDS-in-RefinePoint/images/23_26as_vs_16a.png)](Project-8-GST-and-TDS-in-RefinePoint) |
 
 ## What these projects cover
 
@@ -32,6 +35,7 @@ All data is simulated and all companies are invented.
 | Accounts payable, three-way match, GST and TDS checks | 6, 7 |
 | Bank and nostro reconciliation | 4, 5 |
 | Month-end close, accruals and journals | 6, 7 |
+| GST returns, e-invoices, e-way bills and TDS compliance | 8 |
 
 ## What is in each folder
 

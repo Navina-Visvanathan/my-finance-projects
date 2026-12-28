@@ -1,0 +1,6589 @@
+{
+ "gstin": "29ZZZCN2604K1ZP",
+ "fp": "092026",
+ "version": "GST3.2.1",
+ "hash": "hash",
+ "b2b": [
+  {
+   "ctin": "24ZZJFU4941R1ZC",
+   "inv": [
+    {
+     "inum": "NK/26-27/1201",
+     "idt": "01-09-2026",
+     "val": 11328.0,
+     "irn": "a217015bb17271f1ccf03edb223c418d4c67d32101be97afdbc3b896f368723e",
+     "irngendate": "01-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "24",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 9600.0,
+        "iamt": 1728.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1495",
+     "idt": "30-09-2026",
+     "val": 14750.0,
+     "irn": "0885893a461b9dc9d06bf330edf53d39c1455ade5310101af13b1efab26b7322",
+     "irngendate": "30-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "24",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 12500.0,
+        "iamt": 2250.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "24ZZTPT3179E1Z5",
+   "inv": [
+    {
+     "inum": "NK/26-27/1202",
+     "idt": "01-09-2026",
+     "val": 41418.0,
+     "irn": "111b841f741c717253fb90ca7803ebd4802a964b7ad8888e4826326ac43b3938",
+     "irngendate": "01-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "24",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 35100.0,
+        "iamt": 6318.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1203",
+     "idt": "01-09-2026",
+     "val": 59590.0,
+     "irn": "00f7147a079b9c338819e7ad76cc894e8ba161d35f6c1ec220fb3c351613da82",
+     "irngendate": "01-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "24",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 50500.0,
+        "iamt": 9090.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1246",
+     "idt": "05-09-2026",
+     "val": 18880.0,
+     "irn": "76f60495226b92dcfd4daefb618c937870933d24a5450a7a03ed3225910a8f73",
+     "irngendate": "05-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "24",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 16000.0,
+        "iamt": 2880.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1393",
+     "idt": "20-09-2026",
+     "val": 75810.0,
+     "irn": "ac56591f5796cdd77a33aad88da9a7ece27d6e22ea7988b8e57d12820ad4efaa",
+     "irngendate": "20-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "24",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 72200.0,
+        "iamt": 3610.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "32ZZUPS3610G1ZK",
+   "inv": [
+    {
+     "inum": "NK/26-27/1205",
+     "idt": "01-09-2026",
+     "val": 16992.0,
+     "irn": "775de879d36595729dbc1d88e4259c1ec689d482508bed580fde685af03b0de0",
+     "irngendate": "01-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "32",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 14400.0,
+        "iamt": 2592.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1222",
+     "idt": "03-09-2026",
+     "val": 29264.0,
+     "irn": "1e5aff228d8c8fc80336ba4840fd303088f0c54b24c4d69a62283da96327e164",
+     "irngendate": "03-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "32",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 24800.0,
+        "iamt": 4464.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1242",
+     "idt": "05-09-2026",
+     "val": 124136.0,
+     "irn": "451c6ca37fa7494e6ea56f5af1243e632e80271e2a8da8283152899832df9f1e",
+     "irngendate": "05-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "32",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 105200.0,
+        "iamt": 18936.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1257",
+     "idt": "06-09-2026",
+     "val": 6490.0,
+     "irn": "aa0fa564edcb6e073a74008ebbe3f01c0aa6f21913a806689512b36ffc5b0275",
+     "irngendate": "06-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "32",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 5500.0,
+        "iamt": 990.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1308",
+     "idt": "11-09-2026",
+     "val": 40530.0,
+     "irn": "8054209e79bbea65049b7f15ee6c254dd953d7871921f526c3f3d59e0a2d931b",
+     "irngendate": "11-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "32",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 38600.0,
+        "iamt": 1930.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "27ZZQCQ8172H1ZN",
+   "inv": [
+    {
+     "inum": "NK/26-27/1206",
+     "idt": "01-09-2026",
+     "val": 86205.0,
+     "irn": "a774168fe772e50f8b33f64ad04eff3fee44bc2a281350338a5abed9427274f9",
+     "irngendate": "01-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "27",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 82100.0,
+        "iamt": 4105.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1420",
+     "idt": "22-09-2026",
+     "val": 101430.0,
+     "irn": "e9338a98c083fe768ca92cbf277d88bf25de005c8459baee6f3021895612a0b1",
+     "irngendate": "22-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "27",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 96600.0,
+        "iamt": 4830.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1457",
+     "idt": "26-09-2026",
+     "val": 24465.0,
+     "irn": "8a7746fba9355eb95d190b16c4fb97b1232ba775c6375f94248ac9635234fdf4",
+     "irngendate": "26-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "27",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 23300.0,
+        "iamt": 1165.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "29ZZKCS5305S1ZF",
+   "inv": [
+    {
+     "inum": "NK/26-27/1207",
+     "idt": "01-09-2026",
+     "val": 10974.0,
+     "irn": "37ad92beef26d0e6ea200702931bcd72a67e25ddfa1394f7ce8fa0cfc717b15b",
+     "irngendate": "01-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 9300.0,
+        "iamt": 0.0,
+        "camt": 837.0,
+        "samt": 837.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1260",
+     "idt": "06-09-2026",
+     "val": 42735.0,
+     "irn": "f3502a020ea81382161dcf030a190ddf0411b7618ef85f6e63d784c2a7d034f9",
+     "irngendate": "06-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 40700.0,
+        "iamt": 0.0,
+        "camt": 1017.5,
+        "samt": 1017.5,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1261",
+     "idt": "07-09-2026",
+     "val": 29085.0,
+     "irn": "f3fc93659f9f5f8e83e4a513baca6c1252e0c29f149477bacf7c11598743bd74",
+     "irngendate": "07-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 27700.0,
+        "iamt": 0.0,
+        "camt": 692.5,
+        "samt": 692.5,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1265",
+     "idt": "07-09-2026",
+     "val": 66670.0,
+     "irn": "00b3d034d2e8f49164940f0cbc8f2c78c83c534bac225af672707615a658d622",
+     "irngendate": "07-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 56500.0,
+        "iamt": 0.0,
+        "camt": 5085.0,
+        "samt": 5085.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "29ZZLCC6347F1Z9",
+   "inv": [
+    {
+     "inum": "NK/26-27/1208",
+     "idt": "01-09-2026",
+     "val": 21840.0,
+     "irn": "f525c13758cf4a6cd305cd7b979d9ff3c3382a4014ac03a43db9ec1a108738c9",
+     "irngendate": "01-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 20800.0,
+        "iamt": 0.0,
+        "camt": 520.0,
+        "samt": 520.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1340",
+     "idt": "14-09-2026",
+     "val": 22420.0,
+     "irn": "e46ba98b5240b3a2b8018b8ef370d38a3953dac1625f0b5923d552e3c2987888",
+     "irngendate": "14-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 19000.0,
+        "iamt": 0.0,
+        "camt": 1710.0,
+        "samt": 1710.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1385",
+     "idt": "19-09-2026",
+     "val": 12862.0,
+     "irn": "63181626d8c48a7384a85b0af7e88406c1b584100cf47c388c54434975138d5d",
+     "irngendate": "19-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 10900.0,
+        "iamt": 0.0,
+        "camt": 981.0,
+        "samt": 981.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1395",
+     "idt": "20-09-2026",
+     "val": 34650.0,
+     "irn": "aeeb1a0dd797d6515447efbb55dda319a59807c9c8a07fbb117f1e9d6c711791",
+     "irngendate": "20-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 33000.0,
+        "iamt": 0.0,
+        "camt": 825.0,
+        "samt": 825.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1413",
+     "idt": "22-09-2026",
+     "val": 28674.0,
+     "irn": "badf1e8ad790c6d5a553dab0710f3c508498b2bcbcc64093de2fcbd5e769e25a",
+     "irngendate": "22-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 24300.0,
+        "iamt": 0.0,
+        "camt": 2187.0,
+        "samt": 2187.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1480",
+     "idt": "28-09-2026",
+     "val": 16170.0,
+     "irn": "68053b93029465aa8577790d342941ee4f38abba9a1f4dfed5a9211b77252796",
+     "irngendate": "28-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 15400.0,
+        "iamt": 0.0,
+        "camt": 385.0,
+        "samt": 385.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "29ZZZPE8258Y1ZT",
+   "inv": [
+    {
+     "inum": "NK/26-27/1210",
+     "idt": "01-09-2026",
+     "val": 26432.0,
+     "irn": "1856cb3ba4a6edbc6e38c0e014204c95751ff60b121eba2dc88fdbc54c36a33f",
+     "irngendate": "01-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 22400.0,
+        "iamt": 0.0,
+        "camt": 2016.0,
+        "samt": 2016.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1442",
+     "idt": "25-09-2026",
+     "val": 118590.0,
+     "irn": "8d30117839b0cf3418c8eb74ed73d2d912df426bffb92210c9f15425cd79577f",
+     "irngendate": "25-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 100500.0,
+        "iamt": 0.0,
+        "camt": 9045.0,
+        "samt": 9045.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1493",
+     "idt": "30-09-2026",
+     "val": 57645.0,
+     "irn": "ea3702985e3f996201d3f8a43c0c42330cdb794589fa7f844fd84997b886d276",
+     "irngendate": "30-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 54900.0,
+        "iamt": 0.0,
+        "camt": 1372.5,
+        "samt": 1372.5,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1498",
+     "idt": "30-09-2026",
+     "val": 32332.0,
+     "irn": "c0af0e1671ce5cba96042b7751c52ab6a6da1e4f78f007ed4f278ed8b2519bc8",
+     "irngendate": "30-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 27400.0,
+        "iamt": 0.0,
+        "camt": 2466.0,
+        "samt": 2466.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "32ZZDCY5914C1ZJ",
+   "inv": [
+    {
+     "inum": "NK/26-27/1211",
+     "idt": "02-09-2026",
+     "val": 7770.0,
+     "irn": "c5b162eb9cc2399706688ab9bfd31e82e8d60260b38c43a891382acc5fca6911",
+     "irngendate": "02-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "32",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 7400.0,
+        "iamt": 370.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1292",
+     "idt": "10-09-2026",
+     "val": 31506.0,
+     "irn": "02399f42ff68a516cecfcfcfd6fa794891d73e37d9fee49e6281fb6856c463c2",
+     "irngendate": "10-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "32",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 26700.0,
+        "iamt": 4806.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1342",
+     "idt": "15-09-2026",
+     "val": 71154.0,
+     "irn": "bed5b3bb94782604f7333f994cbfc961a2f9ab58d46971eb40d4e6363217182a",
+     "irngendate": "15-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "32",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 60300.0,
+        "iamt": 10854.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1430",
+     "idt": "23-09-2026",
+     "val": 30555.0,
+     "irn": "0d3d6e7e53d248d96582ac8b8cef6813feef9d75bef3cc598749034474c548e9",
+     "irngendate": "23-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "32",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 29100.0,
+        "iamt": 1455.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1488",
+     "idt": "29-09-2026",
+     "val": 26904.0,
+     "irn": "01434dee1297162cbe51bf02c51f4627b1d24c19d34b8d6c784c3df462e67ddf",
+     "irngendate": "29-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "32",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 22800.0,
+        "iamt": 4104.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1500",
+     "idt": "30-09-2026",
+     "val": 38430.0,
+     "irn": "3a3a7aaced5c5b30e08f43d130ff4277c8485ad8202d14990c5ff648c5052db4",
+     "irngendate": "30-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "32",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 36600.0,
+        "iamt": 1830.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "07ZZBPN8262W1ZM",
+   "inv": [
+    {
+     "inum": "NK/26-27/1212",
+     "idt": "02-09-2026",
+     "val": 21000.0,
+     "irn": "8aa5bc35f6425619606774dd09ff1d15968709827662aa48258fa122148535f8",
+     "irngendate": "02-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "07",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 20000.0,
+        "iamt": 1000.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1223",
+     "idt": "03-09-2026",
+     "val": 32025.0,
+     "irn": "33901c47243e71179d5c9789f277fecf5ac481cdcfe30afa9dcfa778eccc684d",
+     "irngendate": "03-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "07",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 30500.0,
+        "iamt": 1525.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1252",
+     "idt": "06-09-2026",
+     "val": 9322.0,
+     "irn": "5f7d089eb7807eadc7867db40f3a040ebd83e00e481e599a03926ae64d0b0498",
+     "irngendate": "06-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "07",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 7900.0,
+        "iamt": 1422.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1280",
+     "idt": "08-09-2026",
+     "val": 11865.0,
+     "irn": "090b612a33b031275c0cfd1635a8002e2d5b59e512032884bd0ea4bc26b0ff04",
+     "irngendate": "08-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "07",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 11300.0,
+        "iamt": 565.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1357",
+     "idt": "16-09-2026",
+     "val": 113634.0,
+     "irn": "c882951991acec8b5bd95bd2a33bdada7829983b357c7e2fcc004993513e20f4",
+     "irngendate": "16-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "07",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 96300.0,
+        "iamt": 17334.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1403",
+     "idt": "21-09-2026",
+     "val": 101480.0,
+     "irn": "746e585d5aae160e87f7a0ed033644e5bbc07974505bcd95cceacb3acaa1927e",
+     "irngendate": "21-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "07",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 86000.0,
+        "iamt": 15480.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "29ZZLPO7192M1ZM",
+   "inv": [
+    {
+     "inum": "NK/26-27/1213",
+     "idt": "02-09-2026",
+     "val": 109150.0,
+     "irn": "0d7479e1029f2ef378543645eeabf0a4dd6126d91fff63a3511fa385c5f8c2bf",
+     "irngendate": "02-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 92500.0,
+        "iamt": 0.0,
+        "camt": 8325.0,
+        "samt": 8325.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1266",
+     "idt": "07-09-2026",
+     "val": 39058.0,
+     "irn": "ba0ee9873934118a0cfda9790003d5686b50aef34d4eb0b6102981a19d0a6193",
+     "irngendate": "07-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 33100.0,
+        "iamt": 0.0,
+        "camt": 2979.0,
+        "samt": 2979.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1335",
+     "idt": "14-09-2026",
+     "val": 35595.0,
+     "irn": "71c8a491baae92b775e8a6f2a716c4454b8570a2aa0c45d3164de7f95ec38f12",
+     "irngendate": "14-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 33900.0,
+        "iamt": 0.0,
+        "camt": 847.5,
+        "samt": 847.5,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1336",
+     "idt": "14-09-2026",
+     "val": 9450.0,
+     "irn": "e7e3b925a56041f79d9c4a51231e9ef8c94503a856ab2d7485fd24a0f9dd40c7",
+     "irngendate": "14-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 9000.0,
+        "iamt": 0.0,
+        "camt": 225.0,
+        "samt": 225.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1373",
+     "idt": "18-09-2026",
+     "val": 7198.0,
+     "irn": "e518c14bda181d9f5c61800b71776115962a7e049b4d13c7a087bc17b94b8d33",
+     "irngendate": "18-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 6100.0,
+        "iamt": 0.0,
+        "camt": 549.0,
+        "samt": 549.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1455",
+     "idt": "26-09-2026",
+     "val": 127912.0,
+     "irn": "5c8ef628a56b7b3951cc15c7171fe52334a9a4e3ad87f1709dcf8693df181d50",
+     "irngendate": "26-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 108400.0,
+        "iamt": 0.0,
+        "camt": 9756.0,
+        "samt": 9756.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1485",
+     "idt": "29-09-2026",
+     "val": 42105.0,
+     "irn": "1f92ed9c40590de256a01122d6c60fbea66b71ff5c302e98b8d3de357a845ade",
+     "irngendate": "29-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 40100.0,
+        "iamt": 0.0,
+        "camt": 1002.5,
+        "samt": 1002.5,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1496",
+     "idt": "30-09-2026",
+     "val": 37760.0,
+     "irn": "dc5a05d7c6d48d5ac48da14552578d921417697823c28b6aa5bc1b77fda5e300",
+     "irngendate": "30-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 32000.0,
+        "iamt": 0.0,
+        "camt": 2880.0,
+        "samt": 2880.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "29ZZNPT8148W1ZX",
+   "inv": [
+    {
+     "inum": "NK/26-27/1215",
+     "idt": "02-09-2026",
+     "val": 55440.0,
+     "irn": "44bb9f3ea8a7310136ac5edbde90969095308cf3cc0c0b3b4d7cc6ec7314b6f7",
+     "irngendate": "02-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 52800.0,
+        "iamt": 0.0,
+        "camt": 1320.0,
+        "samt": 1320.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1272",
+     "idt": "08-09-2026",
+     "val": 29146.0,
+     "irn": "7026f6e70ff436ac9770a12bc2eda6ecba2bf129f3562320216be974463ae7ed",
+     "irngendate": "08-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 24700.0,
+        "iamt": 0.0,
+        "camt": 2223.0,
+        "samt": 2223.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1370",
+     "idt": "17-09-2026",
+     "val": 39165.0,
+     "irn": "d4b6c210aadb7048b23972d90f2882a540a206b97c44ac27be6a513f94a519f9",
+     "irngendate": "17-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 37300.0,
+        "iamt": 0.0,
+        "camt": 932.5,
+        "samt": 932.5,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1381",
+     "idt": "19-09-2026",
+     "val": 8496.0,
+     "irn": "dd57b763323e3dbc3987c76f753edbd16208af7965adeff332419195e72874b9",
+     "irngendate": "19-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 7200.0,
+        "iamt": 0.0,
+        "camt": 648.0,
+        "samt": 648.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "29ZZYFL9914J1Z5",
+   "inv": [
+    {
+     "inum": "NK/26-27/1216",
+     "idt": "02-09-2026",
+     "val": 5546.0,
+     "irn": "6ea6ac7e7919ace05295905cb1339b509b667a85a0218eab2aaf8779e14cf2e6",
+     "irngendate": "02-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 4700.0,
+        "iamt": 0.0,
+        "camt": 423.0,
+        "samt": 423.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1421",
+     "idt": "23-09-2026",
+     "val": 35636.0,
+     "irn": "58e7496e3e62926d4ce6c5dfc6f89aa62f78b1fd1c50b8773016be90c09222b2",
+     "irngendate": "23-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 30200.0,
+        "iamt": 0.0,
+        "camt": 2718.0,
+        "samt": 2718.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1483",
+     "idt": "29-09-2026",
+     "val": 79414.0,
+     "irn": "0e6b582f9bc226747008f5d52d40bb70b8c196b26d050076c9b657ee576e8537",
+     "irngendate": "29-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 67300.0,
+        "iamt": 0.0,
+        "camt": 6057.0,
+        "samt": 6057.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "29ZZNPU3828C1Z8",
+   "inv": [
+    {
+     "inum": "NK/26-27/1217",
+     "idt": "02-09-2026",
+     "val": 42420.0,
+     "irn": "5714c6ca768db0ac575a50c57d750706bfaffe9d87e728145b74e09ff04faff4",
+     "irngendate": "02-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 40400.0,
+        "iamt": 0.0,
+        "camt": 1010.0,
+        "samt": 1010.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1290",
+     "idt": "09-09-2026",
+     "val": 21945.0,
+     "irn": "053597a656468ef65a3b25a4207038c9598a7b20845a8dbd5520090f59979a27",
+     "irngendate": "09-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 20900.0,
+        "iamt": 0.0,
+        "camt": 522.5,
+        "samt": 522.5,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1323",
+     "idt": "13-09-2026",
+     "val": 92748.0,
+     "irn": "c6307f3bd8a1e2a1a62c40502dac682af5b5685131205922ad426b8ce4ccb19b",
+     "irngendate": "13-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 78600.0,
+        "iamt": 0.0,
+        "camt": 7074.0,
+        "samt": 7074.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1360",
+     "idt": "16-09-2026",
+     "val": 37406.0,
+     "irn": "da90a62cc2ba142579998c10d63907b6d265b661db98113cf98606031e712c8a",
+     "irngendate": "16-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 31700.0,
+        "iamt": 0.0,
+        "camt": 2853.0,
+        "samt": 2853.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1380",
+     "idt": "18-09-2026",
+     "val": 103950.0,
+     "irn": "95cbd663973bdb88369c4f599ceabf42f86dfa2870d9380d2faa7ecfaa8a6338",
+     "irngendate": "18-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 99000.0,
+        "iamt": 0.0,
+        "camt": 2475.0,
+        "samt": 2475.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1390",
+     "idt": "19-09-2026",
+     "val": 38325.0,
+     "irn": "ffea70303ff0fa117053fed198ece0c2af1141358567d5ba96ea1ab39c72b832",
+     "irngendate": "19-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 36500.0,
+        "iamt": 0.0,
+        "camt": 912.5,
+        "samt": 912.5,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1408",
+     "idt": "21-09-2026",
+     "val": 28674.0,
+     "irn": "150db1f9757d35a3e0590636a26af03604952e2d88c2d054cbf6fa5a77620555",
+     "irngendate": "21-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 24300.0,
+        "iamt": 0.0,
+        "camt": 2187.0,
+        "samt": 2187.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1446",
+     "idt": "25-09-2026",
+     "val": 32332.0,
+     "irn": "6144cf5fedea5613247f67de0daa81fe2e78715dbe3011c1413e8e56fb85dbfb",
+     "irngendate": "25-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 27400.0,
+        "iamt": 0.0,
+        "camt": 2466.0,
+        "samt": 2466.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "29ZZHCW1994P1Z5",
+   "inv": [
+    {
+     "inum": "NK/26-27/1218",
+     "idt": "02-09-2026",
+     "val": 62790.0,
+     "irn": "9c769241aad53336edf2b601133c1c01d59f88d1c9df89352daf8fefe860c78b",
+     "irngendate": "02-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "SEWP",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 59800.0,
+        "iamt": 2990.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1278",
+     "idt": "08-09-2026",
+     "val": 120832.0,
+     "irn": "c8b7d115ace40c0513d7e20fdb10fe575cd8937d7b079926fb4bbdb79ffbe19e",
+     "irngendate": "08-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "SEWP",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 102400.0,
+        "iamt": 18432.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1338",
+     "idt": "14-09-2026",
+     "val": 89355.0,
+     "irn": "8ab71bce7edd417ff80dee8c6ede34eee7d907bda5209538491110537197b752",
+     "irngendate": "14-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "SEWP",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 85100.0,
+        "iamt": 4255.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1398",
+     "idt": "20-09-2026",
+     "val": 94282.0,
+     "irn": "5d512a5ec5b13794ea8705acbdf8de8f95641d6eb380a3aba32ae95194c7fdb6",
+     "irngendate": "20-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "SEWP",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 79900.0,
+        "iamt": 14382.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1458",
+     "idt": "26-09-2026",
+     "val": 112218.0,
+     "irn": "e59537803e1c3c174f64a83c4774204c0f1d9f3dc68d70899beab06b3b4f73e4",
+     "irngendate": "26-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "SEWP",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 95100.0,
+        "iamt": 17118.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "32ZZXFY7648N1ZV",
+   "inv": [
+    {
+     "inum": "NK/26-27/1220",
+     "idt": "02-09-2026",
+     "val": 8496.0,
+     "irn": "07c328e44f2d66f03f8f2cd7497b6ecc3d9de90163ca9459a67ca3d9273c2eb1",
+     "irngendate": "02-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "32",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 7200.0,
+        "iamt": 1296.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1235",
+     "idt": "04-09-2026",
+     "val": 13688.0,
+     "irn": "e4a71d80b5f36a520c8ecdcd974df17979ffd44d07203980096f1733e3999bb3",
+     "irngendate": "04-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "32",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 11600.0,
+        "iamt": 2088.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1288",
+     "idt": "09-09-2026",
+     "val": 6844.0,
+     "irn": "a08c80f1b83f816b1e968925637010bc3436795b1b044c43cb20401095d8ed43",
+     "irngendate": "09-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "32",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 5800.0,
+        "iamt": 1044.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1327",
+     "idt": "13-09-2026",
+     "val": 31506.0,
+     "irn": "e4dc0718e7612f5fedaf39fa7a5228a02804ee8bdfec15c403d40577d5f01887",
+     "irngendate": "13-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "32",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 26700.0,
+        "iamt": 4806.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1375",
+     "idt": "18-09-2026",
+     "val": 39058.0,
+     "irn": "ed8e5fb496f6a7681ba1346870cdcb309e8a788b8bf05f761759029ce0193a38",
+     "irngendate": "18-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "32",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 33100.0,
+        "iamt": 5958.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1411",
+     "idt": "22-09-2026",
+     "val": 9030.0,
+     "irn": "c20eef9f935f63d4feec9aff95ad0d1b988c60332dfe18ba3adee8ca87d18ab3",
+     "irngendate": "22-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "32",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 8600.0,
+        "iamt": 430.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1490",
+     "idt": "29-09-2026",
+     "val": 12390.0,
+     "irn": "e42b8ec976dc652796ea03e94c430cdf93fc7686c0ed69e9a98e62601550ec73",
+     "irngendate": "29-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "32",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 11800.0,
+        "iamt": 590.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "36ZZFPH3039Q1ZA",
+   "inv": [
+    {
+     "inum": "NK/26-27/1221",
+     "idt": "03-09-2026",
+     "val": 42945.0,
+     "irn": "dbcc754b4fc7d1e4958b97045885b93eaa12d29de6fd8affb9ae77cd058aec00",
+     "irngendate": "03-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "36",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 40900.0,
+        "iamt": 2045.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1300",
+     "idt": "10-09-2026",
+     "val": 31500.0,
+     "irn": "0a75e74f5682807e845cdd4d944ece059ef3dc35df3e958910181090517c676d",
+     "irngendate": "10-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "36",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 30000.0,
+        "iamt": 1500.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1325",
+     "idt": "13-09-2026",
+     "val": 27022.0,
+     "irn": "7993e384aa6cf4479fa406c394efa0a871b7ee19857a964c03476c005b32a900",
+     "irngendate": "13-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "36",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 22900.0,
+        "iamt": 4122.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1333",
+     "idt": "14-09-2026",
+     "val": 9240.0,
+     "irn": "ad8c34093c4345ae4e3ed8fabdc157133def88bc0d62a4cd019d2e96e3230e1e",
+     "irngendate": "14-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "36",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 8800.0,
+        "iamt": 440.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1450",
+     "idt": "25-09-2026",
+     "val": 20475.0,
+     "irn": "106f3bf2577219ac63ddd7db86f4f0fea9de72affa8a52a5161341eb8251b20c",
+     "irngendate": "25-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "36",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 19500.0,
+        "iamt": 975.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1465",
+     "idt": "27-09-2026",
+     "val": 24570.0,
+     "irn": "b66aa68cc8283054cd2987523f4f3cb927c9fd1fde016f041c07c73bb3a516bf",
+     "irngendate": "27-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "36",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 23400.0,
+        "iamt": 1170.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1475",
+     "idt": "28-09-2026",
+     "val": 5192.0,
+     "irn": "8b00dbc062bbf883230fb2ef971eb586107f971e3c3312a393d8dcd61ee00a97",
+     "irngendate": "28-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "36",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 4400.0,
+        "iamt": 792.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "27ZZKCT1303G1ZH",
+   "inv": [
+    {
+     "inum": "NK/26-27/1225",
+     "idt": "03-09-2026",
+     "val": 13335.0,
+     "irn": "0e331bc0696280f82c51e33ccb88ca793b477ce4b3ade3d789e939d40770b911",
+     "irngendate": "03-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "27",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 12700.0,
+        "iamt": 635.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1226",
+     "idt": "03-09-2026",
+     "val": 43575.0,
+     "irn": "43a518ec5fcc6534fb73f4e791fee9d8f04a3a52dbaebfbbe2c3571a7c9d08f0",
+     "irngendate": "03-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "27",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 41500.0,
+        "iamt": 2075.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1303",
+     "idt": "11-09-2026",
+     "val": 87255.0,
+     "irn": "4f39478c18b1e3a108c86c712ba05040971c2b3551ea5db8a61b3d8062f1a8bd",
+     "irngendate": "11-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "27",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 83100.0,
+        "iamt": 4155.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1347",
+     "idt": "15-09-2026",
+     "val": 46138.0,
+     "irn": "963640de2c04ce56c9ad438f2848587336810ddab82e454f86214cb30c7e9d21",
+     "irngendate": "15-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "27",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 39100.0,
+        "iamt": 7038.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1472",
+     "idt": "28-09-2026",
+     "val": 46020.0,
+     "irn": "4c2f1f9675e5696923b52d5a81c65216e94d2ffb26060f74de6ca01125765f9c",
+     "irngendate": "28-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "27",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 39000.0,
+        "iamt": 7020.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1497",
+     "idt": "30-09-2026",
+     "val": 19470.0,
+     "irn": "87e7e9768d31542e2f241c89818cd191ce86da0be6095d4f5acbca7783e56987",
+     "irngendate": "30-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "27",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 16500.0,
+        "iamt": 2970.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "29ZZECR5493L1ZJ",
+   "inv": [
+    {
+     "inum": "NK/26-27/1227",
+     "idt": "03-09-2026",
+     "val": 66434.0,
+     "irn": "0b0a32a6150cf8006f558005d64e61e96c969725b7db21adba1bc40d70edfe69",
+     "irngendate": "03-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 56300.0,
+        "iamt": 0.0,
+        "camt": 5067.0,
+        "samt": 5067.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1311",
+     "idt": "12-09-2026",
+     "val": 40215.0,
+     "irn": "87605a9dd4a8b9f4677a8601e34f0f9ce4c6679b6921f1afffa6fc073e28c3e7",
+     "irngendate": "12-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 38300.0,
+        "iamt": 0.0,
+        "camt": 957.5,
+        "samt": 957.5,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1362",
+     "idt": "17-09-2026",
+     "val": 15812.0,
+     "irn": "a8d198c63084e8dc7cd70722b1b62b9f6842d94b661da5117232fdbdbdbd73bf",
+     "irngendate": "17-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 13400.0,
+        "iamt": 0.0,
+        "camt": 1206.0,
+        "samt": 1206.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "29ZZRCL3834E1Z2",
+   "inv": [
+    {
+     "inum": "NK/26-27/1228",
+     "idt": "03-09-2026",
+     "val": 61596.0,
+     "irn": "50195d371b7334915ba04fe279d017b50e5aa7c65a29a05e19b4fadd22aa478b",
+     "irngendate": "03-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 52200.0,
+        "iamt": 0.0,
+        "camt": 4698.0,
+        "samt": 4698.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1293",
+     "idt": "10-09-2026",
+     "val": 104666.0,
+     "irn": "5549dd0e400d2d9f158ba6492f648843b9122b1eba4e426776fdef5377685bfd",
+     "irngendate": "10-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 88700.0,
+        "iamt": 0.0,
+        "camt": 7983.0,
+        "samt": 7983.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1317",
+     "idt": "12-09-2026",
+     "val": 95025.0,
+     "irn": "b521c90ed0ace4e8dd6cd4d750aeaed9d67c23db1128e0c8da02584a14a16a0e",
+     "irngendate": "12-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 90500.0,
+        "iamt": 0.0,
+        "camt": 2262.5,
+        "samt": 2262.5,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1343",
+     "idt": "15-09-2026",
+     "val": 89250.0,
+     "irn": "2fa3ff565cde8e3c567ff706f613f0f32027e6898707dd298a8781316d577aa2",
+     "irngendate": "15-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 85000.0,
+        "iamt": 0.0,
+        "camt": 2125.0,
+        "samt": 2125.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1452",
+     "idt": "26-09-2026",
+     "val": 23718.0,
+     "irn": "ef31d4bccce67179b251122ef2115c786a65ab72ecd333c0cd89dbfb9277d541",
+     "irngendate": "26-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 20100.0,
+        "iamt": 0.0,
+        "camt": 1809.0,
+        "samt": 1809.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1467",
+     "idt": "27-09-2026",
+     "val": 12272.0,
+     "irn": "5fa2b2b57ec5488c74598dfb17ed727295689e4f978a3d59bb3955eb416948b6",
+     "irngendate": "27-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 10400.0,
+        "iamt": 0.0,
+        "camt": 936.0,
+        "samt": 936.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1471",
+     "idt": "28-09-2026",
+     "val": 13335.0,
+     "irn": "ab41d91fff979aa8489e831c6f52252fedd1db2438c387bdb59e02b35ceffaf8",
+     "irngendate": "28-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 12700.0,
+        "iamt": 0.0,
+        "camt": 317.5,
+        "samt": 317.5,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "33ZZNFQ2414Y1ZB",
+   "inv": [
+    {
+     "inum": "NK/26-27/1230",
+     "idt": "03-09-2026",
+     "val": 73042.0,
+     "irn": "aca03fa1af2fa453a10579820fd38dc2a5bd194a877794612ba74d554567f68a",
+     "irngendate": "03-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "33",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 61900.0,
+        "iamt": 11142.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1232",
+     "idt": "04-09-2026",
+     "val": 4620.0,
+     "irn": "80145e639605b34d692200512c57305023db096ef9a9242bf37d789032a4f6cc",
+     "irngendate": "04-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "33",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 4400.0,
+        "iamt": 220.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1366",
+     "idt": "17-09-2026",
+     "val": 41685.0,
+     "irn": "030d3847cd2d99a37e54eb5aa13d987a007ca8b4548028dde47930f392fe120d",
+     "irngendate": "17-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "33",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 39700.0,
+        "iamt": 1985.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "32ZZNCE1682J1ZD",
+   "inv": [
+    {
+     "inum": "NK/26-27/1231",
+     "idt": "04-09-2026",
+     "val": 31605.0,
+     "irn": "2c44e05b146647029c7daa59f5f01c9411725e18f5588223fa6ddee12245bb67",
+     "irngendate": "04-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "32",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 30100.0,
+        "iamt": 1505.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1262",
+     "idt": "07-09-2026",
+     "val": 10710.0,
+     "irn": "ae27072ae9daa771a8fc4c56b021bc3bb39a49736d5ba6cb39965e29040137c7",
+     "irngendate": "07-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "32",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 10200.0,
+        "iamt": 510.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1315",
+     "idt": "12-09-2026",
+     "val": 11682.0,
+     "irn": "36b3d9ea8a38f7ab6695932924b22abb98c7f2da4345a29004346d6ea9f69f7a",
+     "irngendate": "12-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "32",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 9900.0,
+        "iamt": 1782.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1353",
+     "idt": "16-09-2026",
+     "val": 39530.0,
+     "irn": "c48fc2d52f98f29444e9ac5ae87c57002cf89ae8857ace94598348860fd8f7b6",
+     "irngendate": "16-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "32",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 33500.0,
+        "iamt": 6030.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1481",
+     "idt": "29-09-2026",
+     "val": 11328.0,
+     "irn": "5d8ceeb7134ebb57b881a225ff0fced1b872b1a0c1d013d087621d33ca34b65c",
+     "irngendate": "29-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "32",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 9600.0,
+        "iamt": 1728.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "29ZZEPM6598C1Z8",
+   "inv": [
+    {
+     "inum": "NK/26-27/1233",
+     "idt": "04-09-2026",
+     "val": 38114.0,
+     "irn": "d72cfc960bef61987fe033c614a81758e79c837bbf610d647439bcc0134c18da",
+     "irngendate": "04-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 32300.0,
+        "iamt": 0.0,
+        "camt": 2907.0,
+        "samt": 2907.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1282",
+     "idt": "09-09-2026",
+     "val": 74970.0,
+     "irn": "af3cab788d1a5b15c369d7f6d53c97de94d7442923fc8d272824bbaae529d2d7",
+     "irngendate": "09-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 71400.0,
+        "iamt": 0.0,
+        "camt": 1785.0,
+        "samt": 1785.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1482",
+     "idt": "29-09-2026",
+     "val": 42126.0,
+     "irn": "6559a43b281e7f79c48c89572ca2129d8c6ccedb1b1f19e0d53c35735bf6cdca",
+     "irngendate": "29-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 35700.0,
+        "iamt": 0.0,
+        "camt": 3213.0,
+        "samt": 3213.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "33ZZTPY2489W1ZX",
+   "inv": [
+    {
+     "inum": "NK/26-27/1236",
+     "idt": "04-09-2026",
+     "val": 26668.0,
+     "irn": "972b1874a304845ac6c36388a75b02ff99a6c34a07f346c202c13fe0ec317d9a",
+     "irngendate": "04-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "33",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 22600.0,
+        "iamt": 4068.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1245",
+     "idt": "05-09-2026",
+     "val": 43306.0,
+     "irn": "2bbcb0d0cf0bd79ed1502f013ee48b93bbd7be6fc807564501c645d998d40d56",
+     "irngendate": "05-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "33",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 36700.0,
+        "iamt": 6606.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1321",
+     "idt": "13-09-2026",
+     "val": 14986.0,
+     "irn": "b1e796f3847c53b317ef6bb67da9e38bf2b5db0a7422dfd3993f5127d5ddb534",
+     "irngendate": "13-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "33",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 12700.0,
+        "iamt": 2286.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1377",
+     "idt": "18-09-2026",
+     "val": 5310.0,
+     "irn": "bf750be400c88707b6943cb541ba8ce424308ad21d9a60235ee0e965118ba634",
+     "irngendate": "18-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "33",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 4500.0,
+        "iamt": 810.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1448",
+     "idt": "25-09-2026",
+     "val": 95934.0,
+     "irn": "9bffd77a54f59b3645edfd0e1bb967db3f884512851206ecafbef885c8ca4957",
+     "irngendate": "25-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "33",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 81300.0,
+        "iamt": 14634.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1451",
+     "idt": "26-09-2026",
+     "val": 42716.0,
+     "irn": "bd4aeb33ab1f2e67ae13ada3f0cdf8b2e981a9e10e9b1f34a02ecc9a079ac398",
+     "irngendate": "26-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "33",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 36200.0,
+        "iamt": 6516.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "29ZZVCU1706E1ZY",
+   "inv": [
+    {
+     "inum": "NK/26-27/1237",
+     "idt": "04-09-2026",
+     "val": 33040.0,
+     "irn": "b37de6cf848a4ce17753dfd323e104b7cfef76609bba8786e8cf7fb4d4c434fb",
+     "irngendate": "04-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 28000.0,
+        "iamt": 0.0,
+        "camt": 2520.0,
+        "samt": 2520.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1238",
+     "idt": "04-09-2026",
+     "val": 26040.0,
+     "irn": "b6b6e03efd201498bbfba70f24524f39d481e0e39d409f2034a701888d6719a5",
+     "irngendate": "04-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 24800.0,
+        "iamt": 0.0,
+        "camt": 620.0,
+        "samt": 620.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1271",
+     "idt": "08-09-2026",
+     "val": 36462.0,
+     "irn": "7f63cd26b0d341841f3209bd4a0d8c69dbce6bad8ffc2ed75b022c5eb62cfdb8",
+     "irngendate": "08-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 30900.0,
+        "iamt": 0.0,
+        "camt": 2781.0,
+        "samt": 2781.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1301",
+     "idt": "11-09-2026",
+     "val": 37760.0,
+     "irn": "7d8230ba61a9be6320e16216162a66593f68c245a6c3496f2207d1fd1e2ece3a",
+     "irngendate": "11-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 32000.0,
+        "iamt": 0.0,
+        "camt": 2880.0,
+        "samt": 2880.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1322",
+     "idt": "13-09-2026",
+     "val": 10030.0,
+     "irn": "46870db17fda640fccd612f65c165d6b3ec876d16301b93e75c2f77f488020a0",
+     "irngendate": "13-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 8500.0,
+        "iamt": 0.0,
+        "camt": 765.0,
+        "samt": 765.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1382",
+     "idt": "19-09-2026",
+     "val": 17115.0,
+     "irn": "96bbdc23ae8a34a662cc0200c20373a37dadb920524004044c4173df69033fde",
+     "irngendate": "19-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 16300.0,
+        "iamt": 0.0,
+        "camt": 407.5,
+        "samt": 407.5,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "27ZZXCB1648K1ZX",
+   "inv": [
+    {
+     "inum": "NK/26-27/1240",
+     "idt": "04-09-2026",
+     "val": 16992.0,
+     "irn": "ba379d454406eb4f492c4435a78dabc9e6fe574d8ca6519a61bbbd8a1bab14c2",
+     "irngendate": "04-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "27",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 14400.0,
+        "iamt": 2592.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1328",
+     "idt": "13-09-2026",
+     "val": 8968.0,
+     "irn": "14a32ff952958b18bbc980b5bcb19b46085f2dc6b648098f3edda50d487fbadd",
+     "irngendate": "13-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "27",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 7600.0,
+        "iamt": 1368.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1392",
+     "idt": "20-09-2026",
+     "val": 32922.0,
+     "irn": "8617c8ae1ce029b45787bf44ab9b5de389722936fde8985f4298e160571a5550",
+     "irngendate": "20-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "27",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 27900.0,
+        "iamt": 5022.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1476",
+     "idt": "28-09-2026",
+     "val": 28320.0,
+     "irn": "bae413185cf51f44a064e797cd6231af8bd5ee3a67c2cca4861568694027ef99",
+     "irngendate": "28-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "27",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 24000.0,
+        "iamt": 4320.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "33ZZUFI8487N1Z5",
+   "inv": [
+    {
+     "inum": "NK/26-27/1243",
+     "idt": "05-09-2026",
+     "val": 13570.0,
+     "irn": "d83264ba3ebd0822c89e08327451dbdded7f9ec0ef27e0bc7b8ed876f8793925",
+     "irngendate": "05-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "33",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 11500.0,
+        "iamt": 2070.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1318",
+     "idt": "12-09-2026",
+     "val": 42952.0,
+     "irn": "be0af9d492e515e57257cacfe20c1b9dfaaa6e95f1b2e7e6c6204be010f84187",
+     "irngendate": "12-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "33",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 36400.0,
+        "iamt": 6552.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1415",
+     "idt": "22-09-2026",
+     "val": 47672.0,
+     "irn": "67722074d047681d909ce1af4f54f0a4dd70648e642ea9ad41e89a20b4bbc333",
+     "irngendate": "22-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "33",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 40400.0,
+        "iamt": 7272.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1445",
+     "idt": "25-09-2026",
+     "val": 122366.0,
+     "irn": "04e76f6b1fd008177e1ca86d588b652287541c08f4bbbc277d6351907254001a",
+     "irngendate": "25-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "33",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 103700.0,
+        "iamt": 18666.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1463",
+     "idt": "27-09-2026",
+     "val": 6405.0,
+     "irn": "145db535074bacdf713e43bf0b0aee697697829f63dcc463ee0ab56b41c30d59",
+     "irngendate": "27-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "33",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 6100.0,
+        "iamt": 305.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "33ZZRPB3802Z1ZX",
+   "inv": [
+    {
+     "inum": "NK/26-27/1247",
+     "idt": "05-09-2026",
+     "val": 18480.0,
+     "irn": "05a5a4c2efa41e8e0d395650f61a645906f10fded4229e344367f8bbd229ba2f",
+     "irngendate": "05-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "33",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 17600.0,
+        "iamt": 880.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1256",
+     "idt": "06-09-2026",
+     "val": 28792.0,
+     "irn": "52ecdd3557d0b3ef522c7ecef83b518879011b3a8764e1390cc1ab3a592ec7aa",
+     "irngendate": "06-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "33",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 24400.0,
+        "iamt": 4392.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1307",
+     "idt": "11-09-2026",
+     "val": 15694.0,
+     "irn": "9a32b7eb0397dcec6a6b87b7e2f1fbfe2fa439bd8c10e2ce573b80e97f63749a",
+     "irngendate": "11-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "33",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 13300.0,
+        "iamt": 2394.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1426",
+     "idt": "23-09-2026",
+     "val": 44250.0,
+     "irn": "c294851c746530af98afe7ecc83bdee22062c81a7b749166fa1df0a64d804849",
+     "irngendate": "23-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "33",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 37500.0,
+        "iamt": 6750.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "29ZZVCI1144Z1Z3",
+   "inv": [
+    {
+     "inum": "NK/26-27/1248",
+     "idt": "05-09-2026",
+     "val": 128030.0,
+     "irn": "b989babafaf3c63e5acb3127c976f382e728b244ea9bbfdc88c93bfb9bffe1b3",
+     "irngendate": "05-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 108500.0,
+        "iamt": 0.0,
+        "camt": 9765.0,
+        "samt": 9765.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1350",
+     "idt": "15-09-2026",
+     "val": 90506.0,
+     "irn": "03ca4ea45a942ed9a3fcb3d1091d0f9e37bc42a246886174038abffcb5f08dc0",
+     "irngendate": "15-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 76700.0,
+        "iamt": 0.0,
+        "camt": 6903.0,
+        "samt": 6903.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "33ZZZCS7528R1Z0",
+   "inv": [
+    {
+     "inum": "NK/26-27/1250",
+     "idt": "05-09-2026",
+     "val": 42952.0,
+     "irn": "0cab36175ae19491717997a0813302a72d0dc8dd439faa70ffe294ebec94b004",
+     "irngendate": "05-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "33",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 36400.0,
+        "iamt": 6552.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1320",
+     "idt": "12-09-2026",
+     "val": 31500.0,
+     "irn": "09e0236c9861fca72b236b17a4677fdde2ef86a5c185e2b84f1696c9a727a060",
+     "irngendate": "12-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "33",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 30000.0,
+        "iamt": 1500.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "27ZZRCY6157V1ZO",
+   "inv": [
+    {
+     "inum": "NK/26-27/1251",
+     "idt": "06-09-2026",
+     "val": 94164.0,
+     "irn": "4b4cf63c7559405cef3bc0ddc5f7c3c3739e4ba3f30610ba153090b4dc74338f",
+     "irngendate": "06-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "27",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 79800.0,
+        "iamt": 14364.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "29ZZJCP5639B1Z5",
+   "inv": [
+    {
+     "inum": "NK/26-27/1253",
+     "idt": "06-09-2026",
+     "val": 45902.0,
+     "irn": "a78b049fe006a600413d6103830c63d835189e0ed648e3763b8bdd6e2b84b781",
+     "irngendate": "06-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 38900.0,
+        "iamt": 0.0,
+        "camt": 3501.0,
+        "samt": 3501.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1302",
+     "idt": "11-09-2026",
+     "val": 91686.0,
+     "irn": "19451a498a3f8b35330118a9ea04e2f5245a723b475ba49982120bf9138d257f",
+     "irngendate": "11-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 77700.0,
+        "iamt": 0.0,
+        "camt": 6993.0,
+        "samt": 6993.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1437",
+     "idt": "24-09-2026",
+     "val": 27612.0,
+     "irn": "eab593f8af4a2768faded32698abaf77b9b9a500fb31e238fc7c15de5b33342e",
+     "irngendate": "24-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 23400.0,
+        "iamt": 0.0,
+        "camt": 2106.0,
+        "samt": 2106.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "29ZZBCG7540R1ZT",
+   "inv": [
+    {
+     "inum": "NK/26-27/1255",
+     "idt": "06-09-2026",
+     "val": 107734.0,
+     "irn": "5fe4f9a732527d8a802fcbff32bf58ef3a51e7ac4de484632d233678f4eaaba3",
+     "irngendate": "06-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 91300.0,
+        "iamt": 0.0,
+        "camt": 8217.0,
+        "samt": 8217.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1285",
+     "idt": "09-09-2026",
+     "val": 13570.0,
+     "irn": "85c64b8c6a86a794831247701bdcd17ca6fd9c7b0934108ca1c9bfd5ada9062b",
+     "irngendate": "09-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 11500.0,
+        "iamt": 0.0,
+        "camt": 1035.0,
+        "samt": 1035.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1486",
+     "idt": "29-09-2026",
+     "val": 19352.0,
+     "irn": "46158b755622c35714978f495b12f5bac94b9123acbd2ae2a2e0ebd31ca9fbd4",
+     "irngendate": "29-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 16400.0,
+        "iamt": 0.0,
+        "camt": 1476.0,
+        "samt": 1476.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "36ZZHPY6738C1Z8",
+   "inv": [
+    {
+     "inum": "NK/26-27/1258",
+     "idt": "06-09-2026",
+     "val": 36698.0,
+     "irn": "d3fd099ebc299d9dc006866a308b16a34946b936644b6f820a96992a9ea6a09b",
+     "irngendate": "06-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "36",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 31100.0,
+        "iamt": 5598.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1306",
+     "idt": "11-09-2026",
+     "val": 35754.0,
+     "irn": "303a9e1878665a469cd50b0178f5c2b87eb1c7ff1555f0886b03f742ad2b5e14",
+     "irngendate": "11-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "36",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 30300.0,
+        "iamt": 5454.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1331",
+     "idt": "14-09-2026",
+     "val": 71505.0,
+     "irn": "e0d08be8c0b2db87b83da8e6b675c1aeda79c436471340d42d02668de73cbc76",
+     "irngendate": "14-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "36",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 68100.0,
+        "iamt": 3405.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1477",
+     "idt": "28-09-2026",
+     "val": 21000.0,
+     "irn": "484c507bfa0e31cbf3a704b94450c8daa2adef06fa41bb704f70126f15bd9e81",
+     "irngendate": "28-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "36",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 20000.0,
+        "iamt": 1000.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "27ZZYCR4482L1Z8",
+   "inv": [
+    {
+     "inum": "NK/26-27/1263",
+     "idt": "07-09-2026",
+     "val": 106082.0,
+     "irn": "27634885f5dcff75042e50dd7ccee4651f49c64344fc5f46e43aeb1a1c93238f",
+     "irngendate": "07-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "27",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 89900.0,
+        "iamt": 16182.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1361",
+     "idt": "17-09-2026",
+     "val": 125552.0,
+     "irn": "5dc7aa00d16960fc6838b95e072151f2d646d86174f68ff98c4beecda9072efe",
+     "irngendate": "17-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "27",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 106400.0,
+        "iamt": 19152.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1371",
+     "idt": "18-09-2026",
+     "val": 31742.0,
+     "irn": "79da859b8a79459a47cba44f2fa6e29ae7ecae2ae9cfe00d5282fdcd1282ab66",
+     "irngendate": "18-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "27",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 26900.0,
+        "iamt": 4842.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1412",
+     "idt": "22-09-2026",
+     "val": 24898.0,
+     "irn": "6202a8c7393539551003a9742e5e36bf02d95caae227a5e8d9ee75c45423204e",
+     "irngendate": "22-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "27",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 21100.0,
+        "iamt": 3798.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "36ZZBCE2471U1ZY",
+   "inv": [
+    {
+     "inum": "NK/26-27/1268",
+     "idt": "07-09-2026",
+     "val": 9440.0,
+     "irn": "5efbcb172412b7866a44601ddcae29c4675cba475a64a5557194b18b955e5593",
+     "irngendate": "07-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "36",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 8000.0,
+        "iamt": 1440.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1283",
+     "idt": "09-09-2026",
+     "val": 32568.0,
+     "irn": "8fb0cb158c1e19e017d7d9f1ced7b626ae60edf0014d552fca39fe4d770aacdd",
+     "irngendate": "09-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "36",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 27600.0,
+        "iamt": 4968.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1313",
+     "idt": "12-09-2026",
+     "val": 40474.0,
+     "irn": "0b34448692381434ad04f8e86680aa9b8a99052ac80e9fd47d18ad0830aed404",
+     "irngendate": "12-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "36",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 34300.0,
+        "iamt": 6174.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1332",
+     "idt": "14-09-2026",
+     "val": 11682.0,
+     "irn": "7d9c47238b28049507b0baa0a56c65a72b5983c7e558c48715958a2b7934f664",
+     "irngendate": "14-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "36",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 9900.0,
+        "iamt": 1782.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1363",
+     "idt": "17-09-2026",
+     "val": 37406.0,
+     "irn": "565a33221657cb8d29bb8f06f69ca16c5dc24b1cc637a986f8c54416cfaeef81",
+     "irngendate": "17-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "36",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 31700.0,
+        "iamt": 5706.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1372",
+     "idt": "18-09-2026",
+     "val": 22365.0,
+     "irn": "ee7e4815fce23485abb2816a6bfc63aafd1dfbec03d05b68c8b783875837d19a",
+     "irngendate": "18-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "36",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 21300.0,
+        "iamt": 1065.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1378",
+     "idt": "18-09-2026",
+     "val": 42525.0,
+     "irn": "22000e86b1bd744114413e3224fe8ab579b46267ceded0bdaf4ca3a6760d3503",
+     "irngendate": "18-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "36",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 40500.0,
+        "iamt": 2025.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1431",
+     "idt": "24-09-2026",
+     "val": 122484.0,
+     "irn": "09ebd4369c72d06721bce8b458ef8134efdef75056d869948714ed025261c524",
+     "irngendate": "24-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "36",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 103800.0,
+        "iamt": 18684.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "24ZZAPK7198J1ZB",
+   "inv": [
+    {
+     "inum": "NK/26-27/1270",
+     "idt": "07-09-2026",
+     "val": 40002.0,
+     "irn": "7cd932a97a6dbecda18051a6d581d3e52be7167e92054299fceb279bee069256",
+     "irngendate": "07-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "24",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 33900.0,
+        "iamt": 6102.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1291",
+     "idt": "10-09-2026",
+     "val": 48026.0,
+     "irn": "f7cc8afc107fad772865a45a81bbe23b997cd705ac6e64abd1007dca9ce7d5ca",
+     "irngendate": "10-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "24",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 40700.0,
+        "iamt": 7326.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "29ZZPCH7355Z1ZT",
+   "inv": [
+    {
+     "inum": "NK/26-27/1273",
+     "idt": "08-09-2026",
+     "val": 23482.0,
+     "irn": "af725d48423984fdcca6e2228665e6110a236e4215467790eeb78ad6ae728585",
+     "irngendate": "08-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 19900.0,
+        "iamt": 0.0,
+        "camt": 1791.0,
+        "samt": 1791.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1351",
+     "idt": "16-09-2026",
+     "val": 57015.0,
+     "irn": "97207fc1523a98283b3c8e873197ecf2907f2bb0e35583832b640e20c730bf00",
+     "irngendate": "16-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 54300.0,
+        "iamt": 0.0,
+        "camt": 1357.5,
+        "samt": 1357.5,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1388",
+     "idt": "19-09-2026",
+     "val": 26550.0,
+     "irn": "7473eb4e576476f64e0cb36c99414f8852b3af8ebef17adc187b836e7ba4376d",
+     "irngendate": "19-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 22500.0,
+        "iamt": 0.0,
+        "camt": 2025.0,
+        "samt": 2025.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1423",
+     "idt": "23-09-2026",
+     "val": 16905.0,
+     "irn": "88037c34b8ca0e79c234babccb0f037346c785529707717afa2d4459b487dd8b",
+     "irngendate": "23-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 16100.0,
+        "iamt": 0.0,
+        "camt": 402.5,
+        "samt": 402.5,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1492",
+     "idt": "30-09-2026",
+     "val": 21594.0,
+     "irn": "2fe1f8b045136b42482edc9f32ac6ae3238af6f8dbf111715cc03f5a0668813e",
+     "irngendate": "30-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 18300.0,
+        "iamt": 0.0,
+        "camt": 1647.0,
+        "samt": 1647.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "37ZZAFV5230V1ZD",
+   "inv": [
+    {
+     "inum": "NK/26-27/1275",
+     "idt": "08-09-2026",
+     "val": 25606.0,
+     "irn": "078323ba8ff9aff91093bc449075fe796a5e8c78aff8033b2af68283cfe0e32a",
+     "irngendate": "08-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "37",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 21700.0,
+        "iamt": 3906.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1312",
+     "idt": "12-09-2026",
+     "val": 9975.0,
+     "irn": "8aa1d58995a25ef582b0592cd63f574472cdaec65b666face4d7f21c6e36aa7e",
+     "irngendate": "12-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "37",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 9500.0,
+        "iamt": 475.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1401",
+     "idt": "21-09-2026",
+     "val": 5428.0,
+     "irn": "d964e7f0b0f801a61c5209c513e8bdc1e2901983264a219f7440c8c208b45fa6",
+     "irngendate": "21-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "37",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 4600.0,
+        "iamt": 828.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1407",
+     "idt": "21-09-2026",
+     "val": 22656.0,
+     "irn": "52e690529882e1cc5dd192207aae9d2a1332a679f07a009c7b040e270466772f",
+     "irngendate": "21-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "37",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 19200.0,
+        "iamt": 3456.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1462",
+     "idt": "27-09-2026",
+     "val": 33866.0,
+     "irn": "fc41f1d21b5210d55cca83ed9111bcda165eb8298bd5c76ec68d138943c71d02",
+     "irngendate": "27-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "37",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 28700.0,
+        "iamt": 5166.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "36ZZMPV2668C1Z9",
+   "inv": [
+    {
+     "inum": "NK/26-27/1276",
+     "idt": "08-09-2026",
+     "val": 112218.0,
+     "irn": "e7ea32754ce156754c6572f4bf92e8527d17e4b057745feeed0c7c727b636ae0",
+     "irngendate": "08-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "36",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 95100.0,
+        "iamt": 17118.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1297",
+     "idt": "10-09-2026",
+     "val": 16905.0,
+     "irn": "1f9967462bf4381b41052dba277d4491952a22faec8a4addd6fae542438c8142",
+     "irngendate": "10-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "36",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 16100.0,
+        "iamt": 805.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1326",
+     "idt": "13-09-2026",
+     "val": 103845.0,
+     "irn": "55646e66ad64d633ff23e505c02f6860c1a1b91fd3eef5134b4a35242e280f29",
+     "irngendate": "13-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "36",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 98900.0,
+        "iamt": 4945.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1447",
+     "idt": "25-09-2026",
+     "val": 11235.0,
+     "irn": "2e85b1285267eebb6d464eeafba247967cb61b1d2584d4243530aa1faff347de",
+     "irngendate": "25-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "36",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 10700.0,
+        "iamt": 535.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "29ZZXPB4872R1ZG",
+   "inv": [
+    {
+     "inum": "NK/26-27/1277",
+     "idt": "08-09-2026",
+     "val": 21525.0,
+     "irn": "fafff8b00dcae661f58469608b40bf571e6402e62acc36336694b4d689cdc802",
+     "irngendate": "08-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 20500.0,
+        "iamt": 0.0,
+        "camt": 512.5,
+        "samt": 512.5,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1383",
+     "idt": "19-09-2026",
+     "val": 11682.0,
+     "irn": "9ceae609249456437de4d96e2c173d22374d2a47da82f2500c63f425c3d24909",
+     "irngendate": "19-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 9900.0,
+        "iamt": 0.0,
+        "camt": 891.0,
+        "samt": 891.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "29ZZQFD8213L1ZR",
+   "inv": [
+    {
+     "inum": "NK/26-27/1281",
+     "idt": "09-09-2026",
+     "val": 37878.0,
+     "irn": "c0ebac5346a9ad50930dfedc4e59e011ee1d7bdf33fd55a1bb7f17049fc43b5a",
+     "irngendate": "09-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 32100.0,
+        "iamt": 0.0,
+        "camt": 2889.0,
+        "samt": 2889.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1436",
+     "idt": "24-09-2026",
+     "val": 72240.0,
+     "irn": "8b4496f94a783a4d4ab2eb8b44235428f36577f2038672e7d92244512c3a1c14",
+     "irngendate": "24-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 68800.0,
+        "iamt": 0.0,
+        "camt": 1720.0,
+        "samt": 1720.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1468",
+     "idt": "27-09-2026",
+     "val": 25724.0,
+     "irn": "c134d5bb32ed72c2955b8cf9bb4ef9b294df268c196763c949db48f7ae756580",
+     "irngendate": "27-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 21800.0,
+        "iamt": 0.0,
+        "camt": 1962.0,
+        "samt": 1962.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "29ZZKPH6849K1ZW",
+   "inv": [
+    {
+     "inum": "NK/26-27/1286",
+     "idt": "09-09-2026",
+     "val": 114135.0,
+     "irn": "d20fc1bb2764e768a40616d58ee639978fe8055547999e713fdbc1ca2e220870",
+     "irngendate": "09-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 108700.0,
+        "iamt": 0.0,
+        "camt": 2717.5,
+        "samt": 2717.5,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1456",
+     "idt": "26-09-2026",
+     "val": 44958.0,
+     "irn": "dbf366a833f2197c2b13aedfdb018f88246a327dbbc6c5c2c20db0d845f7773a",
+     "irngendate": "26-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 38100.0,
+        "iamt": 0.0,
+        "camt": 3429.0,
+        "samt": 3429.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "37ZZKFN2975G1ZS",
+   "inv": [
+    {
+     "inum": "NK/26-27/1287",
+     "idt": "09-09-2026",
+     "val": 94872.0,
+     "irn": "eec3286bf82fa4025a68fabd0c25843efaaff2ec9543d8f460c0f82edec7145b",
+     "irngendate": "09-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "37",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 80400.0,
+        "iamt": 14472.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1330",
+     "idt": "13-09-2026",
+     "val": 23310.0,
+     "irn": "db7a8cebe83a6a9865f68578a9800e0e7f271933d347351058c20bbb9352eff0",
+     "irngendate": "13-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "37",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 22200.0,
+        "iamt": 1110.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1425",
+     "idt": "23-09-2026",
+     "val": 5145.0,
+     "irn": "aef92569073b83cc9887d4939fedfe42e30bbe8392bce10b7d5e0c6290fbcb51",
+     "irngendate": "23-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "37",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 4900.0,
+        "iamt": 245.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1438",
+     "idt": "24-09-2026",
+     "val": 26196.0,
+     "irn": "c3d65a78abe8fa7fd34a14bb87311c950233a35e031ba6f804626b1ed840b3ed",
+     "irngendate": "24-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "37",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 22200.0,
+        "iamt": 3996.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "29ZZFPF2500M1ZR",
+   "inv": [
+    {
+     "inum": "NK/26-27/1295",
+     "idt": "10-09-2026",
+     "val": 88935.0,
+     "irn": "43b8c18b42a805146cb30c0dabf1821066919c5334cbff73678ed0e2150368ea",
+     "irngendate": "10-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 84700.0,
+        "iamt": 0.0,
+        "camt": 2117.5,
+        "samt": 2117.5,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1396",
+     "idt": "20-09-2026",
+     "val": 42008.0,
+     "irn": "a5ff1c41cd15bfe53b00b899830ed3b424ee9933e1d730925f7c4a5ebc6076f0",
+     "irngendate": "20-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 35600.0,
+        "iamt": 0.0,
+        "camt": 3204.0,
+        "samt": 3204.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1397",
+     "idt": "20-09-2026",
+     "val": 10502.0,
+     "irn": "b3be827284e1842b6fefca87d03d79775531602ceb4c7fc8c0a262f7c68d8bf0",
+     "irngendate": "20-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 8900.0,
+        "iamt": 0.0,
+        "camt": 801.0,
+        "samt": 801.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1453",
+     "idt": "26-09-2026",
+     "val": 21105.0,
+     "irn": "f71428fedef8d7a2bf180eff1b56402e568d86cf08c990eebeb8fc7f259a1e75",
+     "irngendate": "26-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 20100.0,
+        "iamt": 0.0,
+        "camt": 502.5,
+        "samt": 502.5,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1491",
+     "idt": "30-09-2026",
+     "val": 77644.0,
+     "irn": "d69b566f256ad13286ff1e703dac1e714d13463b250cb781bc0f2c403ece4689",
+     "irngendate": "30-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 65800.0,
+        "iamt": 0.0,
+        "camt": 5922.0,
+        "samt": 5922.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "07ZZDFU1861Z1Z1",
+   "inv": [
+    {
+     "inum": "NK/26-27/1296",
+     "idt": "10-09-2026",
+     "val": 20296.0,
+     "irn": "33da3436517107959fb089941f50d2fcd36fadf2e76bd4a07da0874e99e77276",
+     "irngendate": "10-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "07",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 17200.0,
+        "iamt": 3096.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1345",
+     "idt": "15-09-2026",
+     "val": 33748.0,
+     "irn": "00246aee53cef4db57f566356261787067a7a4554087301a6d4a31c922b04200",
+     "irngendate": "15-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "07",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 28600.0,
+        "iamt": 5148.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1406",
+     "idt": "21-09-2026",
+     "val": 110775.0,
+     "irn": "63c0dab76a8902bb548358bab58c1022425a3073a3fce70ac295c0576f4318b4",
+     "irngendate": "21-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "07",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 105500.0,
+        "iamt": 5275.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1443",
+     "idt": "25-09-2026",
+     "val": 126024.0,
+     "irn": "bc5135fe71743663af97bb9ed255e06721d9a999915535414b6b97ccf81d84d3",
+     "irngendate": "25-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "07",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 106800.0,
+        "iamt": 19224.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1470",
+     "idt": "27-09-2026",
+     "val": 100064.0,
+     "irn": "4f61bf3209ef5d4b7991407a56fcbed44798f3f2f66980e5abeab346bf3e31d6",
+     "irngendate": "27-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "07",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 84800.0,
+        "iamt": 15264.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "27ZZWCS4263E1ZT",
+   "inv": [
+    {
+     "inum": "NK/26-27/1298",
+     "idt": "10-09-2026",
+     "val": 17936.0,
+     "irn": "0fcabd69e35bd68593085a1368bdfbdca67a0093b551b7e6d1542fb625e96753",
+     "irngendate": "10-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "27",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 15200.0,
+        "iamt": 2736.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1422",
+     "idt": "23-09-2026",
+     "val": 111405.0,
+     "irn": "a728dd276ab2db585ca1bd5b74f68b6e677e732659019c251717e04f1bac0ef2",
+     "irngendate": "23-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "27",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 106100.0,
+        "iamt": 5305.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "33ZZLPC6630N1ZI",
+   "inv": [
+    {
+     "inum": "NK/26-27/1305",
+     "idt": "11-09-2026",
+     "val": 39900.0,
+     "irn": "14a3b6c42ced2441bcbc1f488527fe343baeccda77912ba0e1745cd3f115cf31",
+     "irngendate": "11-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "33",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 38000.0,
+        "iamt": 1900.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1365",
+     "idt": "17-09-2026",
+     "val": 12744.0,
+     "irn": "6fd2928ee3ad6de637d70823db73ef1457f24881600eecca05001dc94f334c03",
+     "irngendate": "17-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "33",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 10800.0,
+        "iamt": 1944.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1461",
+     "idt": "27-09-2026",
+     "val": 81302.0,
+     "irn": "1b25e07da6d1c99d1c44aafcea5de582a3c8f1bf55e2446bdf4a15b85941532b",
+     "irngendate": "27-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "33",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 68900.0,
+        "iamt": 12402.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "29ZZJCO9794W1ZJ",
+   "inv": [
+    {
+     "inum": "NK/26-27/1337",
+     "idt": "14-09-2026",
+     "val": 39412.0,
+     "irn": "cbcdfba6d8ff2d9d0420056e353115a2472aad11c68d613dc00a6a28e0558269",
+     "irngendate": "14-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 33400.0,
+        "iamt": 0.0,
+        "camt": 3006.0,
+        "samt": 3006.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1368",
+     "idt": "17-09-2026",
+     "val": 22890.0,
+     "irn": "72261af5a2ab4266e4544c8a11a2e036c932e61491d61d789cc6253bfddad8d3",
+     "irngendate": "17-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 21800.0,
+        "iamt": 0.0,
+        "camt": 545.0,
+        "samt": 545.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "29ZZCFZ1559D1ZX",
+   "inv": [
+    {
+     "inum": "NK/26-27/1341",
+     "idt": "15-09-2026",
+     "val": 43050.0,
+     "irn": "122a647ef23df1922868c46598edf9296f0c03510eecc0c8d192b698beacd55c",
+     "irngendate": "15-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 41000.0,
+        "iamt": 0.0,
+        "camt": 1025.0,
+        "samt": 1025.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1386",
+     "idt": "19-09-2026",
+     "val": 15645.0,
+     "irn": "a1e14656f6a130cfcf9b980a0ac9f7429fd7ff8f6066ea8f05f68ead9988c549",
+     "irngendate": "19-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 14900.0,
+        "iamt": 0.0,
+        "camt": 372.5,
+        "samt": 372.5,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1417",
+     "idt": "22-09-2026",
+     "val": 110920.0,
+     "irn": "d928e11e255062e02ad9a6da5f954cb3a0c81dc3e2847ab11499c35030382f63",
+     "irngendate": "22-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 94000.0,
+        "iamt": 0.0,
+        "camt": 8460.0,
+        "samt": 8460.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1418",
+     "idt": "22-09-2026",
+     "val": 11210.0,
+     "irn": "87d874a9ebbed670e4faf209763d06abbcc33de76b8664e0e65662c68481650b",
+     "irngendate": "22-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 9500.0,
+        "iamt": 0.0,
+        "camt": 855.0,
+        "samt": 855.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "33ZZXFQ9913L1Z9",
+   "inv": [
+    {
+     "inum": "NK/26-27/1346",
+     "idt": "15-09-2026",
+     "val": 33276.0,
+     "irn": "e8db385925f86d4fee43e7de92fa31be49d27db52f44bea3294837183d881cf8",
+     "irngendate": "15-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "33",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 28200.0,
+        "iamt": 5076.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "36ZZTFQ2382U1ZW",
+   "inv": [
+    {
+     "inum": "NK/26-27/1348",
+     "idt": "15-09-2026",
+     "val": 102165.0,
+     "irn": "4eea18584d041091273c151bcbe88c2a0b747d5b68df140833018bbdd592e91e",
+     "irngendate": "15-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "36",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 97300.0,
+        "iamt": 4865.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1355",
+     "idt": "16-09-2026",
+     "val": 16695.0,
+     "irn": "2e07396d642f45230751b8602af5d059d390964b253718e2f9ccf66b0934dcce",
+     "irngendate": "16-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "36",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 15900.0,
+        "iamt": 795.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1400",
+     "idt": "20-09-2026",
+     "val": 121540.0,
+     "irn": "f6990ef5db4732e0e6882fc67646ecd29f8223ef5f94c51ccc428dfa12931bba",
+     "irngendate": "20-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "36",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 103000.0,
+        "iamt": 18540.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1402",
+     "idt": "21-09-2026",
+     "val": 37878.0,
+     "irn": "4cc3aaa162ddac3b9a1103d97b1a2d352209844c09127b33392fc69e598104d9",
+     "irngendate": "21-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "36",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 32100.0,
+        "iamt": 5778.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1428",
+     "idt": "23-09-2026",
+     "val": 34545.0,
+     "irn": "64fba95f5d1834b76c5f46bcd2b99e21fa70d71f64a593288be60f6040bd2eb9",
+     "irngendate": "23-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "36",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 32900.0,
+        "iamt": 1645.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1441",
+     "idt": "25-09-2026",
+     "val": 44368.0,
+     "irn": "fba5b608843d8998fedb9d1e2c527a7e0abce30e09c2e6f6a8575453b79065eb",
+     "irngendate": "25-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "36",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 37600.0,
+        "iamt": 6768.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "29ZZRCL3834E2Z1",
+   "inv": [
+    {
+     "inum": "NK/26-27/1356",
+     "idt": "16-09-2026",
+     "val": 6844.0,
+     "irn": "ade397696e2ab1c9ad4a9642d17aa2ccab1ea6c9dda18178f87a1c82a74fb3b5",
+     "irngendate": "16-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 5800.0,
+        "iamt": 0.0,
+        "camt": 522.0,
+        "samt": 522.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "29ZZZPA2182C1ZJ",
+   "inv": [
+    {
+     "inum": "NK/26-27/1358",
+     "idt": "16-09-2026",
+     "val": 13755.0,
+     "irn": "a9e68ccc750cd19cb11bb69214a4f2bf4520bad17c03a7d4b13d89c011b11064",
+     "irngendate": "16-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 13100.0,
+        "iamt": 0.0,
+        "camt": 327.5,
+        "samt": 327.5,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1432",
+     "idt": "24-09-2026",
+     "val": 43188.0,
+     "irn": "70783e5bc607890d8d836001e58ecff803670107a3f3d10f127c203a74be8f12",
+     "irngendate": "24-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 36600.0,
+        "iamt": 0.0,
+        "camt": 3294.0,
+        "samt": 3294.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1487",
+     "idt": "29-09-2026",
+     "val": 21004.0,
+     "irn": "5616d9d81ac6cf342a60c5a5c2dcffebb13fc34ccb193974d5478a23eedf2338",
+     "irngendate": "29-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 17800.0,
+        "iamt": 0.0,
+        "camt": 1602.0,
+        "samt": 1602.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "29ZZMPJ9441W1ZA",
+   "inv": [
+    {
+     "inum": "NK/26-27/1367",
+     "idt": "17-09-2026",
+     "val": 21476.0,
+     "irn": "45ffedcb440435397628322d955aaf6c7f244c54af110ca5f2e22e1dc0017abe",
+     "irngendate": "17-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 18200.0,
+        "iamt": 0.0,
+        "camt": 1638.0,
+        "samt": 1638.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "37ZZCCC6294T1ZM",
+   "inv": [
+    {
+     "inum": "NK/26-27/1387",
+     "idt": "19-09-2026",
+     "val": 4200.0,
+     "irn": "35774534fddbab57ff4a4528567b480d32827686b462a398ac61984fd18ed937",
+     "irngendate": "19-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "37",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 4000.0,
+        "iamt": 200.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1405",
+     "idt": "21-09-2026",
+     "val": 109935.0,
+     "irn": "76d8ec31824255abff152e3d8f89f71917ab276ae691c09e6a0db1354bc2b7f9",
+     "irngendate": "21-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "37",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 104700.0,
+        "iamt": 5235.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1435",
+     "idt": "24-09-2026",
+     "val": 18270.0,
+     "irn": "1163bc0416810ab582fe5001c21b78cc77bb80668f95d5646b7b79b2a6bbc3b6",
+     "irngendate": "24-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "37",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 17400.0,
+        "iamt": 870.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1440",
+     "idt": "24-09-2026",
+     "val": 16166.0,
+     "irn": "dcc060469edfa8364b556b568c46b1fe8dba62268bb8f8d1c4ee4ad6cad2849d",
+     "irngendate": "24-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "37",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 13700.0,
+        "iamt": 2466.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "33ZZCCS7631D1ZK",
+   "inv": [
+    {
+     "inum": "NK/26-27/1410",
+     "idt": "21-09-2026",
+     "val": 16170.0,
+     "irn": "0d95533e60d362223969425e5ec2a659c47c1125d1ff0a0a050b80e9577a06be",
+     "irngendate": "21-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "33",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 15400.0,
+        "iamt": 770.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1473",
+     "idt": "28-09-2026",
+     "val": 60165.0,
+     "irn": "bc11a3778f02599cd38b60f6dba0272b97ddd76352aeb1bac9504a5ad3437265",
+     "irngendate": "28-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "33",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 57300.0,
+        "iamt": 2865.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "29ZZLPL2677T1ZF",
+   "inv": [
+    {
+     "inum": "NK/26-27/1433",
+     "idt": "24-09-2026",
+     "val": 13216.0,
+     "irn": "10465f248e95945d780d2a744134095444d51560224d2d905865384dfd149ac7",
+     "irngendate": "24-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 11200.0,
+        "iamt": 0.0,
+        "camt": 1008.0,
+        "samt": 1008.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1478",
+     "idt": "28-09-2026",
+     "val": 12862.0,
+     "irn": "539ee0fde7a34ec481b629ed2a3c43be9027ef636337abec7c86c7a07a948849",
+     "irngendate": "28-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "29",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 10900.0,
+        "iamt": 0.0,
+        "camt": 981.0,
+        "samt": 981.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ctin": "27ZZKCF7120X1ZL",
+   "inv": [
+    {
+     "inum": "NK/26-27/1460",
+     "idt": "26-09-2026",
+     "val": 43050.0,
+     "irn": "08f882c9041876872643cf9cc963a86fd78acea0896cca3ecba1b5f1c92e57b4",
+     "irngendate": "26-09-2026",
+     "srctyp": "E-Invoice",
+     "pos": "27",
+     "rchrg": "N",
+     "inv_typ": "R",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 41000.0,
+        "iamt": 2050.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "b2cl": [
+  {
+   "pos": "33",
+   "inv": [
+    {
+     "inum": "NK/26-27/1267",
+     "idt": "07-09-2026",
+     "val": 130862.0,
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 110900.0,
+        "iamt": 19962.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1352",
+     "idt": "16-09-2026",
+     "val": 164610.0,
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 139500.0,
+        "iamt": 25110.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pos": "27",
+   "inv": [
+    {
+     "inum": "NK/26-27/1427",
+     "idt": "23-09-2026",
+     "val": 134874.0,
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 114300.0,
+        "iamt": 20574.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "b2cs": [
+  {
+   "sply_ty": "INTER",
+   "pos": "27",
+   "typ": "OE",
+   "rt": 18,
+   "txval": 20800.0,
+   "iamt": 3744.0,
+   "camt": 0.0,
+   "samt": 0.0,
+   "csamt": 0
+  },
+  {
+   "sply_ty": "INTRA",
+   "pos": "29",
+   "typ": "OE",
+   "rt": 18,
+   "txval": 125200.0,
+   "iamt": 0.0,
+   "camt": 11268.0,
+   "samt": 11268.0,
+   "csamt": 0
+  },
+  {
+   "sply_ty": "INTER",
+   "pos": "32",
+   "typ": "OE",
+   "rt": 18,
+   "txval": 87400.0,
+   "iamt": 15732.0,
+   "camt": 0.0,
+   "samt": 0.0,
+   "csamt": 0
+  },
+  {
+   "sply_ty": "INTRA",
+   "pos": "29",
+   "typ": "OE",
+   "rt": 5,
+   "txval": 94000.0,
+   "iamt": 0.0,
+   "camt": 2350.0,
+   "samt": 2350.0,
+   "csamt": 0
+  },
+  {
+   "sply_ty": "INTER",
+   "pos": "27",
+   "typ": "OE",
+   "rt": 5,
+   "txval": 79000.0,
+   "iamt": 3950.0,
+   "camt": 0.0,
+   "samt": 0.0,
+   "csamt": 0
+  },
+  {
+   "sply_ty": "INTER",
+   "pos": "33",
+   "typ": "OE",
+   "rt": 5,
+   "txval": 30700.0,
+   "iamt": 1535.0,
+   "camt": 0.0,
+   "samt": 0.0,
+   "csamt": 0
+  },
+  {
+   "sply_ty": "INTER",
+   "pos": "33",
+   "typ": "OE",
+   "rt": 18,
+   "txval": 43400.0,
+   "iamt": 7812.0,
+   "camt": 0.0,
+   "samt": 0.0,
+   "csamt": 0
+  },
+  {
+   "sply_ty": "INTER",
+   "pos": "32",
+   "typ": "OE",
+   "rt": 5,
+   "txval": 18000.0,
+   "iamt": 900.0,
+   "camt": 0.0,
+   "samt": 0.0,
+   "csamt": 0
+  }
+ ],
+ "exp": [
+  {
+   "exp_typ": "WOPAY",
+   "inv": [
+    {
+     "inum": "NK/26-27/1241",
+     "idt": "05-09-2026",
+     "val": 81800.0,
+     "irn": "80666d2b4b16182f8f58940945646dbea4b5b193037a3083977a2c5d85579e00",
+     "irngendate": "05-09-2026",
+     "srctyp": "E-Invoice",
+     "itms": [
+      {
+       "txval": 81800.0,
+       "rt": 0,
+       "iamt": 0,
+       "csamt": 0
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1316",
+     "idt": "12-09-2026",
+     "val": 88100.0,
+     "irn": "fd8198a7253f2574b85010b37373918d23c7c749e6e93cba075426c263d125a7",
+     "irngendate": "12-09-2026",
+     "srctyp": "E-Invoice",
+     "itms": [
+      {
+       "txval": 88100.0,
+       "rt": 0,
+       "iamt": 0,
+       "csamt": 0
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1391",
+     "idt": "20-09-2026",
+     "val": 68300.0,
+     "irn": "a66ee7b38d7ac226ede1a2098eb4a45091616fd219061e16cb786c3145cb267b",
+     "irngendate": "20-09-2026",
+     "srctyp": "E-Invoice",
+     "itms": [
+      {
+       "txval": 68300.0,
+       "rt": 0,
+       "iamt": 0,
+       "csamt": 0
+      }
+     ]
+    },
+    {
+     "inum": "NK/26-27/1466",
+     "idt": "27-09-2026",
+     "val": 98700.0,
+     "irn": "6694cbb58af95beb33b102f30a810d18e30780589288442fd5f5c5ff6d151dd9",
+     "irngendate": "27-09-2026",
+     "srctyp": "E-Invoice",
+     "itms": [
+      {
+       "txval": 98700.0,
+       "rt": 0,
+       "iamt": 0,
+       "csamt": 0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cdnr": [
+  {
+   "ctin": "07ZZBPN8262W1ZM",
+   "nt": [
+    {
+     "ntty": "C",
+     "nt_num": "CN/26-27/041",
+     "nt_dt": "09-09-2026",
+     "val": 6405.0,
+     "pos": "07",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 6100.0,
+        "iamt": 305.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ],
+     "irn": "4668b718b61a99643a10fe6c2954d5d7383dc9bfea5696fa0048100e8d512ecc",
+     "irngendate": "09-09-2026",
+     "srctyp": "E-Invoice",
+     "rchrg": "N",
+     "inv_typ": "R"
+    }
+   ]
+  },
+  {
+   "ctin": "29ZZKCS5305S1ZF",
+   "nt": [
+    {
+     "ntty": "C",
+     "nt_num": "CN/26-27/042",
+     "nt_dt": "12-09-2026",
+     "val": 8505.0,
+     "pos": "29",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 8100.0,
+        "iamt": 0.0,
+        "camt": 202.5,
+        "samt": 202.5,
+        "csamt": 0
+       }
+      }
+     ],
+     "irn": "ff67d4ff440260a23055bdbbf84e1735390e4c7274be6fbba1b192461bd6604f",
+     "irngendate": "12-09-2026",
+     "srctyp": "E-Invoice",
+     "rchrg": "N",
+     "inv_typ": "R"
+    }
+   ]
+  },
+  {
+   "ctin": "24ZZAPK7198J1ZB",
+   "nt": [
+    {
+     "ntty": "C",
+     "nt_num": "CN/26-27/043",
+     "nt_dt": "08-09-2026",
+     "val": 2006.0,
+     "pos": "24",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 1700.0,
+        "iamt": 306.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ],
+     "irn": "884bbe4fe9f6f6feeb50a5840f90fc2a9d98a2f142f44eac5b08975ef2af0f69",
+     "irngendate": "08-09-2026",
+     "srctyp": "E-Invoice",
+     "rchrg": "N",
+     "inv_typ": "R"
+    }
+   ]
+  },
+  {
+   "ctin": "29ZZJCP5639B1Z5",
+   "nt": [
+    {
+     "ntty": "C",
+     "nt_num": "CN/26-27/044",
+     "nt_dt": "14-09-2026",
+     "val": 4602.0,
+     "pos": "29",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 3900.0,
+        "iamt": 0.0,
+        "camt": 351.0,
+        "samt": 351.0,
+        "csamt": 0
+       }
+      }
+     ],
+     "irn": "6d9a5bf6f541f78881e9075fdca386f9157af7dd4dd7e184244fe0420787e201",
+     "irngendate": "14-09-2026",
+     "srctyp": "E-Invoice",
+     "rchrg": "N",
+     "inv_typ": "R"
+    }
+   ]
+  },
+  {
+   "ctin": "33ZZUFI8487N1Z5",
+   "nt": [
+    {
+     "ntty": "C",
+     "nt_num": "CN/26-27/045",
+     "nt_dt": "16-09-2026",
+     "val": 2124.0,
+     "pos": "33",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 1800.0,
+        "iamt": 324.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ],
+     "irn": "84117b737c483fec11f09b03a2e85a8aaac75dce67c74263eb308f00401cbdba",
+     "irngendate": "16-09-2026",
+     "srctyp": "E-Invoice",
+     "rchrg": "N",
+     "inv_typ": "R"
+    }
+   ]
+  },
+  {
+   "ctin": "36ZZHPY6738C1Z8",
+   "nt": [
+    {
+     "ntty": "C",
+     "nt_num": "CN/26-27/046",
+     "nt_dt": "17-09-2026",
+     "val": 14280.0,
+     "pos": "36",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 13600.0,
+        "iamt": 680.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ],
+     "irn": "6ee42d9cb888c4607eeea8d92907d1ef3e75c64c29f5361bc3e43ac6ef7fc357",
+     "irngendate": "17-09-2026",
+     "srctyp": "E-Invoice",
+     "rchrg": "N",
+     "inv_typ": "R"
+    }
+   ]
+  },
+  {
+   "ctin": "29ZZJCO9794W1ZJ",
+   "nt": [
+    {
+     "ntty": "C",
+     "nt_num": "CN/26-27/047",
+     "nt_dt": "19-09-2026",
+     "val": 7906.0,
+     "pos": "29",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 6700.0,
+        "iamt": 0.0,
+        "camt": 603.0,
+        "samt": 603.0,
+        "csamt": 0
+       }
+      }
+     ],
+     "irn": "e4369607043b6967c245c6f515e0cdaf5db38fb63c180a95963da0b607703a48",
+     "irngendate": "19-09-2026",
+     "srctyp": "E-Invoice",
+     "rchrg": "N",
+     "inv_typ": "R"
+    }
+   ]
+  },
+  {
+   "ctin": "29ZZLCC6347F1Z9",
+   "nt": [
+    {
+     "ntty": "C",
+     "nt_num": "CN/26-27/048",
+     "nt_dt": "21-09-2026",
+     "val": 2596.0,
+     "pos": "29",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 2200.0,
+        "iamt": 0.0,
+        "camt": 198.0,
+        "samt": 198.0,
+        "csamt": 0
+       }
+      }
+     ],
+     "irn": "89161866fdee7bef77a6fa50fe4e44d8b19422390b6463acc934128246e7f503",
+     "irngendate": "21-09-2026",
+     "srctyp": "E-Invoice",
+     "rchrg": "N",
+     "inv_typ": "R"
+    }
+   ]
+  },
+  {
+   "ctin": "07ZZDFU1861Z1Z1",
+   "nt": [
+    {
+     "ntty": "C",
+     "nt_num": "CN/26-27/049",
+     "nt_dt": "26-09-2026",
+     "val": 22155.0,
+     "pos": "07",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 21100.0,
+        "iamt": 1055.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ],
+     "irn": "4b96640a3c00d5753b734f8bdfb8ce7549344304f1a58cd1ca10bd288ceee7eb",
+     "irngendate": "26-09-2026",
+     "srctyp": "E-Invoice",
+     "rchrg": "N",
+     "inv_typ": "R"
+    }
+   ]
+  },
+  {
+   "ctin": "27ZZQCQ8172H1ZN",
+   "nt": [
+    {
+     "ntty": "C",
+     "nt_num": "CN/26-27/050",
+     "nt_dt": "30-09-2026",
+     "val": 20265.0,
+     "pos": "27",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 5,
+        "txval": 19300.0,
+        "iamt": 965.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ],
+     "irn": "f4b92facac808b410c949cf8bdf625293b14bb48e6dc258094056d282fc7ca5f",
+     "irngendate": "30-09-2026",
+     "srctyp": "E-Invoice",
+     "rchrg": "N",
+     "inv_typ": "R"
+    }
+   ]
+  },
+  {
+   "ctin": "36ZZBCE2471U1ZY",
+   "nt": [
+    {
+     "ntty": "C",
+     "nt_num": "CN/26-27/051",
+     "nt_dt": "30-09-2026",
+     "val": 24544.0,
+     "pos": "36",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 20800.0,
+        "iamt": 3744.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ],
+     "irn": "16fcd716af9b20e89a373a0188b77d70217c2238a3e84380aeca215990cb3a8f",
+     "irngendate": "30-09-2026",
+     "srctyp": "E-Invoice",
+     "rchrg": "N",
+     "inv_typ": "R"
+    }
+   ]
+  },
+  {
+   "ctin": "29ZZRCL3834E1Z2",
+   "nt": [
+    {
+     "ntty": "C",
+     "nt_num": "CN/26-27/052",
+     "nt_dt": "30-09-2026",
+     "val": 1180.0,
+     "pos": "29",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 1000.0,
+        "iamt": 0.0,
+        "camt": 90.0,
+        "samt": 90.0,
+        "csamt": 0
+       }
+      }
+     ],
+     "irn": "f0b889ad887b733502a43633cd84b742fb551c72bfb52b4f82424acc8f19d842",
+     "irngendate": "30-09-2026",
+     "srctyp": "E-Invoice",
+     "rchrg": "N",
+     "inv_typ": "R"
+    }
+   ]
+  },
+  {
+   "ctin": "27ZZKCT1303G1ZH",
+   "nt": [
+    {
+     "ntty": "C",
+     "nt_num": "CN/26-27/053",
+     "nt_dt": "30-09-2026",
+     "val": 2360.0,
+     "pos": "27",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 2000.0,
+        "iamt": 360.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0
+       }
+      }
+     ],
+     "irn": "5a213631f4504331fe6cfcc7a38b0c4d1ae56f50a6bae82a32881928527a6e60",
+     "irngendate": "30-09-2026",
+     "srctyp": "E-Invoice",
+     "rchrg": "N",
+     "inv_typ": "R"
+    }
+   ]
+  },
+  {
+   "ctin": "29ZZLPO7192M1ZM",
+   "nt": [
+    {
+     "ntty": "C",
+     "nt_num": "CN/26-27/054",
+     "nt_dt": "30-09-2026",
+     "val": 3776.0,
+     "pos": "29",
+     "itms": [
+      {
+       "num": 1,
+       "itm_det": {
+        "rt": 18,
+        "txval": 3200.0,
+        "iamt": 0.0,
+        "camt": 288.0,
+        "samt": 288.0,
+        "csamt": 0
+       }
+      }
+     ],
+     "irn": "beebe488cecf4d805ab5465d0c5985dfc189bac43cbd08e2dc188df7cc2b33a5",
+     "irngendate": "30-09-2026",
+     "srctyp": "E-Invoice",
+     "rchrg": "N",
+     "inv_typ": "R"
+    }
+   ]
+  }
+ ],
+ "cdnur": [],
+ "hsn": {
+  "data": [
+   {
+    "num": 1,
+    "hsn_sc": "85167920",
+    "uqc": "NOS",
+    "qty": 0,
+    "rt": 18,
+    "val": 1526212.0,
+    "txval": 1293400.0,
+    "iamt": 154008.0,
+    "camt": 39402.0,
+    "samt": 39402.0,
+    "csamt": 0
+   },
+   {
+    "num": 2,
+    "hsn_sc": "85094010",
+    "uqc": "NOS",
+    "qty": 0,
+    "rt": 18,
+    "val": 2760256.0,
+    "txval": 2339200.0,
+    "iamt": 216864.0,
+    "camt": 102096.0,
+    "samt": 102096.0,
+    "csamt": 0
+   },
+   {
+    "num": 3,
+    "hsn_sc": "85166000",
+    "uqc": "NOS",
+    "qty": 0,
+    "rt": 18,
+    "val": 2349852.0,
+    "txval": 1991400.0,
+    "iamt": 257022.0,
+    "camt": 50715.0,
+    "samt": 50715.0,
+    "csamt": 0
+   },
+   {
+    "num": 4,
+    "hsn_sc": "73239390",
+    "uqc": "NOS",
+    "qty": 0,
+    "rt": 5,
+    "val": 1804740.0,
+    "txval": 1718800.0,
+    "iamt": 48575.0,
+    "camt": 18682.5,
+    "samt": 18682.5,
+    "csamt": 0
+   },
+   {
+    "num": 5,
+    "hsn_sc": "76151030",
+    "uqc": "NOS",
+    "qty": 0,
+    "rt": 5,
+    "val": 1846740.0,
+    "txval": 1758800.0,
+    "iamt": 52740.0,
+    "camt": 17600.0,
+    "samt": 17600.0,
+    "csamt": 0
+   },
+   {
+    "num": 6,
+    "hsn_sc": "998719",
+    "uqc": "NOS",
+    "qty": 0,
+    "rt": 18,
+    "val": 488284.0,
+    "txval": 413800.0,
+    "iamt": 43128.0,
+    "camt": 15678.0,
+    "samt": 15678.0,
+    "csamt": 0
+   },
+   {
+    "num": 7,
+    "hsn_sc": "85094010",
+    "uqc": "NOS",
+    "qty": 0,
+    "rt": 0,
+    "val": 180500.0,
+    "txval": 180500.0,
+    "iamt": 0.0,
+    "camt": 0.0,
+    "samt": 0.0,
+    "csamt": 0
+   },
+   {
+    "num": 8,
+    "hsn_sc": "76151030",
+    "uqc": "NOS",
+    "qty": 0,
+    "rt": 0,
+    "val": 88100.0,
+    "txval": 88100.0,
+    "iamt": 0.0,
+    "camt": 0.0,
+    "samt": 0.0,
+    "csamt": 0
+   },
+   {
+    "num": 9,
+    "hsn_sc": "73239390",
+    "uqc": "NOS",
+    "qty": 0,
+    "rt": 0,
+    "val": 68300.0,
+    "txval": 68300.0,
+    "iamt": 0.0,
+    "camt": 0.0,
+    "samt": 0.0,
+    "csamt": 0
+   }
+  ]
+ }
+}

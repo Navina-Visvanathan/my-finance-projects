@@ -1,0 +1,218 @@
+Document Number,Document Date,Document Type,Supplier Name,Supplier GSTIN,Place Of Supply,HSN,Ledger,Rate,Taxable Value,IGST,CGST,SGST,Cess,Invoice Value,Reverse Charge,Original Number,Payment Date
+AE/24-25/918,2025-03-12,Invoice,Anjali Electricals & Co,33ZZZFA1937M1ZT,29-Karnataka,85015190,Motors and coils,18,42000.0,7560.0,0.0,0.0,0.0,49560.0,N,,2025-04-20
+DE/25-26/943,2026-03-05,Invoice,Dhruva Electricals Pvt Ltd,29ZZUCD3975V1ZY,29-Karnataka,85015190,Motors and coils,18,38000.0,0.0,3420.0,3420.0,0.0,44840.0,N,,
+IM/25-26/895,2026-03-18,Invoice,Ishaan Metals Pvt Ltd,33ZZWCI9562R1Z7,29-Karnataka,76061200,Raw material aluminium,18,51500.0,9270.0,0.0,0.0,0.0,60770.0,N,,
+AE/26-27/139,2026-09-01,Invoice,Anjali Electricals & Co,33ZZZFA1937M1ZT,29-Karnataka,85015190,Motors and coils,18,31400.0,5652.0,0.0,0.0,0.0,37052.0,N,,2026-09-24
+DS/26-27/472,2026-09-01,Invoice,Dhruva Steels & Co,29ZZXFD9463U1ZO,29-Karnataka,72193590,Raw material steel,18,37300.0,0.0,3357.0,3357.0,0.0,44014.0,N,,2026-09-06
+JM/26-27/139,2026-09-01,Invoice,Jupiter Metals Pvt Ltd,36ZZECJ9045D1ZH,29-Karnataka,76061200,Raw material aluminium,18,3400.0,0.0,306.0,306.0,0.0,4012.0,N,,2026-09-25
+KS/26-27/193,2026-09-01,Invoice,Kalyan Steels & Co,29ZZTFK8604Q1Z4,29-Karnataka,72193590,Raw material steel,18,10500.0,0.0,945.0,945.0,0.0,12390.0,N,,
+MIE/09/26,2026-09-01,Invoice,Marigold Industrial Estates Pvt Ltd,29ZZCCM2296J1ZZ,29-Karnataka,997212,Factory rent,18,120000.0,0.0,10800.0,10800.0,0.0,141600.0,N,,2026-09-05
+PC/26-27/467,2026-09-01,Invoice,Pavan Components Pvt Ltd,27ZZTCP2562W1Z0,29-Karnataka,85099000,Bought out parts,18,26200.0,4716.0,0.0,0.0,0.0,30916.0,N,,
+PE/26-27/234,2026-09-01,Invoice,Pavan Electricals Pvt Ltd,33ZZQCP3215V1ZK,29-Karnataka,85015190,Motors and coils,18,14500.0,2610.0,0.0,0.0,0.0,17110.0,N,,2026-09-14
+PE/26-27/264,2026-09-01,Invoice,Pavan Electricals Pvt Ltd,33ZZQCP3215V1ZK,29-Karnataka,85015190,Motors and coils,18,13700.0,2466.0,0.0,0.0,0.0,16166.0,N,,2026-09-27
+OE/26-27/374,2026-09-02,Invoice,Omkar Electricals & Co,29ZZLFO2334J1ZV,29-Karnataka,85015190,Motors and coils,18,7500.0,0.0,675.0,675.0,0.0,8850.0,N,,
+OP/26-27/615,2026-09-02,Invoice,Omkar Packagings Pvt Ltd,29ZZMCO3479U1ZY,29-Karnataka,48191010,Packing material,5,13200.0,0.0,330.0,330.0,0.0,13860.0,N,,2026-09-17
+CC/26-27/611,2026-09-03,Invoice,Cauvery Components & Co,29ZZMFC8556L1ZI,29-Karnataka,85099000,Bought out parts,18,29800.0,0.0,2682.0,2682.0,0.0,35164.0,N,,2026-09-27
+GP/26-27/236,2026-09-03,Invoice,Gokul Packagings & Co,29ZZYFG7441A1ZZ,29-Karnataka,48191010,Packing material,5,31600.0,0.0,790.0,790.0,0.0,33180.0,N,,
+PC/26-27/480,2026-09-03,Invoice,Pavan Components Pvt Ltd,27ZZTCP2562W1Z0,29-Karnataka,85099000,Bought out parts,18,25000.0,4500.0,0.0,0.0,0.0,29500.0,N,,2026-09-27
+PE/26-27/272,2026-09-03,Invoice,Pavan Electricals Pvt Ltd,33ZZQCP3215V1ZK,29-Karnataka,85015190,Motors and coils,18,11800.0,2124.0,0.0,0.0,0.0,13924.0,N,,
+SM/26-27/473,2026-09-03,Invoice,Shakthi Metals Pvt Ltd,24ZZPCS8450E1Z1,29-Karnataka,76061200,Raw material aluminium,18,33800.0,6084.0,0.0,0.0,0.0,39884.0,N,,2026-10-02
+SMR/2200,2026-09-03,Invoice,Sri Manjunatha Roadlines,29ZZWFS7963F1Z4,29-Karnataka,996511,Freight inward,5,12000.0,0.0,300.0,300.0,0.0,12000.0,Y,,2026-09-12
+SGI/887120,2026-09-03,Invoice,Suraksha General Insurance Ltd,29ZZNCS1157Q1ZE,29-Karnataka,997133,Staff health insurance,18,64000.0,0.0,5760.0,5760.0,0.0,75520.0,N,,2026-09-03
+TC/26-27/183,2026-09-03,Invoice,Tunga Components Pvt Ltd,33ZZBCT6592G1Z4,29-Karnataka,85099000,Bought out parts,18,31000.0,5580.0,0.0,0.0,0.0,36580.0,N,,2026-09-21
+CM/26-27/857,2026-09-04,Invoice,Cauvery Metals Pvt Ltd,29ZZYCC7670F1ZS,29-Karnataka,76061200,Raw material aluminium,18,16900.0,0.0,1521.0,1521.0,0.0,19942.0,N,,2026-09-29
+CM/26-27/868,2026-09-04,Invoice,Cauvery Metals Pvt Ltd,29ZZYCC7670F1ZS,29-Karnataka,76061200,Raw material aluminium,18,10800.0,0.0,972.0,972.0,0.0,12744.0,N,,2026-09-11
+EM/26-27/810,2026-09-04,Invoice,Eshwar Metals & Co,24ZZQFE7591G1ZW,29-Karnataka,76061200,Raw material aluminium,18,14500.0,2610.0,0.0,0.0,0.0,17110.0,N,,
+EP/26-27/589,2026-09-04,Invoice,Eshwar Plastics & Co,27ZZHFE1516C1ZU,29-Karnataka,39269099,Plastic parts,18,36500.0,6570.0,0.0,0.0,0.0,43070.0,N,,2026-09-21
+HP/26-27/199,2026-09-04,Invoice,Hema Plastics Pvt Ltd,27ZZTCH6625V1Z6,29-Karnataka,39269099,Plastic parts,18,3000.0,540.0,0.0,0.0,0.0,3540.0,N,,2026-09-11
+HP/26-27/200,2026-09-04,Invoice,Hema Plastics Pvt Ltd,27ZZTCH6625V1Z6,29-Karnataka,39269099,Plastic parts,18,32200.0,5796.0,0.0,0.0,0.0,37996.0,N,,2026-09-29
+IM/26-27/819,2026-09-04,Invoice,Ishaan Metals Pvt Ltd,33ZZWCI9562R1Z7,29-Karnataka,76061200,Raw material aluminium,18,34800.0,6264.0,0.0,0.0,0.0,41064.0,N,,
+OP/26-27/643,2026-09-04,Invoice,Omkar Packagings Pvt Ltd,29ZZMCO3479U1ZY,29-Karnataka,48191010,Packing material,5,25800.0,0.0,645.0,645.0,0.0,27090.0,N,,
+266A,2026-09-04,Invoice,Pavan Electricals Pvt Ltd,33ZZQCP3215V1ZK,29-Karnataka,85015190,Motors and coils,18,15300.0,2754.0,0.0,0.0,0.0,18054.0,N,,2026-09-18
+SM/26-27/437,2026-09-04,Invoice,Shakthi Metals Pvt Ltd,24ZZPCS8450E1Z1,29-Karnataka,76061200,Raw material aluminium,18,4900.0,882.0,0.0,0.0,0.0,5782.0,N,,2026-09-16
+CP/26-27/187,2026-09-05,Invoice,Cauvery Packagings & Co,33ZZCFC5838M1Z6,29-Karnataka,48191010,Packing material,5,29200.0,1460.0,0.0,0.0,0.0,30660.0,N,,2026-09-23
+IS/26-27/161,2026-09-05,Invoice,Ishaan Steels & Co,27ZZTFI8396H1ZC,29-Karnataka,72193590,Raw material steel,18,10300.0,1854.0,0.0,0.0,0.0,12154.0,N,,2026-09-23
+JM/26-27/146,2026-09-05,Invoice,Jupiter Metals Pvt Ltd,36ZZECJ9045D1ZH,29-Karnataka,76061200,Raw material aluminium,18,29800.0,5364.0,0.0,0.0,0.0,35164.0,N,,2026-10-02
+JM/26-27/154,2026-09-05,Invoice,Jupiter Metals Pvt Ltd,36ZZECJ9045D1ZH,29-Karnataka,76061200,Raw material aluminium,18,15400.0,2772.0,0.0,0.0,0.0,18172.0,N,,2026-09-24
+KC/26-27/685,2026-09-05,Invoice,Kalyan Components & Co,27ZZQFK1951U1Z7,29-Karnataka,85099000,Bought out parts,18,12800.0,2304.0,0.0,0.0,0.0,15104.0,N,,2026-09-18
+OP/26-27/636,2026-09-05,Invoice,Omkar Packagings Pvt Ltd,29ZZMCO3479U1ZY,29-Karnataka,48191010,Packing material,5,22900.0,0.0,572.5,572.5,0.0,24045.0,N,,2026-10-04
+OP/26-27/640,2026-09-05,Invoice,Omkar Packagings Pvt Ltd,29ZZMCO3479U1ZY,29-Karnataka,48191010,Packing material,5,9500.0,0.0,237.5,237.5,0.0,9975.0,N,,2026-09-23
+PE/26-27/265,2026-09-05,Invoice,Pavan Electricals Pvt Ltd,33ZZQCP3215V1ZK,29-Karnataka,85015190,Motors and coils,18,11400.0,2052.0,0.0,0.0,0.0,13452.0,N,,2026-10-04
+TE/26-27/901,2026-09-05,Invoice,Tunga Electricals & Co,29ZZSFT3196V1ZH,29-Karnataka,85015190,Motors and coils,18,10300.0,0.0,927.0,927.0,0.0,12154.0,N,,2026-09-23
+ET/26-27/727,2026-09-06,Invoice,Eshwar Traders Pvt Ltd,24ZZXCE9826S1Z8,29-Karnataka,73181500,Stores and spares,18,16400.0,2952.0,0.0,0.0,0.0,19352.0,N,,2026-09-19
+GP/26-27/245,2026-09-06,Invoice,Gokul Packagings & Co,29ZZYFG7441A1ZZ,29-Karnataka,48191010,Packing material,5,17000.0,0.0,425.0,425.0,0.0,17850.0,N,,2026-09-17
+GP/26-27/248,2026-09-06,Invoice,Gokul Packagings & Co,29ZZYFG7441A1ZZ,29-Karnataka,48191010,Packing material,5,27900.0,0.0,697.5,697.5,0.0,29295.0,N,,2026-09-27
+NP/26-27/825,2026-09-06,Invoice,Nethra Packagings & Co,36ZZBFN3811F1ZK,29-Karnataka,48191010,Packing material,5,29800.0,1490.0,0.0,0.0,0.0,31290.0,N,,2026-09-19
+PE/26-27/247,2026-09-06,Invoice,Pavan Electricals Pvt Ltd,33ZZQCP3215V1ZK,29-Karnataka,85015190,Motors and coils,18,24500.0,4410.0,0.0,0.0,0.0,28910.0,N,,
+PS/26-27/858,2026-09-06,Invoice,Pavan Steels Pvt Ltd,29ZZVCP8516G1ZL,29-Karnataka,72193590,Raw material steel,18,10100.0,0.0,909.0,909.0,0.0,11918.0,N,,
+UP/26-27/756,2026-09-06,Invoice,Uttam Packagings Pvt Ltd,36ZZVCU9706D1ZP,29-Karnataka,48191010,Packing material,5,6500.0,325.0,0.0,0.0,0.0,6825.0,N,,2026-10-05
+CM/26-27/874,2026-09-07,Invoice,Cauvery Metals Pvt Ltd,29ZZYCC7670F1ZS,29-Karnataka,76061200,Raw material aluminium,18,8800.0,0.0,792.0,792.0,0.0,10384.0,N,,
+KGC/2213,2026-09-07,Invoice,Konkan Goods Carriers,27ZZPFK3596L1ZD,29-Karnataka,996511,Freight inward,5,27500.0,1375.0,0.0,0.0,0.0,27500.0,Y,,2026-09-15
+ET/26-27/748,2026-09-08,Invoice,Eshwar Traders Pvt Ltd,24ZZXCE9826S1Z8,29-Karnataka,73181500,Stores and spares,18,32200.0,5796.0,0.0,0.0,0.0,37996.0,N,,2026-09-26
+IS/26-27/177,2026-09-08,Invoice,Ishaan Steels & Co,27ZZTFI8396H1ZC,29-Karnataka,72193590,Raw material steel,18,18800.0,3384.0,0.0,0.0,0.0,22184.0,N,,2026-10-07
+KS/26-27/206,2026-09-08,Invoice,Kalyan Steels & Co,29ZZTFK8604Q1Z4,29-Karnataka,72193590,Raw material steel,18,25900.0,0.0,2331.0,2331.0,0.0,30562.0,N,,2026-09-24
+OE/26-27/370,2026-09-08,Invoice,Omkar Electricals & Co,29ZZLFO2334J1ZV,29-Karnataka,85015190,Motors and coils,18,28300.0,0.0,2547.0,2547.0,0.0,33394.0,N,,
+PC/26-27/466,2026-09-08,Invoice,Pavan Components Pvt Ltd,27ZZTCP2562W1Z0,29-Karnataka,85099000,Bought out parts,18,6000.0,1080.0,0.0,0.0,0.0,7080.0,N,,2026-10-03
+PS/26-27/838,2026-09-08,Invoice,Pavan Steels Pvt Ltd,29ZZVCP8516G1ZL,29-Karnataka,72193590,Raw material steel,18,10600.0,0.0,954.0,954.0,0.0,12508.0,N,,2026-09-13
+PS/26-27/872,2026-09-08,Invoice,Pavan Steels Pvt Ltd,29ZZVCP8516G1ZL,29-Karnataka,72193590,Raw material steel,18,28000.0,0.0,2520.0,2520.0,0.0,33040.0,N,,2026-09-29
+SM/26-27/458,2026-09-08,Invoice,Shakthi Metals Pvt Ltd,24ZZPCS8450E1Z1,29-Karnataka,76061200,Raw material aluminium,18,4900.0,882.0,0.0,0.0,0.0,5782.0,N,,2026-09-27
+SM/26-27/467,2026-09-08,Invoice,Shakthi Metals Pvt Ltd,24ZZPCS8450E1Z1,29-Karnataka,76061200,Raw material aluminium,18,28300.0,5094.0,0.0,0.0,0.0,33394.0,N,,2026-09-15
+TT/26-27/686,2026-09-08,Invoice,Tunga Traders Pvt Ltd,24ZZCCT6150J1Z9,29-Karnataka,73181500,Stores and spares,18,24400.0,4392.0,0.0,0.0,0.0,28792.0,N,,2026-09-24
+AE/26-27/152,2026-09-09,Invoice,Anjali Electricals & Co,33ZZZFA1937M1ZT,29-Karnataka,85015190,Motors and coils,18,13500.0,2430.0,0.0,0.0,0.0,15930.0,N,,2026-09-22
+CC/26-27/594,2026-09-09,Invoice,Cauvery Components & Co,29ZZMFC8556L1ZI,29-Karnataka,85099000,Bought out parts,18,30000.0,0.0,2700.0,2700.0,0.0,35400.0,N,,2026-09-27
+169B,2026-09-09,Invoice,Cauvery Packagings & Co,33ZZCFC5838M1Z6,29-Karnataka,48191010,Packing material,5,15100.0,755.0,0.0,0.0,0.0,15855.0,N,,
+GP/26-27/231,2026-09-09,Invoice,Gokul Packagings & Co,29ZZYFG7441A1ZZ,29-Karnataka,48191010,Packing material,5,3500.0,0.0,87.5,87.5,0.0,3675.0,N,,
+HP/CN/75,2026-09-09,Credit Note,Hema Plastics Pvt Ltd,27ZZTCH6625V1Z6,29-Karnataka,39269099,Plastic parts,18,500.0,90.0,0.0,0.0,0.0,590.0,N,HP/26-27/199,
+NC/26-27/743,2026-09-09,Invoice,Nethra Components Pvt Ltd,27ZZSCN6037Y1ZX,29-Karnataka,85099000,Bought out parts,18,5700.0,1026.0,0.0,0.0,0.0,6726.0,N,,
+SM/26-27/453,2026-09-09,Invoice,Shakthi Metals Pvt Ltd,24ZZPCS8450E1Z1,29-Karnataka,76061200,Raw material aluminium,18,14100.0,2538.0,0.0,0.0,0.0,16638.0,N,,2026-09-27
+SAC/4471,2026-09-09,Invoice,Speedline Auto Care,29ZZXFS6886J1ZQ,29-Karnataka,998714,Motor car repairs,18,18500.0,0.0,1665.0,1665.0,0.0,21830.0,N,,2026-09-20
+TE/26-27/893,2026-09-09,Invoice,Tunga Electricals & Co,29ZZSFT3196V1ZH,29-Karnataka,85015190,Motors and coils,18,15800.0,0.0,1422.0,1422.0,0.0,18644.0,N,,2026-09-16
+EM/26-27/802,2026-09-10,Invoice,Eshwar Metals & Co,24ZZQFE7591G1ZW,29-Karnataka,76061200,Raw material aluminium,18,12500.0,2250.0,0.0,0.0,0.0,14750.0,N,,
+ET/26-27/733,2026-09-10,Invoice,Eshwar Traders Pvt Ltd,24ZZXCE9826S1Z8,29-Karnataka,73181500,Stores and spares,18,33300.0,5994.0,0.0,0.0,0.0,39294.0,N,,
+GP/26-27/222,2026-09-10,Invoice,Gokul Packagings & Co,29ZZYFG7441A1ZZ,29-Karnataka,48191010,Packing material,5,36800.0,0.0,920.0,920.0,0.0,38640.0,N,,2026-10-08
+HP/26-27/212,2026-09-10,Invoice,Hema Plastics Pvt Ltd,27ZZTCH6625V1Z6,29-Karnataka,39269099,Plastic parts,18,18700.0,3366.0,0.0,0.0,0.0,22066.0,N,,
+JM/CN/24,2026-09-10,Credit Note,Jupiter Metals Pvt Ltd,36ZZECJ9045D1ZH,29-Karnataka,76061200,Raw material aluminium,18,1500.0,270.0,0.0,0.0,0.0,1770.0,N,JM/26-27/154,
+JP/26-27/578,2026-09-10,Invoice,Jupiter Plastics Pvt Ltd,27ZZRCJ5452A1ZE,29-Karnataka,39269099,Plastic parts,18,9700.0,1746.0,0.0,0.0,0.0,11446.0,N,,2026-09-20
+JP/26-27/589,2026-09-10,Invoice,Jupiter Plastics Pvt Ltd,27ZZRCJ5452A1ZE,29-Karnataka,39269099,Plastic parts,18,10000.0,1800.0,0.0,0.0,0.0,11800.0,N,,2026-09-18
+OE/26-27/389,2026-09-10,Invoice,Omkar Electricals & Co,29ZZLFO2334J1ZV,29-Karnataka,85015190,Motors and coils,18,9700.0,0.0,873.0,873.0,0.0,11446.0,N,,2026-09-29
+PM/26-27/281,2026-09-10,Invoice,Pavan Metals Pvt Ltd,24ZZMCP1429B1ZO,29-Karnataka,76061200,Raw material aluminium,18,18200.0,3276.0,0.0,0.0,0.0,21476.0,N,,2026-09-28
+PS/26-27/847,2026-09-10,Invoice,Pavan Steels Pvt Ltd,29ZZVCP8516G1ZL,29-Karnataka,72193590,Raw material steel,18,25000.0,0.0,2250.0,2250.0,0.0,29500.0,N,,2026-10-01
+TT/26-27/664,2026-09-10,Invoice,Tunga Traders Pvt Ltd,24ZZCCT6150J1Z9,29-Karnataka,73181500,Stores and spares,18,14000.0,2520.0,0.0,0.0,0.0,16520.0,N,,2026-09-27
+CC/26-27/615,2026-09-11,Invoice,Cauvery Components & Co,29ZZMFC8556L1ZI,29-Karnataka,85099000,Bought out parts,18,4100.0,0.0,369.0,369.0,0.0,4838.0,N,,2026-10-08
+DS/26-27/464,2026-09-11,Invoice,Dhruva Steels & Co,29ZZXFD9463U1ZO,29-Karnataka,72193590,Raw material steel,18,30500.0,0.0,2745.0,2745.0,0.0,35990.0,N,,2026-09-26
+DS/26-27/474,2026-09-11,Invoice,Dhruva Steels & Co,29ZZXFD9463U1ZO,29-Karnataka,72193590,Raw material steel,18,29000.0,0.0,2610.0,2610.0,0.0,34220.0,N,,2026-10-03
+EP/26-27/590,2026-09-11,Invoice,Eshwar Plastics & Co,27ZZHFE1516C1ZU,29-Karnataka,39269099,Plastic parts,18,30300.0,5454.0,0.0,0.0,0.0,35754.0,N,,2026-09-28
+EP/26-27/590,2026-09-11,Invoice,Eshwar Plastics & Co,27ZZHFE1516C1ZU,29-Karnataka,39269099,Plastic parts,18,30300.0,5454.0,0.0,0.0,0.0,35754.0,N,,2026-09-28
+ET/26-27/720,2026-09-11,Invoice,Eshwar Traders Pvt Ltd,24ZZXCE9826S1Z8,29-Karnataka,73181500,Stores and spares,18,17200.0,3096.0,0.0,0.0,0.0,20296.0,N,,2026-09-25
+JP/26-27/586,2026-09-11,Invoice,Jupiter Plastics Pvt Ltd,27ZZRCJ5452A1ZE,29-Karnataka,39269099,Plastic parts,18,8100.0,1458.0,0.0,0.0,0.0,9558.0,N,,2026-10-08
+MES/556,2026-09-11,Invoice,Marina Expo Services Pvt Ltd,33ZZKCM9541Y1Z6,33-Tamil Nadu,998596,"Exhibition stall, Chennai",18,55000.0,0.0,4950.0,4950.0,0.0,64900.0,N,,2026-09-14
+NC/26-27/749,2026-09-11,Invoice,Nethra Components Pvt Ltd,27ZZSCN6037Y1ZX,29-Karnataka,85099000,Bought out parts,18,23800.0,4284.0,0.0,0.0,0.0,28084.0,N,,2026-10-04
+OE/26-27/369,2026-09-11,Invoice,Omkar Electricals & Co,29ZZLFO2334J1ZV,29-Karnataka,85015190,Motors and coils,18,3500.0,0.0,315.0,315.0,0.0,4130.0,N,,2026-09-20
+SMR/2226,2026-09-11,Invoice,Sri Manjunatha Roadlines,29ZZWFS7963F1Z4,29-Karnataka,996511,Freight inward,5,26400.0,0.0,660.0,660.0,0.0,26400.0,Y,,2026-09-18
+AC/312,2026-09-12,Invoice,Annapoorna Caterers,29ZZGFA3643W1ZI,29-Karnataka,996337,Staff food and catering,5,26000.0,0.0,650.0,650.0,0.0,27300.0,N,,2026-09-25
+IM/26-27/804,2026-09-12,Invoice,Ishaan Metals Pvt Ltd,33ZZWCI9562R1Z7,29-Karnataka,76061200,Raw material aluminium,18,23800.0,4284.0,0.0,0.0,0.0,28084.0,N,,2026-10-08
+KS/26-27/191,2026-09-12,Invoice,Kalyan Steels & Co,29ZZTFK8604Q1Z4,29-Karnataka,72193590,Raw material steel,18,27700.0,0.0,2493.0,2493.0,0.0,32686.0,N,,
+KS/26-27/214,2026-09-12,Invoice,Kalyan Steels & Co,29ZZTFK8604Q1Z4,29-Karnataka,72193590,Raw material steel,18,3800.0,0.0,342.0,342.0,0.0,4484.0,N,,2026-09-22
+NP/26-27/805,2026-09-12,Invoice,Nethra Packagings & Co,36ZZBFN3811F1ZK,29-Karnataka,48191010,Packing material,5,23700.0,1185.0,0.0,0.0,0.0,24885.0,N,,2026-10-01
+OP/26-27/625,2026-09-12,Invoice,Omkar Packagings Pvt Ltd,29ZZMCO3479U1ZY,29-Karnataka,48191010,Packing material,5,28900.0,0.0,722.5,722.5,0.0,30345.0,N,,
+DS/26-27/485,2026-09-13,Invoice,Dhruva Steels & Co,29ZZXFD9463U1ZO,29-Karnataka,72193590,Raw material steel,18,13000.0,0.0,1170.0,1170.0,0.0,15340.0,N,,
+IS/26-27/159,2026-09-13,Invoice,Ishaan Steels & Co,27ZZTFI8396H1ZC,29-Karnataka,72193590,Raw material steel,18,7100.0,1278.0,0.0,0.0,0.0,8378.0,N,,2026-10-08
+JM/26-27/160,2026-09-13,Invoice,Jupiter Metals Pvt Ltd,36ZZECJ9045D1ZH,29-Karnataka,76061200,Raw material aluminium,18,17600.0,3168.0,0.0,0.0,0.0,20768.0,N,,2026-09-30
+JM/26-27/163,2026-09-13,Invoice,Jupiter Metals Pvt Ltd,36ZZECJ9045D1ZH,29-Karnataka,76061200,Raw material aluminium,18,5500.0,990.0,0.0,0.0,0.0,6490.0,N,,2026-10-05
+KS/26-27/176,2026-09-13,Invoice,Kalyan Steels & Co,29ZZTFK8604Q1Z4,29-Karnataka,72193590,Raw material steel,18,22200.0,0.0,1998.0,1998.0,0.0,26196.0,N,,2026-09-25
+PC/26-27/471,2026-09-13,Invoice,Pavan Components Pvt Ltd,27ZZTCP2562W1Z0,29-Karnataka,85099000,Bought out parts,18,37600.0,6768.0,0.0,0.0,0.0,44368.0,N,,2026-09-22
+AE/26-27/160,2026-09-14,Invoice,Anjali Electricals & Co,33ZZZFA1937M1ZT,29-Karnataka,85015190,Motors and coils,18,30100.0,5418.0,0.0,0.0,0.0,35518.0,N,,2026-09-26
+AE/26-27/167,2026-09-14,Invoice,Anjali Electricals & Co,33ZZZFA1937M1ZT,29-Karnataka,85015190,Motors and coils,18,15800.0,2844.0,0.0,0.0,0.0,18644.0,N,,
+DS/26-27/481,2026-09-14,Invoice,Dhruva Steels & Co,29ZZXFD9463U1ZO,29-Karnataka,72193590,Raw material steel,18,3400.0,0.0,306.0,306.0,0.0,4012.0,N,,2026-09-21
+EP/26-27/572,2026-09-14,Invoice,Eshwar Plastics & Co,27ZZHFE1516C1ZU,29-Karnataka,39269099,Plastic parts,18,25200.0,4536.0,0.0,0.0,0.0,29736.0,N,,
+NP/26-27/816,2026-09-14,Invoice,Nethra Packagings & Co,36ZZBFN3811F1ZK,29-Karnataka,48191010,Packing material,5,35800.0,1790.0,0.0,0.0,0.0,37590.0,N,,2026-10-08
+OP/26-27/621,2026-09-14,Invoice,Omkar Packagings Pvt Ltd,29ZZMCO3479U1ZY,29-Karnataka,48191010,Packing material,5,30600.0,0.0,765.0,765.0,0.0,32130.0,N,,2026-09-30
+PS/26-27/862,2026-09-14,Invoice,Pavan Steels Pvt Ltd,29ZZVCP8516G1ZL,29-Karnataka,72193590,Raw material steel,18,34100.0,0.0,3069.0,3069.0,0.0,40238.0,N,,2026-10-08
+SM/26-27/445,2026-09-14,Invoice,Shakthi Metals Pvt Ltd,24ZZPCS8450E1Z1,29-Karnataka,76061200,Raw material aluminium,18,24900.0,4482.0,0.0,0.0,0.0,29382.0,N,,2026-09-19
+CP/26-27/177,2026-09-15,Invoice,Cauvery Packagings & Co,33ZZCFC5838M1Z6,29-Karnataka,48191010,Packing material,5,30600.0,1530.0,0.0,0.0,0.0,32130.0,N,,2026-09-20
+GB/26-27/077,2026-09-15,Invoice,Girinagar Builders Pvt Ltd,29ZZGCG1968U1ZE,29-Karnataka,995428,New office building work,18,350000.0,0.0,31500.0,31500.0,0.0,413000.0,N,,2026-09-28
+KS/26-27/223,2026-09-15,Invoice,Kalyan Steels & Co,29ZZTFK8604Q1Z4,29-Karnataka,72193590,Raw material steel,18,5400.0,0.0,486.0,486.0,0.0,6372.0,N,,
+KGC/2239,2026-09-15,Invoice,Konkan Goods Carriers,27ZZPFK3596L1ZD,29-Karnataka,996511,Freight inward,5,12900.0,645.0,0.0,0.0,0.0,12900.0,Y,,2026-09-21
+AE/26-27/153,2026-09-16,Invoice,Anjali Electricals & Co,33ZZZFA1937M1ZT,29-Karnataka,85015190,Motors and coils,18,35900.0,6462.0,0.0,0.0,0.0,42362.0,N,,
+CM/26-27/861,2026-09-16,Invoice,Cauvery Metals Pvt Ltd,29ZZYCC7670F1ZS,29-Karnataka,76061200,Raw material aluminium,18,10800.0,0.0,972.0,972.0,0.0,12744.0,N,,
+CP/26-27/183,2026-09-16,Invoice,Cauvery Packagings & Co,33ZZCFC5838M1Z6,29-Karnataka,48191010,Packing material,5,15300.0,765.0,0.0,0.0,0.0,16065.0,N,,2026-10-08
+NP/26-27/833,2026-09-16,Invoice,Nethra Packagings & Co,36ZZBFN3811F1ZK,29-Karnataka,48191010,Packing material,5,20000.0,1000.0,0.0,0.0,0.0,21000.0,N,,2026-09-28
+UP/26-27/780,2026-09-16,Invoice,Uttam Packagings Pvt Ltd,36ZZVCU9706D1ZP,29-Karnataka,48191010,Packing material,5,22600.0,1130.0,0.0,0.0,0.0,23730.0,N,,2026-10-02
+CC/26-27/576,2026-09-17,Invoice,Cauvery Components & Co,29ZZMFC8556L1ZI,29-Karnataka,85099000,Bought out parts,18,30800.0,0.0,2772.0,2772.0,0.0,36344.0,N,,2026-10-08
+CC/26-27/586,2026-09-17,Invoice,Cauvery Components & Co,29ZZMFC8556L1ZI,29-Karnataka,85099000,Bought out parts,18,8600.0,0.0,774.0,774.0,0.0,10148.0,N,,
+CC/26-27/603,2026-09-17,Invoice,Cauvery Components & Co,29ZZMFC8556L1ZI,29-Karnataka,85099000,Bought out parts,18,33800.0,0.0,3042.0,3042.0,0.0,39884.0,N,,
+CM/26-27/850,2026-09-17,Invoice,Cauvery Metals Pvt Ltd,29ZZYCC7670F1ZS,29-Karnataka,76061200,Raw material aluminium,18,9000.0,0.0,810.0,810.0,0.0,10620.0,N,,2026-10-08
+GP/26-27/232,2026-09-17,Invoice,Gokul Packagings & Co,29ZZYFG7441A1ZZ,29-Karnataka,48191010,Packing material,5,7100.0,0.0,177.5,177.5,0.0,7455.0,N,,2026-10-03
+KC/26-27/681,2026-09-17,Invoice,Kalyan Components & Co,27ZZQFK1951U1Z7,29-Karnataka,85099000,Bought out parts,18,18500.0,3330.0,0.0,0.0,0.0,21830.0,N,,2026-09-30
+KS/CN/87,2026-09-17,Credit Note,Kalyan Steels & Co,29ZZTFK8604Q1Z4,29-Karnataka,72193590,Raw material steel,18,2800.0,0.0,252.0,252.0,0.0,3304.0,N,KS/26-27/191,
+NC/26-27/740,2026-09-17,Invoice,Nethra Components Pvt Ltd,27ZZSCN6037Y1ZX,29-Karnataka,85099000,Bought out parts,18,11300.0,2034.0,0.0,0.0,0.0,13334.0,N,,2026-10-03
+PS/26-27/849,2026-09-17,Invoice,Pavan Steels Pvt Ltd,29ZZVCP8516G1ZL,29-Karnataka,72193590,Raw material steel,18,28800.0,0.0,2592.0,2592.0,0.0,33984.0,N,,2026-09-30
+RV/SEP/11,2026-09-17,Invoice,"R Venkatesh, Advocate",,29-Karnataka,998212,Legal fees,18,40000.0,0.0,3600.0,3600.0,0.0,40000.0,Y,,2026-09-24
+TT/26-27/677,2026-09-17,Invoice,Tunga Traders Pvt Ltd,24ZZCCT6150J1Z9,29-Karnataka,73181500,Stores and spares,18,32200.0,5796.0,0.0,0.0,0.0,37996.0,N,,2026-10-08
+UP/26-27/777,2026-09-17,Invoice,Uttam Packagings Pvt Ltd,36ZZVCU9706D1ZP,29-Karnataka,48191010,Packing material,5,20300.0,1015.0,0.0,0.0,0.0,21315.0,N,,2026-10-08
+YE/26-27/876,2026-09-17,Invoice,Yuva Electricals & Co,29ZZQFY6625W1ZG,29-Karnataka,85015190,Motors and coils,18,13800.0,0.0,1242.0,1242.0,0.0,16284.0,N,,2026-10-04
+DE/26-27/726,2026-09-18,Invoice,Dhruva Electricals Pvt Ltd,29ZZUCD3975V1ZY,29-Karnataka,85015190,Motors and coils,18,20400.0,0.0,1836.0,1836.0,0.0,24072.0,N,,
+DS/26-27/471,2026-09-18,Invoice,Dhruva Steels & Co,29ZZXFD9463U1ZO,29-Karnataka,72193590,Raw material steel,18,28800.0,0.0,2592.0,2592.0,0.0,33984.0,N,,2026-10-07
+GL/0926/41,2026-09-18,Invoice,Gateway Learning Pvt Ltd,27ZZCCG8786W1Z4,27-Maharashtra,999293,"Training seminar, Mumbai",18,24000.0,0.0,2160.0,2160.0,0.0,28320.0,N,,2026-09-18
+IS/26-27/144,2026-09-18,Invoice,Ishaan Steels & Co,27ZZTFI8396H1ZC,29-Karnataka,72193590,Raw material steel,18,29900.0,5382.0,0.0,0.0,0.0,35282.0,N,,2026-09-24
+IS/26-27/153,2026-09-18,Invoice,Ishaan Steels & Co,27ZZTFI8396H1ZC,29-Karnataka,72193590,Raw material steel,18,31700.0,5706.0,0.0,0.0,0.0,37406.0,N,,
+OE/26-27/381,2026-09-18,Invoice,Omkar Electricals & Co,29ZZLFO2334J1ZV,29-Karnataka,85015190,Motors and coils,18,20200.0,0.0,1818.0,1818.0,0.0,23836.0,N,,
+TC/26-27/176,2026-09-18,Invoice,Tunga Components Pvt Ltd,33ZZBCT6592G1Z4,29-Karnataka,85099000,Bought out parts,18,26000.0,4680.0,0.0,0.0,0.0,30680.0,N,,2026-10-03
+AE/26-27/147,2026-09-19,Invoice,Anjali Electricals & Co,33ZZZFA1937M1ZT,29-Karnataka,85015190,Motors and coils,18,20200.0,3636.0,0.0,0.0,0.0,23836.0,N,,
+CP/26-27/160,2026-09-19,Invoice,Cauvery Packagings & Co,33ZZCFC5838M1Z6,29-Karnataka,48191010,Packing material,5,35700.0,1785.0,0.0,0.0,0.0,37485.0,N,,2026-10-01
+DM/26-27/286,2026-09-19,Invoice,Dhruva Metals & Co,33ZZFFD5060W1ZS,29-Karnataka,76061200,Raw material aluminium,18,19800.0,3564.0,0.0,0.0,0.0,23364.0,N,,2026-09-26
+DM/26-27/292,2026-09-19,Invoice,Dhruva Metals & Co,33ZZFFD5060W1ZS,29-Karnataka,76061200,Raw material aluminium,18,34000.0,6120.0,0.0,0.0,0.0,40120.0,N,,
+JM/26-27/167,2026-09-19,Invoice,Jupiter Metals Pvt Ltd,36ZZECJ9045D1ZH,29-Karnataka,76061200,Raw material aluminium,18,25700.0,4626.0,0.0,0.0,0.0,30326.0,N,,2026-10-08
+KS/26-27/180,2026-09-19,Invoice,Kalyan Steels & Co,29ZZTFK8604Q1Z4,29-Karnataka,72193590,Raw material steel,18,9600.0,0.0,864.0,864.0,0.0,11328.0,N,,
+PE/26-27/239,2026-09-19,Invoice,Pavan Electricals Pvt Ltd,33ZZQCP3215V1ZK,29-Karnataka,85015190,Motors and coils,18,24000.0,4320.0,0.0,0.0,0.0,28320.0,N,,2026-10-01
+SM/26-27/432,2026-09-19,Invoice,Shakthi Metals Pvt Ltd,24ZZPCS8450E1Z1,29-Karnataka,76061200,Raw material aluminium,18,8900.0,1602.0,0.0,0.0,0.0,10502.0,N,,2026-10-08
+SMR/2252,2026-09-19,Invoice,Sri Manjunatha Roadlines,29ZZWFS7963F1Z4,29-Karnataka,996511,Freight inward,5,16500.0,0.0,412.5,412.5,0.0,16500.0,Y,,2026-09-24
+TC/26-27/166,2026-09-19,Invoice,Tunga Components Pvt Ltd,33ZZBCT6592G1Z4,29-Karnataka,85099000,Bought out parts,18,27000.0,4860.0,0.0,0.0,0.0,31860.0,N,,2026-10-08
+UP/26-27/764,2026-09-19,Invoice,Uttam Packagings Pvt Ltd,36ZZVCU9706D1ZP,29-Karnataka,48191010,Packing material,5,24600.0,1230.0,0.0,0.0,0.0,25830.0,N,,
+ET/26-27/739,2026-09-20,Invoice,Eshwar Traders Pvt Ltd,24ZZXCE9826S1Z8,29-Karnataka,73181500,Stores and spares,18,19100.0,3438.0,0.0,0.0,0.0,22538.0,N,,
+OP/26-27/632,2026-09-20,Invoice,Omkar Packagings Pvt Ltd,29ZZMCO3479U1ZY,29-Karnataka,48191010,Packing material,5,15200.0,0.0,380.0,380.0,0.0,15960.0,N,,2026-10-08
+PM/26-27/271,2026-09-20,Invoice,Pavan Metals Pvt Ltd,24ZZMCP1429B1ZO,29-Karnataka,76061200,Raw material aluminium,18,6600.0,1188.0,0.0,0.0,0.0,7788.0,N,,2026-10-08
+PS/26-27/826,2026-09-20,Invoice,Pavan Steels Pvt Ltd,29ZZVCP8516G1ZL,29-Karnataka,72193590,Raw material steel,18,35500.0,0.0,3195.0,3195.0,0.0,41890.0,N,,
+IP/26-27/786,2026-09-21,Invoice,Ishaan Packagings Pvt Ltd,29ZZSCI5807Q1ZE,29-Karnataka,48191010,Packing material,5,12900.0,0.0,322.5,322.5,0.0,13545.0,N,,
+OP/26-27/607,2026-09-21,Invoice,Omkar Packagings Pvt Ltd,29ZZMCO3479U1ZY,29-Karnataka,48191010,Packing material,5,19000.0,0.0,475.0,475.0,0.0,19950.0,N,,
+TC/26-27/175,2026-09-21,Invoice,Tunga Components Pvt Ltd,33ZZBCT6592G1Z4,29-Karnataka,85099000,Bought out parts,18,35400.0,6372.0,0.0,0.0,0.0,41772.0,N,,2026-10-08
+CH/2609/18,2026-09-22,Invoice,Celebration Hampers Pvt Ltd,29ZZQCC6474M1ZL,29-Karnataka,21069099,Dealer gift hampers,5,48000.0,0.0,1200.0,1200.0,0.0,50400.0,N,,2026-09-30
+DM/26-27/281,2026-09-22,Invoice,Dhruva Metals & Co,33ZZFFD5060W1ZS,29-Karnataka,76061200,Raw material aluminium,18,17200.0,3096.0,0.0,0.0,0.0,20296.0,N,,2026-09-27
+DS/26-27/494,2026-09-22,Invoice,Dhruva Steels & Co,29ZZXFD9463U1ZO,29-Karnataka,72193590,Raw material steel,18,28100.0,0.0,2529.0,2529.0,0.0,33158.0,N,,
+EM/26-27/796,2026-09-22,Invoice,Eshwar Metals & Co,24ZZQFE7591G1ZW,29-Karnataka,76061200,Raw material aluminium,18,36600.0,6588.0,0.0,0.0,0.0,43188.0,N,,2026-10-08
+ET/26-27/732,2026-09-22,Invoice,Eshwar Traders Pvt Ltd,24ZZXCE9826S1Z8,29-Karnataka,73181500,Stores and spares,18,27600.0,4968.0,0.0,0.0,0.0,32568.0,N,,2026-10-08
+KS/26-27/184,2026-09-22,Invoice,Kalyan Steels & Co,29ZZTFK8604Q1Z4,29-Karnataka,72193590,Raw material steel,18,13000.0,0.0,1170.0,1170.0,0.0,15340.0,N,,2026-09-30
+PM/26-27/277,2026-09-22,Invoice,Pavan Metals Pvt Ltd,24ZZMCP1429B1ZO,29-Karnataka,76061200,Raw material aluminium,18,17800.0,3204.0,0.0,0.0,0.0,21004.0,N,,2026-10-08
+PS/26-27/865,2026-09-22,Invoice,Pavan Steels Pvt Ltd,29ZZVCP8516G1ZL,29-Karnataka,72193590,Raw material steel,18,27300.0,0.0,2457.0,2457.0,0.0,32214.0,N,,2026-10-08
+CP/26-27/153,2026-09-23,Invoice,Cauvery Packagings & Co,33ZZCFC5838M1Z6,29-Karnataka,48191010,Packing material,5,5800.0,290.0,0.0,0.0,0.0,6090.0,N,,2026-10-08
+EP/26-27/580,2026-09-23,Invoice,Eshwar Plastics & Co,27ZZHFE1516C1ZU,29-Karnataka,39269099,Plastic parts,18,34900.0,6282.0,0.0,0.0,0.0,41182.0,N,,
+IM/26-27/820,2026-09-23,Invoice,Ishaan Metals Pvt Ltd,33ZZWCI9562R1Z7,29-Karnataka,76061200,Raw material aluminium,18,19000.0,3420.0,0.0,0.0,0.0,22420.0,N,,2026-10-08
+KGC/2265,2026-09-23,Invoice,Konkan Goods Carriers,27ZZPFK3596L1ZD,29-Karnataka,996511,Freight inward,5,12200.0,610.0,0.0,0.0,0.0,12200.0,Y,,2026-09-27
+NP/26-27/812,2026-09-23,Invoice,Nethra Packagings & Co,36ZZBFN3811F1ZK,29-Karnataka,48191010,Packing material,5,4300.0,215.0,0.0,0.0,0.0,4515.0,N,,
+PM/26-27/272,2026-09-23,Invoice,Pavan Metals Pvt Ltd,24ZZMCP1429B1ZO,29-Karnataka,76061200,Raw material aluminium,18,3400.0,612.0,0.0,0.0,0.0,4012.0,N,,2026-10-08
+TT/26-27/687,2026-09-23,Invoice,Tunga Traders Pvt Ltd,24ZZCCT6150J1Z9,29-Karnataka,73181500,Stores and spares,18,17500.0,3150.0,0.0,0.0,0.0,20650.0,N,,2026-10-07
+CP/26-27/162,2026-09-24,Invoice,Cauvery Packagings & Co,33ZZCFC5838M1Z6,29-Karnataka,48191010,Packing material,5,15500.0,775.0,0.0,0.0,0.0,16275.0,N,,2026-10-08
+KC/26-27/672,2026-09-24,Invoice,Kalyan Components & Co,27ZZQFK1951U1Z7,29-Karnataka,85099000,Bought out parts,18,23700.0,4266.0,0.0,0.0,0.0,27966.0,N,,2026-10-08
+PS/26-27/829,2026-09-24,Invoice,Pavan Steels Pvt Ltd,29ZZVCP8516G1ZL,29-Karnataka,72193590,Raw material steel,18,22700.0,0.0,2043.0,2043.0,0.0,26786.0,N,,
+PS/26-27/851,2026-09-24,Invoice,Pavan Steels Pvt Ltd,29ZZVCP8516G1ZL,29-Karnataka,72193590,Raw material steel,18,25800.0,0.0,2322.0,2322.0,0.0,30444.0,N,,2026-10-08
+TT/26-27/671,2026-09-24,Invoice,Tunga Traders Pvt Ltd,24ZZCCT6150J1Z9,29-Karnataka,73181500,Stores and spares,18,26200.0,4716.0,0.0,0.0,0.0,30916.0,N,,2026-09-29
+DE/26-27/734,2026-09-25,Invoice,Dhruva Electricals Pvt Ltd,29ZZUCD3975V1ZY,29-Karnataka,85015190,Motors and coils,18,36900.0,0.0,3321.0,3321.0,0.0,43542.0,N,,2026-10-08
+EM/26-27/797,2026-09-25,Invoice,Eshwar Metals & Co,24ZZQFE7591G1ZW,29-Karnataka,76061200,Raw material aluminium,18,37700.0,6786.0,0.0,0.0,0.0,44486.0,N,,2026-10-08
+IM/26-27/810,2026-09-25,Invoice,Ishaan Metals Pvt Ltd,33ZZWCI9562R1Z7,29-Karnataka,76061200,Raw material aluminium,18,12900.0,2322.0,0.0,0.0,0.0,15222.0,N,,2026-10-08
+TE/26-27/910,2026-09-25,Invoice,Tunga Electricals & Co,29ZZSFT3196V1ZH,29-Karnataka,85015190,Motors and coils,18,30000.0,0.0,2700.0,2700.0,0.0,35400.0,N,,2026-10-04
+DS/26-27/497,2026-09-26,Invoice,Dhruva Steels & Co,29ZZXFD9463U1ZO,29-Karnataka,72193590,Raw material steel,18,22700.0,0.0,2043.0,2043.0,0.0,26786.0,N,,2026-10-08
+IP/CN/29,2026-09-26,Credit Note,Ishaan Packagings Pvt Ltd,29ZZSCI5807Q1ZE,29-Karnataka,48191010,Packing material,5,1300.0,0.0,32.5,32.5,0.0,1365.0,N,IP/26-27/786,
+IS/26-27/164,2026-09-26,Invoice,Ishaan Steels & Co,27ZZTFI8396H1ZC,29-Karnataka,72193590,Raw material steel,18,32400.0,5832.0,0.0,0.0,0.0,38232.0,N,,2026-10-04
+NP/26-27/832,2026-09-26,Invoice,Nethra Packagings & Co,36ZZBFN3811F1ZK,29-Karnataka,48191010,Packing material,5,37800.0,1890.0,0.0,0.0,0.0,39690.0,N,,
+NP/26-27/832,2026-09-26,Invoice,Nethra Packagings & Co,36ZZBFN3811F1ZK,29-Karnataka,48191010,Packing material,5,37800.0,1890.0,0.0,0.0,0.0,39690.0,N,,
+HP/26-27/208,2026-09-27,Invoice,Hema Plastics Pvt Ltd,27ZZTCH6625V1Z6,29-Karnataka,39269099,Plastic parts,18,10800.0,1944.0,0.0,0.0,0.0,12744.0,N,,2026-10-08
+IS/26-27/171,2026-09-27,Invoice,Ishaan Steels & Co,27ZZTFI8396H1ZC,29-Karnataka,72193590,Raw material steel,18,5300.0,954.0,0.0,0.0,0.0,6254.0,N,,
+KS/26-27/199,2026-09-27,Invoice,Kalyan Steels & Co,29ZZTFK8604Q1Z4,29-Karnataka,72193590,Raw material steel,18,27300.0,0.0,2457.0,2457.0,0.0,32214.0,N,,2026-10-08
+OP/26-27/645,2026-09-27,Invoice,Omkar Packagings Pvt Ltd,29ZZMCO3479U1ZY,29-Karnataka,48191010,Packing material,5,12400.0,0.0,310.0,310.0,0.0,13020.0,N,,
+PS/26-27/827,2026-09-27,Invoice,Pavan Steels Pvt Ltd,29ZZVCP8516G1ZL,29-Karnataka,72193590,Raw material steel,18,13100.0,0.0,1179.0,1179.0,0.0,15458.0,N,,
+TC/26-27/189,2026-09-27,Invoice,Tunga Components Pvt Ltd,33ZZBCT6592G1Z4,29-Karnataka,85099000,Bought out parts,18,35900.0,6462.0,0.0,0.0,0.0,42362.0,N,,
+YE/26-27/882,2026-09-27,Invoice,Yuva Electricals & Co,29ZZQFY6625W1ZG,29-Karnataka,85015190,Motors and coils,18,15300.0,0.0,1377.0,1377.0,0.0,18054.0,N,,2026-10-08
+CP/26-27/146,2026-09-28,Invoice,Cauvery Packagings & Co,33ZZCFC5838M1Z6,29-Karnataka,48191010,Packing material,5,16300.0,815.0,0.0,0.0,0.0,17115.0,N,,2026-10-04
+GP/26-27/224,2026-09-28,Invoice,Gokul Packagings & Co,29ZZYFG7441A1ZZ,29-Karnataka,48191010,Packing material,5,31900.0,0.0,797.5,797.5,0.0,33495.0,N,,2026-10-06
+JP/26-27/591,2026-09-28,Invoice,Jupiter Plastics Pvt Ltd,27ZZRCJ5452A1ZE,29-Karnataka,39269099,Plastic parts,18,10100.0,1818.0,0.0,0.0,0.0,11918.0,N,,
+PE/26-27/219,2026-09-28,Invoice,Pavan Electricals Pvt Ltd,33ZZQCP3215V1ZK,29-Karnataka,85015190,Motors and coils,18,15800.0,2844.0,0.0,0.0,0.0,18644.0,N,,
+PE/26-27/256,2026-09-28,Invoice,Pavan Electricals Pvt Ltd,33ZZQCP3215V1ZK,29-Karnataka,85015190,Motors and coils,18,9900.0,1782.0,0.0,0.0,0.0,11682.0,N,,2026-10-08
+TE/26-27/902,2026-09-28,Invoice,Tunga Electricals & Co,29ZZSFT3196V1ZH,29-Karnataka,85015190,Motors and coils,18,32100.0,0.0,2889.0,2889.0,0.0,37878.0,N,,2026-10-08
+TE/26-27/905,2026-09-28,Invoice,Tunga Electricals & Co,29ZZSFT3196V1ZH,29-Karnataka,85015190,Motors and coils,18,22200.0,0.0,1998.0,1998.0,0.0,26196.0,N,,
+TT/26-27/669,2026-09-28,Invoice,Tunga Traders Pvt Ltd,24ZZCCT6150J1Z9,29-Karnataka,73181500,Stores and spares,18,24800.0,4464.0,0.0,0.0,0.0,29264.0,N,,2026-10-08
+TT/26-27/691,2026-09-28,Invoice,Tunga Traders Pvt Ltd,24ZZCCT6150J1Z9,29-Karnataka,73181500,Stores and spares,18,6100.0,1098.0,0.0,0.0,0.0,7198.0,N,,2026-10-08
+AE/26-27/164,2026-09-29,Invoice,Anjali Electricals & Co,33ZZZFA1937M1ZT,29-Karnataka,85015190,Motors and coils,18,4300.0,774.0,0.0,0.0,0.0,5074.0,N,,
+CC/26-27/585,2026-09-29,Invoice,Cauvery Components & Co,29ZZMFC8556L1ZI,29-Karnataka,85099000,Bought out parts,18,37600.0,0.0,3384.0,3384.0,0.0,44368.0,N,,
+EM/26-27/825,2026-09-29,Invoice,Eshwar Metals & Co,24ZZQFE7591G1ZW,29-Karnataka,76061200,Raw material aluminium,18,6300.0,1134.0,0.0,0.0,0.0,7434.0,N,,
+IM/26-27/818,2026-09-29,Invoice,Ishaan Metals Pvt Ltd,33ZZWCI9562R1Z7,29-Karnataka,76061200,Raw material aluminium,18,20100.0,3618.0,0.0,0.0,0.0,23718.0,N,,2026-10-08
+IM/26-27/821,2026-09-29,Invoice,Ishaan Metals Pvt Ltd,33ZZWCI9562R1Z7,29-Karnataka,76061200,Raw material aluminium,18,20300.0,3654.0,0.0,0.0,0.0,23954.0,N,,
+IS/26-27/175,2026-09-29,Invoice,Ishaan Steels & Co,27ZZTFI8396H1ZC,29-Karnataka,72193590,Raw material steel,18,10200.0,1836.0,0.0,0.0,0.0,12036.0,N,,2026-10-08
+NP/26-27/799,2026-09-29,Invoice,Nethra Packagings & Co,36ZZBFN3811F1ZK,29-Karnataka,48191010,Packing material,5,13100.0,655.0,0.0,0.0,0.0,13755.0,N,,2026-10-06
+PC/26-27/475,2026-09-29,Invoice,Pavan Components Pvt Ltd,27ZZTCP2562W1Z0,29-Karnataka,85099000,Bought out parts,18,10500.0,1890.0,0.0,0.0,0.0,12390.0,N,,2026-10-08
+PE/26-27/225,2026-09-29,Invoice,Pavan Electricals Pvt Ltd,33ZZQCP3215V1ZK,29-Karnataka,85015190,Motors and coils,18,25600.0,4608.0,0.0,0.0,0.0,30208.0,N,,
+PS/CN/73,2026-09-29,Credit Note,Pavan Steels Pvt Ltd,29ZZVCP8516G1ZL,29-Karnataka,72193590,Raw material steel,18,2600.0,0.0,234.0,234.0,0.0,3068.0,N,PS/26-27/851,
+UP/26-27/768,2026-09-29,Invoice,Uttam Packagings Pvt Ltd,36ZZVCU9706D1ZP,29-Karnataka,48191010,Packing material,5,10900.0,545.0,0.0,0.0,0.0,11445.0,N,,
+EM/26-27/817,2026-09-30,Invoice,Eshwar Metals & Co,24ZZQFE7591G1ZW,29-Karnataka,76061200,Raw material aluminium,18,31700.0,5706.0,0.0,0.0,0.0,37406.0,N,,2026-10-05
+NP/26-27/796,2026-09-30,Invoice,Nethra Packagings & Co,36ZZBFN3811F1ZK,29-Karnataka,48191010,Packing material,5,10800.0,540.0,0.0,0.0,0.0,11340.0,N,,2026-10-08
+NP/26-27/835,2026-09-30,Invoice,Nethra Packagings & Co,36ZZBFN3811F1ZK,29-Karnataka,48191010,Packing material,5,25900.0,1295.0,0.0,0.0,0.0,27195.0,N,,2026-10-08
+SE/26-27/446,2026-09-30,Invoice,Shakthi Electricals & Co,29ZZHFS3725E1Z1,29-Karnataka,85015190,Motors and coils,18,11300.0,0.0,1017.0,1017.0,0.0,13334.0,N,,
